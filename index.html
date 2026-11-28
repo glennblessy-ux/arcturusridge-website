@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ArcturusRidge — Intelligence Beyond Imagination</title>
+<title>ArcturusRidge — Streamlined Payables Management</title>
 <meta name="description" content="Accounts payable outsourcing: invoice processing and approval, GL coding, two-way and three-way match, ACH/EFT payment runs, AP aging, accruals, reconciliation and month-end close inside your ERP.">
 <meta name="keywords" content="accounts payable, AP operations, AP workflow, invoice processing, invoice approval, GL coding, general ledger coding, three-way match, two-way match, purchase order, payment runs, payment processing, EFT, ACH, vendor payments, reconciliation, AP aging, DPO (days payable outstanding), remittance advice, month-end close, accruals, audit trail, exception handling, duplicate invoice detection, vendor management, AP automation, e-invoicing, OCR, touchless invoice processing, ERP integration, credit note, debit note, ERP, depreciation, expenses, gross and net margin, profit and loss statement, revenue, Net 15, Net 30, Net 90, payment in advance, supply chain finance (SCF), recurring invoice, terms of sale">
 
@@ -542,6 +542,81 @@ textarea.f{min-height:110px;line-height:1.5}
 .gold,.phead::before,.hero::before,.partner::before,.vm-note::before,.pipe li,.pipe li::after,.pipe .bar span,.cue::after,.imq .tr{animation:none!important}
 .pipe{opacity:1;transform:none;animation:none}.pipe li::after{transform:scale(1)}
 .ind-c li{opacity:1;transform:none}.tstat::before{transform:scaleX(1)}}
+
+
+/* ===== Arc, the star guide ===== */
+.totop{bottom:112px!important}
+.arc{position:fixed;right:20px;bottom:20px;z-index:70;font-family:inherit}
+.arc-btn{position:relative;width:84px;height:84px;border:0;padding:0;background:none;cursor:pointer;display:block;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.arc-btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.arc-btn::before{content:'';position:absolute;inset:6px;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--ac),.45),rgba(var(--ac),0));animation:arcglow 3.2s ease-in-out infinite}
+.arc-btn img{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(var(--sh),.35));animation:arcfloat 3.2s ease-in-out infinite;transform-origin:50% 60%}
+.arc-btn:hover img{animation:arcwiggle .7s ease-in-out}
+.arc-sp{position:absolute;width:10px;height:10px;pointer-events:none;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:arctw 2.6s ease-in-out infinite}
+.arc-sp.s1{top:4px;left:2px}.arc-sp.s2{top:22px;right:-4px;width:7px;height:7px;animation-delay:.9s}.arc-sp.s3{bottom:6px;left:-2px;width:6px;height:6px;animation-delay:1.7s}
+@keyframes arcfloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes arcglow{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes arcwiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg) scale(1.06)}60%{transform:rotate(8deg) scale(1.06)}}
+@keyframes arctw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.arc-bub{position:absolute;right:92px;bottom:30px;width:max-content;max-width:min(260px,calc(100vw - 130px));padding:12px 16px;border-radius:16px 16px 4px 16px;background:#fff;color:var(--navy);font-size:14px;line-height:1.45;font-weight:500;box-shadow:0 18px 40px -18px rgba(var(--sh),.5);border:1px solid var(--line);opacity:0;transform:translateY(8px) scale(.96);transform-origin:100% 100%;pointer-events:none;transition:opacity .35s var(--ease2),transform .45s var(--ease2)}
+.arc-bub.on{opacity:1;transform:none;pointer-events:auto;cursor:pointer}
+.arc-panel{position:absolute;right:0;bottom:98px;width:min(360px,calc(100vw - 32px));max-height:min(560px,calc(100vh - 140px));overflow:auto;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 30px 70px -28px rgba(var(--sh),.55);opacity:0;transform:translateY(14px) scale(.97);transform-origin:100% 100%;pointer-events:none;transition:opacity .3s var(--ease2),transform .45s var(--ease2)}
+.arc.open .arc-panel{opacity:1;transform:none;pointer-events:auto}
+.arc.open .arc-bub{opacity:0;pointer-events:none}
+.arc-hd{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--navy);color:#fff;border-radius:20px 20px 0 0;position:sticky;top:0}
+.arc-hd img{width:40px;height:40px;object-fit:contain}
+.arc-hd b{display:block;font-size:15px}.arc-hd small{color:var(--od1);font-size:12.5px}
+.arc-x{margin-left:auto;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;display:grid;place-items:center}
+.arc-x:hover{background:rgba(255,255,255,.2)}
+.arc-bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:14px}
+.arc-msg{background:var(--stone);border-radius:4px 14px 14px 14px;padding:12px 14px;font-size:14px;color:var(--body);line-height:1.5}
+.arc-msg a{color:var(--gold-ink);font-weight:600}
+.arc-q{display:flex;flex-wrap:wrap;gap:8px}
+.arc-q a{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);text-decoration:none;font-size:13.5px;font-weight:600;transition:all .25s}
+.arc-q a:hover{border-color:var(--gold);background:var(--gold-soft);transform:translateY(-1px)}
+.arc-q a i{font-style:normal;color:var(--gold-ink)}
+.arc-f{display:flex;gap:8px}
+.arc-f input{flex:1;min-width:0;height:44px;border-radius:999px;border:1px solid var(--line);padding:0 16px;font:inherit;font-size:14px;color:var(--navy);background:#fff}
+.arc-f input:focus{outline:2px solid rgba(var(--ac),.5);border-color:var(--gold)}
+.arc-f button{width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:var(--gold);cursor:pointer;display:grid;place-items:center;flex:none}
+.arc-lbl{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* Arc v2 */
+.arc-dot{position:absolute;top:8px;right:8px;width:14px;height:14px;border-radius:50%;background:#E0503C;border:2px solid #fff;transform:scale(0);transition:transform .35s var(--ease2)}
+.arc-dot.on{transform:scale(1);animation:arcping 2s ease-out infinite}
+@keyframes arcping{0%{box-shadow:0 0 0 0 rgba(224,80,60,.5)}100%{box-shadow:0 0 0 10px rgba(224,80,60,0)}}
+.arc-log{display:flex;flex-direction:column;gap:10px;flex:1 1 auto;min-height:90px;overflow-y:auto;padding-right:2px;scroll-behavior:smooth}
+.arc-panel{display:flex;flex-direction:column;overflow:hidden!important;height:min(560px,calc(100vh - 140px))}
+.arc-hd{position:relative!important;z-index:1;flex:none}
+.arc-bd{flex:1 1 auto;min-height:0}
+.arc-q,.arc-f,.arc-lbl,.arc-ft{flex:none}
+#arcChips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+#arcChips::-webkit-scrollbar{display:none}
+#arcChips button{white-space:nowrap;flex:none}
+.arc-bd{gap:10px!important}
+.arc-m{max-width:88%;padding:11px 14px;font-size:14px;line-height:1.5;animation:arcin .35s var(--ease2) both}
+.arc-m.bot{align-self:flex-start;background:var(--stone);color:var(--body);border-radius:4px 14px 14px 14px}
+.arc-m.me{align-self:flex-end;background:var(--navy);color:#fff;border-radius:14px 4px 14px 14px}
+.arc-m a.go{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:7px 12px;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:600;font-size:13px;text-decoration:none}
+.arc-m a.go:hover{background:var(--goldh)}
+@keyframes arcin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.arc-typing{display:inline-flex;gap:4px;padding:14px 16px}
+.arc-typing i{width:7px;height:7px;border-radius:50%;background:var(--gold-ink);opacity:.4;animation:arcdot 1s infinite}
+.arc-typing i:nth-child(2){animation-delay:.15s}.arc-typing i:nth-child(3){animation-delay:.3s}
+@keyframes arcdot{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.arc-q button{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;transition:all .25s}
+.arc-q button:hover{border-color:var(--gold);background:var(--gold-soft);transform:translateY(-1px)}
+.arc-q button i{font-style:normal;color:var(--gold-ink)}
+.arc-ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+.arc-ft a{color:var(--navy);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.arc-ft a:hover{color:var(--gold-ink)}
+.arc-burst{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;pointer-events:none;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:arcb .8s var(--ease2) forwards}
+@keyframes arcb{from{opacity:1;transform:translate(0,0) scale(.6)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3) rotate(90deg)}}
+.arc-hl{animation:archl 2.2s ease-out 1}
+@keyframes archl{0%{box-shadow:inset 0 0 0 0 rgba(201,162,74,0)}15%{box-shadow:inset 0 0 0 3px rgba(201,162,74,.85)}100%{box-shadow:inset 0 0 0 3px rgba(201,162,74,0)}}
+.arc-btn img{transition:transform .3s}
+@media (max-width:600px){.arc{right:12px;bottom:12px}.arc-btn{width:68px;height:68px}.arc-panel{bottom:80px}.arc-bub{right:74px;bottom:22px}.totop{bottom:92px!important;right:22px}}
+@media (prefers-reduced-motion:reduce){.arc-btn img,.arc-btn::before,.arc-sp{animation:none}.arc-sp{opacity:.8}}
 
 /* reduced motion: everything visible, nothing moves */
 @media (prefers-reduced-motion:reduce){
@@ -1244,7 +1319,7 @@ textarea.f{min-height:110px;line-height:1.5}
   var pages = {}; $$('.page').forEach(function (p) { pages[p.dataset.page] = p; });
   // section anchors that live inside a page
   var SECTIONS = { 'ind-automotive': 'industries', 'ind-banking': 'industries', 'ind-healthcare': 'industries', 'ind-travel': 'industries', 'ind-insurance': 'industries', 'ind-manufacturing': 'industries', 'ind-retail': 'industries', 'ind-telecom': 'industries', savings: 'pricing', 'vendor-master': 'how-it-works', playbook: 'how-it-works', coverage: 'how-it-works', faq: 'about', vision: 'about', experience: 'about' };
-  var TITLES = { home: 'ArcturusRidge — Intelligence Beyond Imagination', 'how-it-works': 'How it works — ArcturusRidge', pricing: 'Pricing — ArcturusRidge', industries: 'Industries — ArcturusRidge', about: 'About us — ArcturusRidge', contact: 'Contact — ArcturusRidge', privacy: 'Privacy Policy — ArcturusRidge', terms: 'Terms of Use — ArcturusRidge' };
+  var TITLES = { home: 'ArcturusRidge — Streamlined Payables Management', 'how-it-works': 'How it works — ArcturusRidge', pricing: 'Pricing — ArcturusRidge', industries: 'Industries — ArcturusRidge', about: 'About us — ArcturusRidge', contact: 'Contact — ArcturusRidge', privacy: 'Privacy Policy — ArcturusRidge', terms: 'Terms of Use — ArcturusRidge' };
   var current = null;
 
   /* reveal on scroll */
@@ -1508,6 +1583,94 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
     c.addEventListener('pointerleave',function(){c.style.transform=''})});
   /* magnetic buttons */
   $$('.btn').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.18).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.28).toFixed(1)+'px'});b.addEventListener('pointerleave',function(){b.style.translate=''})});
+})();
+</script>
+
+<div class="arc" id="arc">
+<div class="arc-panel" id="arcPanel" role="dialog" aria-label="Arc, your site guide" aria-hidden="true">
+<div class="arc-hd"><img src="assets/star-guide.webp" alt="" width="40" height="40"><div><b>Arc</b><small>Your guide · replies instantly</small></div><button type="button" class="arc-x" id="arcClose" aria-label="Close guide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="arc-bd">
+<div class="arc-log" id="arcLog" aria-live="polite"></div>
+<span class="arc-lbl" id="arcLbl">Suggested</span>
+<div class="arc-q" id="arcChips"></div>
+<form class="arc-f" id="arcForm" autocomplete="off"><label for="arcIn" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ask Arc a question</label><input id="arcIn" type="text" maxlength="120" placeholder="Ask about pricing, SAP, security…"><button type="submit" aria-label="Send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+</div>
+<div class="arc-ft"><span>Prefer a person?</span><a href="#contact" id="arcHuman">Talk to our team <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+<div class="arc-bub" id="arcBub" role="status"></div>
+<button type="button" class="arc-btn" id="arcBtn" aria-expanded="false" aria-controls="arcPanel" aria-label="Open Arc, the site guide"><span class="arc-sp s1"></span><span class="arc-sp s2"></span><span class="arc-sp s3"></span><img src="assets/star-guide.webp" alt="" width="84" height="84"><span class="arc-dot" id="arcDot"></span></button>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var arc=$('arc'),btn=$('arcBtn'),bub=$('arcBub'),panel=$('arcPanel'),log=$('arcLog'),chips=$('arcChips'),form=$('arcForm'),inp=$('arcIn'),dot=$('arcDot'),img=btn.querySelector('img');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ss={get:function(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  /* knowledge: [pattern, answer, link, label] */
+  var KB=[
+    [/(other client|exclusive|dedicated|share.*(fte|team))/,'No. Every FTE assigned to you works 100% on your account, follows your SOPs and joins your stand-ups on Slack or Teams.','#faq','See all FAQs'],
+    [/(control|approv|release|custody|hold.*(fund|money)|bank portal)/,'You keep full control. We prepare, match and validate every payment batch — your leadership releases payments from your own bank portal.','#faq','Read more'],
+    [/(secur|safe|privacy|nda|vpn|vdi|data)/,'Specialists sign binding NDAs, work from secure, monitored workstations and connect only through encrypted VPN or VDI with role-based access.','#faq','Security FAQ'],
+    [/(go live|golive|how (long|quick|fast)|onboard time|start|transition)/,'Most engagements go live in 2–3 weeks: we map your SOPs, set up secure access and run parallel processing before full handover.','#how-it-works','See the process'],
+    [/(leave|resign|sick|holiday|backup|cover)/,'Your operations never pause — every engagement includes cross-trained shadow resources at no extra cost.','#faq','See all FAQs'],
+    [/(scale|grow|seasonal|more people|add fte|ramp)/,'Yes. Add FTEs for seasonal peaks, acquisitions or growth with just a few weeks’ notice.','#pricing','See pricing'],
+    [/(per.?invoice|per.?fte|price|pricing|cost|fee|rate|charge|how much|plan)/,'We charge one flat monthly rate per dedicated FTE — no per-invoice surcharges for exceptions or reconciliations.','#pricing','View pricing'],
+    [/(sav|value|calculat|roi|reduce cost)/,'Our value calculator estimates your yearly saving in a few seconds.','#savings','Open the calculator'],
+    [/(vendor|supplier|onboard|master|kyc|bank detail|fraud|ghost)/,'We verify every supplier in 5 stages — tax checks, duplicate screening, call-back bank verification and maker-checker approval.','#vendor-master','Vendor master process'],
+    [/(playbook|sop|ageing|aging|accrual|reconcil|month.?end|close)/,'Our specialists follow documented SOPs for AP ageing, period-end accruals and vendor & bank reconciliations.','#playbook','View the playbook'],
+    [/(automotive|bank|capital|health|hospital|travel|expense|insur|manufactur|retail|telecom|industr)/,'We serve 8 industries, each with its own AP playbook.','#industries','Explore industries'],
+    [/(erp|sap|s\/?4|hana|oracle|netsuite|dynamics|ifs|quickbooks|tally|coupa|ariba|concur|mainframe|tlm|system|software|integrat)/,'No new software needed — we work inside your existing ERP, including SAP S/4HANA, Ariba, Concur, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks and Tally Prime.','#coverage','What we cover'],
+    [/(\bai\b|ocr|automat|touchless|extract)/,'AI reads and extracts every invoice; your dedicated specialist reviews anything the AI isn’t sure about.','#how-it-works','How it works'],
+    [/(about us|who are you|vision|mission|experience|company|background)/,'Our team has run AP and P2P operations at global enterprises. Here’s our story, vision and mission.','#about','About us'],
+    [/(faq|question)/,'Here are the questions clients ask most.','#faq','Open FAQs'],
+    [/(blog|insight|article|read|guide)/,'Our Insights section has practical articles on AP and compliance.','/insights/','Read Insights'],
+    [/(contact|call|phone|email|mail|talk|audit|quote|demo|meet|book|consult)/,'Happy to connect you — the form takes under a minute and we reply within 24 hours. You can also email support@arcturusridge.com or call +91 78068 94099.','#contact','Contact us'],
+    [/^(hi|hello|hey|namaste|good (morning|afternoon|evening))\b/,'Hello! I can answer quick questions about our AP services or take you anywhere on the site.',null,null],
+    [/^(thank|thanks|great|cool|ok|okay)\b/,'You’re welcome! Anything else I can help with?',null,null]];
+  var CHIPS={home:['How does it work?','What does it cost?','Which ERPs do you support?','Is our data secure?'],
+    'how-it-works':['Vendor master process','How fast can we go live?','View the playbook','What does it cost?'],
+    pricing:['Open the calculator','Per-FTE vs per-invoice?','Can we scale up?','Book a consultation'],
+    industries:['Retail','Manufacturing','Healthcare','Talk to the team'],
+    about:['Is our data secure?','Do we keep control of payments?','Contact the team'],
+    contact:['How fast can we go live?','What does it cost?']};
+  var PAGE_TIPS={'how-it-works':'Want the short version? Ask me anything about the process.',industries:'Tell me your industry and I’ll take you to it.',pricing:'Curious about savings? Try the value calculator.',about:'Have a question? I know the FAQs by heart.'};
+  var SEC_TIPS={'vendor-master':'This is how we keep fraud out of your vendor master.',playbook:'Tap a tab to see each procedure step by step.',savings:'Move the sliders to see your yearly saving.',industries:'Pick your industry below.',coverage:'Every one of these is handled by your dedicated team.'};
+  function page(){var p=document.querySelector('.page.active');return p?p.dataset.page:'home'}
+  function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+  function scroll(){log.scrollTop=log.scrollHeight}
+  function add(who,text,link,label){var m=el('div','arc-m '+who);m.appendChild(el('span',null,text));if(link){m.appendChild(el('br'));var a=el('a','go',label+' →');a.href=link;m.appendChild(a)}log.appendChild(m);scroll()}
+  function reply(text,link,label){var t=el('div','arc-m bot arc-typing');t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);scroll();
+    setTimeout(function(){t.remove();add('bot',text,link,label)},reduce?50:650+Math.min(700,text.length*6))}
+  function answer(q){var s=q.toLowerCase();for(var i=0;i<KB.length;i++){if(KB[i][0].test(s))return KB[i]}return null}
+  function ask(q){q=q.trim();if(!q)return;add('me',q);var k=answer(q);
+    if(k)reply(k[1],k[2],k[3]);else reply('I don’t have that one yet, but our team will. They reply within 24 hours.','#contact','Ask the team')}
+  function renderChips(){chips.innerHTML='';(CHIPS[page()]||CHIPS.home).forEach(function(c){var b=el('button',null,null);b.type='button';b.appendChild(el('i',null,'✦'));b.appendChild(document.createTextNode(c));b.addEventListener('click',function(){ask(c)});chips.appendChild(b)})}
+  var bt;function say(text,ms){if(arc.classList.contains('open'))return;bub.textContent=text;bub.classList.add('on');clearTimeout(bt);bt=setTimeout(function(){bub.classList.remove('on')},ms||6000)}
+  function burst(){if(reduce)return;for(var i=0;i<10;i++){var sp=el('span','arc-burst');var ang=i/10*Math.PI*2,r=46+Math.random()*18;sp.style.setProperty('--dx',(Math.cos(ang)*r).toFixed(0)+'px');sp.style.setProperty('--dy',(Math.sin(ang)*r).toFixed(0)+'px');btn.appendChild(sp);setTimeout(function(x){return function(){x.remove()}}(sp),850)}}
+  var greeted=false;
+  function open(o){arc.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');panel.setAttribute('aria-hidden',o?'false':'true');
+    if(o){bub.classList.remove('on');dot.classList.remove('on');ss.set('arc-seen','1');renderChips();burst();
+      if(!greeted){greeted=true;reply('Hi, I’m Arc ✦ I can answer quick questions about our AP services or take you anywhere on the site. What would you like to know?')}
+      setTimeout(function(){if(window.matchMedia('(pointer:fine)').matches)inp.focus({preventScroll:true})},300)}}
+  btn.addEventListener('click',function(){open(!arc.classList.contains('open'))});
+  bub.addEventListener('click',function(){open(true)});
+  $('arcClose').addEventListener('click',function(){open(false);btn.focus()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&arc.classList.contains('open')){open(false);btn.focus()}});
+  document.addEventListener('click',function(e){if(arc.classList.contains('open')&&!arc.contains(e.target))open(false)});
+  form.addEventListener('submit',function(e){e.preventDefault();ask(inp.value);inp.value=''});
+  /* follow a link from Arc: navigate, close on mobile, highlight target */
+  panel.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href');
+    if(window.innerWidth<700)setTimeout(function(){open(false)},100);
+    if(h&&h.charAt(0)==='#'){setTimeout(function(){var t=document.getElementById(h.slice(1));var sec=t&&(t.tagName==='SECTION'?t:t.closest('section'));if(sec){sec.classList.remove('arc-hl');void sec.offsetWidth;sec.classList.add('arc-hl')}},700)}});
+  /* gentle look toward the cursor */
+  if(!reduce&&window.matchMedia('(pointer:fine)').matches){window.addEventListener('pointermove',function(e){var r=btn.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);var tilt=Math.max(-12,Math.min(12,dx/40));img.style.translate=(Math.max(-4,Math.min(4,dx/120))).toFixed(1)+'px '+(Math.max(-4,Math.min(4,dy/120))).toFixed(1)+'px';img.style.rotate=(tilt/3).toFixed(1)+'deg'},{passive:true})}
+  /* greeting: once per visit */
+  setTimeout(function(){if(!ss.get('arc-seen')){say('Hi! I’m Arc ✦ Need help finding your way?',7000);dot.classList.add('on')}},2500);
+  window.addEventListener('hashchange',function(){setTimeout(function(){renderChips();var k=page(),key='arc-tip-'+k;if(PAGE_TIPS[k]&&!ss.get(key)){ss.set(key,'1');say(PAGE_TIPS[k],5000)}},700)});
+  /* section tips as visitors scroll, once each */
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var id=en.target.id,key='arc-sec-'+id;if(SEC_TIPS[id]&&!ss.get(key)&&ss.get('arc-seen')){ss.set(key,'1');say(SEC_TIPS[id],4500)}})},{threshold:.45});
+    Object.keys(SEC_TIPS).forEach(function(id){var t=document.getElementById(id);if(t)io.observe(t)})}
+  renderChips();
 })();
 </script>
 </body>
