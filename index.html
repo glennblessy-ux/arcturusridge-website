@@ -702,6 +702,144 @@ textarea.f{min-height:110px;line-height:1.5}
 .kwg .pb-tags span{font-size:12.5px;padding:5px 10px}
 .ft{padding-bottom:96px}
 .totop{bottom:84px}
+
+/* ===== Polish on the original design (Dec 2026) ===== */
+/* type: balanced headings, no orphans in body copy, crisper rendering */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,.h1,.h2{text-wrap:balance}
+p,li{text-wrap:pretty}
+
+/* gold text a touch darker so it passes contrast everywhere */
+:root{--gold-ink:#7A6228}
+.vm-note .eyebrow{color:var(--gold)}
+.fine{color:#545C69}
+
+/* compatibility logos in the same pills */
+.imq .tr span.lp{display:inline-flex;align-items:center;gap:10px;padding:11px 24px;min-height:52px;box-sizing:border-box}
+.imq .tr span.lp img{height:26px;width:auto;display:block}
+.imq .tr span.lp img.ic{height:22px}
+.imq .tr span.lp img.tall{height:34px;margin:-4px 0}
+.imq .tr span{transition:border-color .25s,box-shadow .25s}
+.imq .tr span:hover{border-color:rgba(var(--ac),.6);box-shadow:0 10px 24px -16px rgba(var(--sh),.55)}
+
+/* buttons: a soft press on click */
+.btn{transition:transform .18s cubic-bezier(.23,1,.32,1),background-color .2s,color .2s,box-shadow .2s,border-color .2s}
+.btn:active{transform:scale(.97)}
+/* keyboard focus: a clear gold ring */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* cards: one consistent, softer hover shadow */
+.card:hover,.seg:hover,.step:hover{box-shadow:0 1px 2px rgba(var(--sh),.06),0 18px 40px -22px rgba(var(--sh),.35)}
+
+/* FAQ: answers fade in as they open */
+.qa .ans p{opacity:0;transition:opacity .3s ease .05s}
+.qa.open .ans p{opacity:1}
+
+/* ===== Fixes ===== */
+html,body{overflow-x:clip}
+.vm-note{contain:paint}
+#playbook .wrap>*,.pb,.pb-tabs{min-width:0;max-width:100%}
+.ft a{min-height:40px}
+.ind-cta{min-height:44px;display:inline-flex;align-items:center}
+.legal .toc a{display:inline-block;padding:10px 6px;margin:0 6px 0 0}
+.crow a{display:inline-flex;align-items:center;min-height:44px}
+a[href^="tel:"]{white-space:nowrap}
+.calc input[type=range],.field input[type=range]{height:44px}
+@media (max-width:420px){.ft-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.tstat{padding:20px 16px!important}}
+@media (max-width:380px){.trust .wrap{grid-template-columns:1fr}}
+@media (max-width:380px){
+  .ctas .btn{white-space:normal;text-align:center;max-width:100%}
+  .hero .txt{max-width:100%;min-width:0}
+  .ix{font-size:12.5px;padding:10px;gap:8px}.ix-i{width:32px;height:32px}
+}
+@media (prefers-reduced-motion:reduce){.btn:active{transform:none}.qa .ans p{transition:none}}
+/* "On this page" bar */
+.onpage{position:sticky;top:var(--hdh,72px);transition:top .45s cubic-bezier(.16,1,.3,1);z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.op-in{max-width:var(--max);margin:0 auto;padding:0 var(--g);display:flex;align-items:center;gap:18px;min-height:56px}
+.op-l{flex:none;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink)}
+.op-s{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.op-s::-webkit-scrollbar{display:none}
+.op-s button{flex:none;font:inherit;font-size:14px;font-weight:500;color:var(--mute);background:none;border:0;border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer;transition:background-color .2s,color .2s;white-space:nowrap}
+.op-s button:hover{color:var(--navy);background:var(--stone)}
+.op-s button.on{color:var(--navy);background:var(--gold-soft);box-shadow:inset 0 0 0 1px rgba(var(--ac),.45)}
+@media (max-width:700px){.op-l{display:none}.op-in{min-height:52px;padding-right:0}.op-s{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:28px}}
+/* service cards are links */
+a.card.svc{text-decoration:none;color:inherit;display:flex;flex-direction:column}
+a.card.svc .more{margin-top:auto;padding-top:16px;font-size:14px;font-weight:600;color:var(--gold-ink);display:inline-flex;gap:6px}
+a.card.svc .more span{transition:transform .25s cubic-bezier(.23,1,.32,1)}
+a.card.svc:hover .more span{transform:translateX(4px)}
+/* contact: what happens next */
+.next{list-style:none;margin:22px 0 18px;padding:0;display:grid;gap:14px}
+.next li{display:flex;gap:14px;align-items:flex-start}
+.next b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);font-size:13px}
+.next span{display:flex;flex-direction:column;font-size:14.5px;color:var(--mute);line-height:1.5}
+.next strong{color:var(--navy);font-weight:600;font-size:15px}
+/* Learning page */
+.lmod{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,3vw,36px)}
+.lm-h{display:flex;gap:22px;align-items:flex-start;max-width:820px}
+.lm-n{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);font-weight:700;font-size:17px;letter-spacing:.02em}
+.lm-h .h2{margin:0 0 8px}
+.lm-h p{margin:0;color:var(--mute);font-size:16.5px}
+.lm-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lm-g.lm-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px;position:relative;transition:border-color .3s,box-shadow .3s}
+.lc::before{content:'';position:absolute;left:28px;top:0;width:36px;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+.lc:hover{border-color:rgba(var(--ac),.55);box-shadow:0 1px 2px rgba(var(--sh),.06),0 18px 40px -22px rgba(var(--sh),.35)}
+.lc h3{font-size:18px;font-weight:600;color:var(--navy);margin:6px 0 0;line-height:1.35}
+.lc p{margin:0;color:var(--mute);font-size:15px;line-height:1.6}
+.cert{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.cert .h2{color:#fff;margin:14px 0 14px}
+.cert .lead{color:var(--od1)}
+.cert-c{border:1px solid rgba(var(--ac),.35);border-radius:16px;padding:28px;background:rgba(255,255,255,.04);display:flex;flex-direction:column;gap:20px}
+.cert-c ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cert-c li{color:#fff;font-size:15.5px;display:flex;gap:12px;align-items:center}
+.cert-c li::before{content:'';flex:none;width:8px;height:8px;transform:rotate(45deg);background:var(--gold)}
+.cert-c .btn{align-self:flex-start}
+@media (max-width:900px){.lm-g,.lm-g.lm-2{grid-template-columns:1fr}.cert{grid-template-columns:1fr}}
+@media (max-width:560px){.lm-h{gap:14px}.lm-n{width:44px;height:44px;font-size:15px}}
+/* ===== Depth layer (Dec 2026): soft 3D on the original design ===== */
+:root{
+ --d-rest:0 1px 1px rgba(var(--sh),.04),0 2px 4px rgba(var(--sh),.04),0 10px 18px -10px rgba(var(--sh),.14);
+ --d-up:0 2px 2px rgba(var(--sh),.05),0 10px 18px -8px rgba(var(--sh),.12),0 32px 56px -28px rgba(var(--sh),.42);
+}
+/* surfaces sit slightly off the page and rise on hover */
+.card:not([style*="navy"]),.step,.seg,.lg,.lc,.formcard,.tbl-wrap,.ind{box-shadow:var(--d-rest)}
+.card:hover,.step:hover,.seg:hover,.lg:hover,.lc:hover{box-shadow:var(--d-up)}
+.lc{transition:border-color .3s,box-shadow .45s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1)}
+.lc:hover{transform:translateY(-4px)}
+/* pointer tilt (desktop only, set by script) */
+.tilt{transform-style:preserve-3d;will-change:transform}
+.tilt.tilting{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)!important;transition:transform .12s linear,box-shadow .45s,border-color .3s!important}
+/* icon chips: raised, with a lit top edge */
+.ico{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 1px 2px rgba(var(--sh),.08),0 6px 12px -6px rgba(var(--ac),.55)}
+.lm-n{box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 0 -1px #050F1F,0 12px 22px -10px rgba(var(--sh),.6)}
+/* buttons: a little thickness, pressed in on click */
+.btn-g{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 #A3833A,0 12px 22px -12px rgba(var(--sh),.55)}
+.btn-n{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 3px 0 #050F1F,0 12px 22px -12px rgba(var(--sh),.55)}
+.btn-g:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 5px 0 #A3833A,0 18px 28px -14px rgba(var(--sh),.6)}
+.btn-n:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 5px 0 #050F1F,0 18px 28px -14px rgba(var(--sh),.6)}
+.btn-g:active,.btn-n:active{transform:translateY(2px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 1px 0 #050F1F,0 6px 12px -8px rgba(var(--sh),.5)}
+.nav a.btn.btn-n{box-shadow:0 2px 0 #050F1F,0 8px 16px -10px rgba(var(--sh),.5)}
+/* hero: the pipeline card floats in 3D and the scene shifts with the pointer */
+@media (min-width:1061px){
+ .hero .wrap{perspective:1400px}
+ .pipe{transform-origin:50% 50%;transform:rotateY(var(--pry,-9deg)) rotateX(var(--prx,4deg))!important;transition:transform .5s cubic-bezier(.16,1,.3,1)!important;
+   box-shadow:inset 0 1px 0 rgba(255,255,255,.22),1px 0 0 rgba(255,255,255,.06),0 2px 0 rgba(255,255,255,.04),18px 30px 60px -24px rgba(0,0,0,.7),0 60px 90px -50px rgba(0,0,0,.6)!important}
+ .pipe::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--gx,30%) var(--gy,0%),rgba(255,255,255,.12),transparent 55%)}
+ .hero .bg{translate:var(--hx,0px) var(--hy,0px);scale:1.04;transition:translate .8s cubic-bezier(.16,1,.3,1)}
+ .hero .txt{translate:calc(var(--hx,0px) * -.35) calc(var(--hy,0px) * -.35);transition:translate .8s cubic-bezier(.16,1,.3,1)}
+}
+.hero{overflow:hidden}
+/* key results: tiles step forward from the band */
+.tstat .n{text-shadow:0 2px 0 rgba(0,0,0,.25),0 10px 24px rgba(0,0,0,.35)}
+/* dark CTA cards and certificate card read as raised panels */
+.cert-c{box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.7)}
+@media (prefers-reduced-motion:reduce){
+ .tilt.tilting{transform:none!important}
+ .hero .bg,.hero .txt{translate:none!important}
+ .pipe{transform:rotateY(-9deg) rotateX(4deg)!important}
+}
 </style>
 </head>
 <body>
@@ -713,9 +851,10 @@ textarea.f{min-height:110px;line-height:1.5}
 <a href="#home" class="brand" aria-label="ArcturusRidge home"><img src="assets/logo-horizontal-navy.svg" alt="ArcturusRidge Corporate Services"></a>
 <nav class="nav" aria-label="Main">
 <a href="#home" data-nav="home">Home</a>
-<div class="dd"><a href="#how-it-works" data-nav="how-it-works pricing">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#how-it-works" role="menuitem">The process</a><a href="#vendor-master" role="menuitem">Vendor master</a><a href="#playbook" role="menuitem">Execution playbook</a><a href="#pricing" role="menuitem">Pricing</a><a href="/insights/" role="menuitem">Insights</a></div></div>
+<div class="dd"><a href="#how-it-works" data-nav="how-it-works">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#how-it-works" role="menuitem">The process</a><a href="#vendor-master" role="menuitem">Vendor master</a><a href="#playbook" role="menuitem">Execution playbook</a><a href="/insights/" role="menuitem">Insights</a></div></div>
+<a href="#pricing" data-nav="pricing">Pricing</a>
 <a href="#industries" data-nav="industries">Industries</a>
-<div class="dd"><a href="#about" data-nav="about contact">About<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#about" role="menuitem">About us</a><a href="#vision" role="menuitem">Vision &amp; mission</a><a href="#experience" role="menuitem">Our experience</a><a href="#faq" role="menuitem">FAQs</a><a href="#contact" role="menuitem">Contact</a></div></div>
+<div class="dd"><a href="#about" data-nav="about contact learning">About<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#about" role="menuitem">About us</a><a href="#vision" role="menuitem">Vision &amp; mission</a><a href="#experience" role="menuitem">Our experience</a><a href="#learning" role="menuitem">Learning</a><a href="#faq" role="menuitem">FAQs</a><a href="#contact" role="menuitem">Contact</a></div></div>
 <a href="#contact" class="btn btn-n">Free AP audit</a>
 </nav>
 <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="Open menu"><span></span><span></span></button>
@@ -724,10 +863,11 @@ textarea.f{min-height:110px;line-height:1.5}
 <nav class="mmenu" id="mmenu" aria-label="Mobile">
 <a href="#home">Home</a>
 <a href="#how-it-works">How it works</a>
-<a href="#pricing" class="sub">Pricing</a>
+<a href="#pricing">Pricing</a>
 <a href="/insights/" class="sub">Insights</a>
 <a href="#industries">Industries</a>
 <a href="#about">About</a>
+<a href="#learning" class="sub">Learning</a>
 <a href="#faq" class="sub">FAQs</a>
 <a href="#contact" class="sub">Contact</a>
 <a href="#contact" class="btn btn-g">Request a free AP audit</a>
@@ -791,11 +931,11 @@ textarea.f{min-height:110px;line-height:1.5}
 <div class="wrap">
 <div class="head rv"><span class="eyebrow">What we do</span><h2 class="h2">Core services</h2></div>
 <div class="grid g3" id="svcGrid">
-<div class="card rv"><span class="num">01</span><h3 class="h3">Invoice capture &amp; digitisation</h3><p>Multi-channel intake — email, EDI, vendor portals and paper — using OCR and automated data extraction with 99.9% accuracy.</p></div>
-<div class="card rv d1"><span class="num">02</span><h3 class="h3">Vendor master &amp; onboarding</h3><p>Verified supplier set-up with tax checks, duplicate screening and call-back bank validation — so every payment goes to the right party.</p></div>
-<div class="card rv d2"><span class="num">03</span><h3 class="h3">Exception handling &amp; vendor helpdesk</h3><p>Dedicated specialists resolve discrepancies directly with your suppliers — no more endless email chains for your team.</p></div>
-<div class="card rv"><span class="num">04</span><h3 class="h3">Payment scheduling &amp; execution</h3><p>Timely batch processing (NEFT/RTGS, ACH, wire, virtual cards) aligned with your cash-flow goals and early-payment discount windows.</p></div>
-<div class="card rv d1"><span class="num">05</span><h3 class="h3">Tax compliance &amp; audit readiness</h3><p>Built-in validation for GST/TDS (India), VAT with digital audit trails and monthly vendor statement reconciliations.</p></div>
+<a href="#how-it-works" class="card svc rv"><span class="num">01</span><h3 class="h3">Invoice capture &amp; digitisation</h3><p>Multi-channel intake — email, EDI, vendor portals and paper — using OCR and automated data extraction with 99.9% accuracy.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
+<a href="#vendor-master" class="card svc rv d1"><span class="num">02</span><h3 class="h3">Vendor master &amp; onboarding</h3><p>Verified supplier set-up with tax checks, duplicate screening and call-back bank validation — so every payment goes to the right party.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
+<a href="#how-it-works" class="card svc rv d2"><span class="num">03</span><h3 class="h3">Exception handling &amp; vendor helpdesk</h3><p>Dedicated specialists resolve discrepancies directly with your suppliers — no more endless email chains for your team.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
+<a href="#coverage" class="card svc rv"><span class="num">04</span><h3 class="h3">Payment scheduling &amp; execution</h3><p>Timely batch processing (NEFT/RTGS, ACH, wire, virtual cards) aligned with your cash-flow goals and early-payment discount windows.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
+<a href="#coverage" class="card svc rv d1"><span class="num">05</span><h3 class="h3">Tax compliance &amp; audit readiness</h3><p>Built-in validation for GST/TDS (India), VAT with digital audit trails and monthly vendor statement reconciliations.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
 <a href="#how-it-works" class="card rv d2" style="background:var(--navy);border-color:var(--navy);text-decoration:none;justify-content:space-between"><span class="num" style="color:var(--gold)">How it works</span><h3 class="h3" style="color:#fff">See how AI and our specialists process every invoice</h3><span style="color:var(--gold);font-weight:600;font-size:14.5px">Learn more →</span></a>
 </div>
 </div>
@@ -821,7 +961,7 @@ textarea.f{min-height:110px;line-height:1.5}
 <section class="sec tight stone">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
 <div class="head rv" style="margin-bottom:0"><span class="eyebrow">Compatibility</span><h2 class="h2">Seamless integration with your existing tech stack</h2><p class="lead">No need to migrate systems. Our team works directly inside your environment.</p></div>
-<div class="imq rv d1" aria-label="Supported systems: SAP S/4HANA, SAP Ariba, SAP Concur, Microsoft Dynamics, Oracle NetSuite, IFS, SDMS, Concorde, IPS, Mainframe, TLM, QuickBooks, Tally Prime, Coupa"><div class="tr"><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>SAP Concur</span><span><b>◆</b>Microsoft Dynamics</span><span><b>◆</b>Oracle NetSuite</span><span><b>◆</b>IFS</span><span><b>◆</b>SDMS</span><span aria-hidden="true" style="display:contents"><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>SAP Concur</span><span><b>◆</b>Microsoft Dynamics</span><span><b>◆</b>Oracle NetSuite</span><span><b>◆</b>IFS</span><span><b>◆</b>SDMS</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>SAP Concur</span><span><b>◆</b>Microsoft Dynamics</span><span><b>◆</b>Oracle NetSuite</span><span><b>◆</b>IFS</span><span><b>◆</b>SDMS</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>SAP Concur</span><span><b>◆</b>Microsoft Dynamics</span><span><b>◆</b>Oracle NetSuite</span><span><b>◆</b>IFS</span><span><b>◆</b>SDMS</span></span></div><div class="tr rev"><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span><b>◆</b>QuickBooks</span><span><b>◆</b>Tally Prime</span><span><b>◆</b>Coupa</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span aria-hidden="true" style="display:contents"><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span><b>◆</b>QuickBooks</span><span><b>◆</b>Tally Prime</span><span><b>◆</b>Coupa</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span><b>◆</b>QuickBooks</span><span><b>◆</b>Tally Prime</span><span><b>◆</b>Coupa</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span><b>◆</b>QuickBooks</span><span><b>◆</b>Tally Prime</span><span><b>◆</b>Coupa</span><span><b>◆</b>SAP S/4HANA</span><span><b>◆</b>SAP Ariba</span></span></div></div>
+<div class="imq rv d1" aria-label="Supported systems: SAP S/4HANA, SAP Ariba, SAP Concur, Microsoft Dynamics, Oracle NetSuite, IFS, SDMS, Concorde, IPS, Mainframe, TLM, QuickBooks, Tally Prime, Coupa"><div class="tr"><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span class="lp"><img src="assets/erp/sap-concur.png" alt="SAP Concur" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/microsoft-dynamics.png" alt="Microsoft Dynamics" height="34" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/oracle-netsuite.png" alt="Oracle NetSuite" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/ifs.png" alt="IFS" height="26" decoding="async"></span><span><b>◆</b>SDMS</span><span aria-hidden="true" style="display:contents"><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span class="lp"><img src="assets/erp/sap-concur.png" alt="SAP Concur" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/microsoft-dynamics.png" alt="Microsoft Dynamics" height="34" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/oracle-netsuite.png" alt="Oracle NetSuite" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/ifs.png" alt="IFS" height="26" decoding="async"></span><span><b>◆</b>SDMS</span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span class="lp"><img src="assets/erp/sap-concur.png" alt="SAP Concur" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/microsoft-dynamics.png" alt="Microsoft Dynamics" height="34" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/oracle-netsuite.png" alt="Oracle NetSuite" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/ifs.png" alt="IFS" height="26" decoding="async"></span><span><b>◆</b>SDMS</span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span class="lp"><img src="assets/erp/sap-concur.png" alt="SAP Concur" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/microsoft-dynamics.png" alt="Microsoft Dynamics" height="34" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/oracle-netsuite.png" alt="Oracle NetSuite" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/ifs.png" alt="IFS" height="26" decoding="async"></span><span><b>◆</b>SDMS</span></span></div><div class="tr rev"><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span class="lp"><img class="ic" src="assets/erp/quickbooks.png" alt="" height="22" decoding="async">QuickBooks</span><span class="lp"><img class="ic" src="assets/erp/tally-prime.png" alt="" height="22" decoding="async">Tally Prime</span><span class="lp"><img src="assets/erp/coupa.png" alt="Coupa" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span aria-hidden="true" style="display:contents"><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span class="lp"><img class="ic" src="assets/erp/quickbooks.png" alt="" height="22" decoding="async">QuickBooks</span><span class="lp"><img class="ic" src="assets/erp/tally-prime.png" alt="" height="22" decoding="async">Tally Prime</span><span class="lp"><img src="assets/erp/coupa.png" alt="Coupa" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span class="lp"><img class="ic" src="assets/erp/quickbooks.png" alt="" height="22" decoding="async">QuickBooks</span><span class="lp"><img class="ic" src="assets/erp/tally-prime.png" alt="" height="22" decoding="async">Tally Prime</span><span class="lp"><img src="assets/erp/coupa.png" alt="Coupa" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span><span><b>◆</b>Concorde</span><span><b>◆</b>IPS</span><span><b>◆</b>Mainframe</span><span><b>◆</b>TLM</span><span class="lp"><img class="ic" src="assets/erp/quickbooks.png" alt="" height="22" decoding="async">QuickBooks</span><span class="lp"><img class="ic" src="assets/erp/tally-prime.png" alt="" height="22" decoding="async">Tally Prime</span><span class="lp"><img src="assets/erp/coupa.png" alt="Coupa" height="26" decoding="async"></span><span class="lp"><img class="tall" src="assets/erp/sap-s4hana.png" alt="SAP S/4HANA" height="34" decoding="async"></span><span class="lp"><img src="assets/erp/sap-ariba.png" alt="SAP Ariba" height="26" decoding="async"></span></span></div></div>
 </div>
 </section>
 
@@ -1141,6 +1281,80 @@ textarea.f{min-height:110px;line-height:1.5}
 </section>
 </div>
 
+
+<!-- ================= LEARNING ================= -->
+<div class="page" data-page="learning">
+<section class="phead">
+<div class="wrap">
+<span class="eyebrow">Learning</span>
+<h1 class="h1" style="color:var(--navy);max-width:920px">Procure-to-pay, <span class="gold">explained step by step.</span></h1>
+<p class="lead">The knowledge our specialists work with every day, from the first purchase request to the month-end close. It's organised in four modules, plus certificate courses for AP specialists and managers.</p>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="lmod rv" id="learn-procurement">
+<div class="lm-h"><span class="lm-n">01</span><div><h2 class="h2">Procurement &amp; purchasing</h2><p>Where every payable starts: the request, the order and the proof of delivery.</p></div></div>
+<div class="lm-g">
+<article class="lc"><h3>Purchase Requisition (PR) &amp; Purchase Order (PO)</h3><p>How internal departments raise buying requests, how budgets are approved, and how legally binding POs are issued to suppliers.</p></article>
+<article class="lc"><h3>Goods Receipt Note (GRN) / Service Entry</h3><p>How receiving teams verify physical deliveries or completed services before AP can clear a bill.</p></article>
+<article class="lc"><h3>PO vs. Non-PO Purchases</h3><p>Distinguishing contracted spend backed by a PO from recurring or direct expenses, such as utilities or legal fees, that are processed without one.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec stone">
+<div class="wrap">
+<div class="lmod rv" id="learn-vendor">
+<div class="lm-h"><span class="lm-n">02</span><div><h2 class="h2">Vendor master management</h2><p>A clean vendor file is the first defence against duplicate payments and fraud.</p></div></div>
+<div class="lm-g lm-2">
+<article class="lc"><h3>Vendor Onboarding &amp; KYC</h3><p>Collecting and verifying legal business names, tax registrations (such as GSTIN and PAN) and bank details.</p></article>
+<article class="lc"><h3>Master File Hygiene</h3><p>Updating payment terms, blocking inactive or duplicate vendors, and enforcing strict controls over bank account change requests to prevent fraud.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="lmod rv" id="learn-invoice">
+<div class="lm-h"><span class="lm-n">03</span><div><h2 class="h2">Invoice processing</h2><p>Turning a supplier's bill into a verified, approved liability.</p></div></div>
+<div class="lm-g">
+<article class="lc"><h3>Invoice Capture &amp; Indexing</h3><p>Extracting header and line-item data from paper, PDF, EDI or e-invoicing portals while checking for duplicate invoice numbers.</p></article>
+<article class="lc"><h3>Two-Way &amp; Three-Way Matching</h3><p>Comparing the vendor invoice against the Purchase Order (2-way) and the Goods Receipt Note (3-way) to confirm prices and quantities align within approved tolerance limits.</p></article>
+<article class="lc"><h3>Exception &amp; Dispute Handling</h3><p>Investigating price variances, quantity shortfalls or missing GRNs, and issuing Debit Notes or requesting Credit Memos.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec stone">
+<div class="wrap">
+<div class="lmod rv" id="learn-payments">
+<div class="lm-h"><span class="lm-n">04</span><div><h2 class="h2">Payments &amp; month-end close</h2><p>Paying on time, protecting cash and closing the books cleanly.</p></div></div>
+<div class="lm-g">
+<article class="lc"><h3>Payment Runs &amp; Methods</h3><p>Scheduling batch payments via NEFT/RTGS, ACH, wire transfers, cheques or corporate P-cards based on vendor payment terms (e.g. Net 30).</p></article>
+<article class="lc"><h3>Working Capital Optimisation</h3><p>Capturing early-payment discounts (e.g. 2/10 Net 30) and managing Days Payable Outstanding (DPO).</p></article>
+<article class="lc"><h3>Reconciliation &amp; Month-End Close</h3><p>Reconciling vendor statements against sub-ledgers, clearing open items and estimating unbilled accruals.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec navybg" id="certifications">
+<div class="wrap cert rv">
+<div><span class="eyebrow">Certificate courses</span><h2 class="h2">Professional certifications</h2>
+<p class="lead">Programs like the Certified Procure to Pay Practitioner (CP2P) offer structured self-paced modules and global credentials for AP specialists and managers.</p></div>
+<div class="cert-c">
+<ul><li>Self-paced, structured modules</li><li>Globally recognised credentials</li><li>For AP specialists and managers</li></ul>
+<a href="#contact" class="btn btn-g">Ask about certificate courses</a>
+</div>
+</div>
+</section>
+</div>
+
 <!-- ================= CONTACT ================= -->
 <div class="page" data-page="contact">
 <section class="sec" style="padding-bottom:clamp(56px,7vw,88px)">
@@ -1149,6 +1363,11 @@ textarea.f{min-height:110px;line-height:1.5}
 <span class="eyebrow">Contact</span>
 <h1 class="h1" style="color:var(--navy);font-size:clamp(34px,4.4vw,56px)">Get your custom FTE quote</h1>
 <p class="lead">Tell us your monthly invoice volume and ERP. We'll reply within 24 hours with a per-FTE quote and sample specialist profiles.</p>
+<ol class="next" aria-label="What happens next">
+<li><b>1</b><span><strong>Send your details</strong>Takes under a minute.</span></li>
+<li><b>2</b><span><strong>We reply within 24 hours</strong>A specialist reviews your volume and ERP.</span></li>
+<li><b>3</b><span><strong>Get your quote</strong>A per-FTE quote and sample specialist profiles.</span></li>
+</ol>
 <div style="margin-top:4px">
 <div class="crow"><span>Email</span><a href="mailto:support@arcturusridge.com">support@arcturusridge.com</a></div>
 <div class="crow"><span>Phone</span><a href="tel:+917806894099">+91 78068 94099</a></div>
@@ -1302,7 +1521,7 @@ textarea.f{min-height:110px;line-height:1.5}
 <div class="wrap">
 <div class="ft-grid">
 <div style="display:flex;flex-direction:column;gap:20px"><img class="ft-logo" src="assets/logo-full-white.svg" alt="ArcturusRidge Corporate Services"><p style="max-width:320px;font-size:14px">Your dedicated accounts payable team — working inside your ERP from Day 1.</p></div>
-<div><h4>Explore</h4><div style="display:flex;flex-direction:column"><a href="#home">Home</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="/insights/">Insights</a><a href="#industries">Industries</a><a href="#about">About us</a><a href="#faq">FAQ</a></div></div>
+<div><h4>Explore</h4><div style="display:flex;flex-direction:column"><a href="#home">Home</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="/insights/">Insights</a><a href="#industries">Industries</a><a href="#about">About us</a><a href="#learning">Learning</a><a href="#faq">FAQ</a></div></div>
 <div><h4>Get started</h4><div style="display:flex;flex-direction:column"><a href="#contact">Free AP audit</a><a href="#savings">Value generation</a><a href="#contact">Custom FTE quote</a></div></div>
 <div><h4>Contact</h4><p style="font-size:14px;line-height:1.9"><a href="mailto:support@arcturusridge.com">support@arcturusridge.com</a><br><a href="tel:+917806894099">+91 78068 94099</a></p></div>
 </div>
@@ -1318,8 +1537,8 @@ textarea.f{min-height:110px;line-height:1.5}
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var pages = {}; $$('.page').forEach(function (p) { pages[p.dataset.page] = p; });
   // section anchors that live inside a page
-  var SECTIONS = { 'ind-automotive': 'industries', 'ind-banking': 'industries', 'ind-healthcare': 'industries', 'ind-travel': 'industries', 'ind-insurance': 'industries', 'ind-manufacturing': 'industries', 'ind-retail': 'industries', 'ind-telecom': 'industries', savings: 'pricing', 'vendor-master': 'how-it-works', playbook: 'how-it-works', coverage: 'how-it-works', faq: 'about', vision: 'about', experience: 'about' };
-  var TITLES = { home: 'ArcturusRidge — Streamlined Payables Management', 'how-it-works': 'How it works — ArcturusRidge', pricing: 'Pricing — ArcturusRidge', industries: 'Industries — ArcturusRidge', about: 'About us — ArcturusRidge', contact: 'Contact — ArcturusRidge', privacy: 'Privacy Policy — ArcturusRidge', terms: 'Terms of Use — ArcturusRidge' };
+  var SECTIONS = { 'ind-automotive': 'industries', 'ind-banking': 'industries', 'ind-healthcare': 'industries', 'ind-travel': 'industries', 'ind-insurance': 'industries', 'ind-manufacturing': 'industries', 'ind-retail': 'industries', 'ind-telecom': 'industries', savings: 'pricing', 'vendor-master': 'how-it-works', playbook: 'how-it-works', coverage: 'how-it-works', faq: 'about', vision: 'about', experience: 'about', certifications: 'learning' };
+  var TITLES = { home: 'ArcturusRidge — Streamlined Payables Management', 'how-it-works': 'How it works — ArcturusRidge', pricing: 'Pricing — ArcturusRidge', industries: 'Industries — ArcturusRidge', about: 'About us — ArcturusRidge', learning: 'Learning — ArcturusRidge', contact: 'Contact — ArcturusRidge', privacy: 'Privacy Policy — ArcturusRidge', terms: 'Terms of Use — ArcturusRidge' };
   var current = null;
 
   /* reveal on scroll */
@@ -1671,6 +1890,69 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var id=en.target.id,key='arc-sec-'+id;if(SEC_TIPS[id]&&!ss.get(key)&&ss.get('arc-seen')){ss.set(key,'1');say(SEC_TIPS[id],4500)}})},{threshold:.45});
     Object.keys(SEC_TIPS).forEach(function(id){var t=document.getElementById(id);if(t)io.observe(t)})}
   renderChips();
+})();
+</script>
+<script>
+document.querySelectorAll('img[src*="flagcdn.com"]').forEach(function(i){i.addEventListener('error',function(){i.style.visibility='hidden'});if(i.complete&&!i.naturalWidth)i.style.visibility='hidden'});
+</script>
+<script>
+(function(){
+/* "On this page" bar on the long pages */
+var MAP={
+ 'how-it-works':[['How every invoice','4 stages'],['AI speed','AI + specialists'],['Every part','What we cover'],['Vendor master','Vendor master'],['Four risks','Risk controls'],['The standard procedures','Playbook'],['Our 4-step transition','Transition']],
+ 'pricing':[['Why a dedicated','FTE vs. others'],['Concrete value','Savings calculator'],['Meet your dedicated','Your AP pod'],['What’s included','What’s included'],["What's included",'What’s included'],['Committed SLA','SLAs'],['Your team, live','Get started']],
+ 'learning':[['Procurement','Procurement'],['Vendor master management','Vendor master'],['Invoice processing','Invoices'],['Payments','Payments & close'],['Professional certifications','Certifications']],
+ 'about':[['Why we exist','Vision & mission'],['Experience from','Experience'],['Frequently asked','FAQs'],['Talk to our team','Contact']]
+};
+var hd=document.getElementById('hd'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function hdh(){return hd?hd.offsetHeight:72}
+Object.keys(MAP).forEach(function(pg){
+ var page=document.querySelector('.page[data-page="'+pg+'"]');if(!page)return;
+ var items=[],seen={};
+ page.querySelectorAll('h2').forEach(function(h2){var t=h2.textContent.trim();MAP[pg].forEach(function(m){if(t.indexOf(m[0])===0&&!seen[m[1]]){var sec=h2.closest('section');if(sec){seen[m[1]]=1;items.push([sec,m[1]])}}})});
+ if(items.length<3)return;
+ var bar=document.createElement('nav');bar.className='onpage';bar.setAttribute('aria-label','On this page');
+ var inner='<div class="op-in"><span class="op-l">On this page</span><div class="op-s">';
+ items.forEach(function(it,i){inner+='<button type="button" data-i="'+i+'">'+it[1]+'</button>'});
+ bar.innerHTML=inner+'</div></div>';
+ var first=page.querySelector('section');first.parentNode.insertBefore(bar,first.nextSibling);
+ var btns=bar.querySelectorAll('button');
+ btns.forEach(function(b){b.addEventListener('click',function(){var s=items[+b.dataset.i][0];var y=s.getBoundingClientRect().top+scrollY-hdh()-bar.offsetHeight+2;scrollTo({top:y,behavior:reduce?'auto':'smooth'})})});
+ function spy(){if(!page.classList.contains('active'))return;var off=hdh()+bar.offsetHeight+40,k=-1;
+  items.forEach(function(it,i){if(it[0].getBoundingClientRect().top<=off)k=i});
+  btns.forEach(function(b,i){var on=i===k;if(on!==b.classList.contains('on')){b.classList.toggle('on',on);if(on){b.setAttribute('aria-current','true');var sc=b.parentNode;sc.scrollTo({left:b.offsetLeft-sc.clientWidth/2+b.offsetWidth/2,behavior:reduce?'auto':'smooth'})}else b.removeAttribute('aria-current')}})}
+ addEventListener('scroll',spy,{passive:true});addEventListener('hashchange',function(){setTimeout(spy,200)});spy();
+});
+function setTop(){var b=hd?Math.max(0,hd.getBoundingClientRect().bottom):72;var v=(hd&&hd.classList.contains('hide'))?0:hdh();document.documentElement.style.setProperty('--hdh',v+'px')}
+setTop();addEventListener('resize',setTop);if(hd&&window.MutationObserver)new MutationObserver(setTop).observe(hd,{attributes:true,attributeFilter:['class']});
+/* contact form: a field clears its error as soon as it is fixed */
+var f=document.getElementById('form');
+if(f){var n=f.elements.namedItem('fullname'),m=f.elements.namedItem('email'),err=document.getElementById('formErr'),RE=/^\S+@\S+\.\S+$/;
+ function chk(el,ok){if(el.classList.contains('bad')&&ok){el.classList.remove('bad');if(!f.querySelector('.f.bad')&&err)err.textContent=''}}
+ n.addEventListener('input',function(){chk(n,!!n.value.trim())});
+ m.addEventListener('input',function(){chk(m,RE.test(m.value.trim()))});
+ m.addEventListener('blur',function(){var v=m.value.trim();if(v&&!RE.test(v)){m.classList.add('bad');if(err)err.textContent='That email address looks incomplete.'}});
+}
+})();
+</script>
+<script>
+(function(){
+var fine=matchMedia('(hover:hover) and (pointer:fine)').matches,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!fine||reduce)return;
+/* hero: card tilt, light sheen and a slight parallax */
+var hero=document.querySelector('.hero'),pipe=document.querySelector('.pipe');
+if(hero){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+ hero.style.setProperty('--hx',(x*-14).toFixed(1)+'px');hero.style.setProperty('--hy',(y*-10).toFixed(1)+'px');
+ if(pipe){var p=pipe.getBoundingClientRect();pipe.style.setProperty('--pry',(-9+x*10).toFixed(2)+'deg');pipe.style.setProperty('--prx',(4-y*8).toFixed(2)+'deg');
+  pipe.style.setProperty('--gx',((e.clientX-p.left)/p.width*100).toFixed(0)+'%');pipe.style.setProperty('--gy',((e.clientY-p.top)/p.height*100).toFixed(0)+'%')}});
+ hero.addEventListener('pointerleave',function(){['--hx','--hy'].forEach(function(k){hero.style.removeProperty(k)});if(pipe)['--pry','--prx','--gx','--gy'].forEach(function(k){pipe.style.removeProperty(k)})})}
+/* cards tilt gently toward the pointer */
+document.querySelectorAll('#svcGrid .card, .page[data-page="home"] .grid .card, .lc, .vm .card').forEach(function(c){
+ c.classList.add('tilt');
+ c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  c.style.setProperty('--ry',(x*6).toFixed(2)+'deg');c.style.setProperty('--rx',(-y*6).toFixed(2)+'deg');c.classList.add('tilting')});
+ c.addEventListener('pointerleave',function(){c.classList.remove('tilting')});
+});
 })();
 </script>
 </body>
