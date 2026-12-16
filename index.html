@@ -840,6 +840,188 @@ a.card.svc:hover .more span{transform:translateX(4px)}
  .hero .bg,.hero .txt{translate:none!important}
  .pipe{transform:rotateY(-9deg) rotateX(4deg)!important}
 }
+/* ===== Top bar (Dec 2026) ===== */
+@keyframes hdDrop{from{transform:translateY(-100%)}to{transform:none}}
+@keyframes hdItem{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes hdSheen{0%,72%{background-position:120% 0}100%{background-position:-20% 0}}
+.hd{animation:hdDrop .7s cubic-bezier(.16,1,.3,1) backwards}
+.hd .brand,.nav>a,.nav>.dd{animation:hdItem .6s cubic-bezier(.16,1,.3,1) backwards}
+.hd .brand{animation-delay:.15s}
+.nav>*:nth-child(1){animation-delay:.22s}.nav>*:nth-child(2){animation-delay:.27s}.nav>*:nth-child(3){animation-delay:.32s}
+.nav>*:nth-child(4){animation-delay:.37s}.nav>*:nth-child(5){animation-delay:.42s}.nav>*:nth-child(6){animation-delay:.48s}
+/* glass bar that tightens as you scroll, with a gold hairline */
+.hd{border-bottom-color:transparent;transition:transform .45s var(--ease2),background .35s,box-shadow .35s}
+.hd::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--ac),.55) 30%,rgba(var(--ac),.55) 70%,transparent);opacity:.35;transition:opacity .35s}
+.hd.scrolled::after{opacity:1}
+.hd.scrolled{background:rgba(255,255,255,.94)}
+.hd-in{transition:height .35s cubic-bezier(.16,1,.3,1)}
+.brand img{transition:height .35s cubic-bezier(.16,1,.3,1),transform .35s}
+.hd.scrolled .hd-in{height:62px}
+.hd.scrolled .brand img{height:33px}
+.brand:hover img{transform:translateY(-1px)}
+/* sliding gold ink under the menu */
+.nav{position:relative}
+.nav>a:not(.btn)::after,.nav>.dd>a::after{display:none}
+.nav-ink{position:absolute;left:0;bottom:6px;height:2px;width:0;border-radius:2px;background:var(--gold);box-shadow:0 0 10px rgba(var(--ac),.7);opacity:0;pointer-events:none;
+  transition:transform .45s cubic-bezier(.16,1,.3,1),width .45s cubic-bezier(.16,1,.3,1),opacity .25s}
+.nav-ink.on{opacity:1}
+.nav>a:not(.btn),.nav>.dd>a{transition:color .2s}
+.nav>a:not(.btn):hover,.nav>.dd:hover>a,.nav a[aria-current=page]{color:var(--navy)}
+.nav>a:not(.btn),.nav>.dd>a{color:#3a4a63}
+.nav a[aria-current=page]{font-weight:600}
+/* dropdown: unfolds from the top with a caret, items slide in */
+.dd-menu{transform-origin:24px 0;transform:translateY(8px) scale(.96);border-radius:14px;padding:8px;box-shadow:0 2px 4px rgba(var(--sh),.06),0 24px 48px -16px rgba(var(--sh),.28);
+  transition:opacity .22s,transform .35s cubic-bezier(.16,1,.3,1),visibility .22s}
+.dd-menu::before{content:'';position:absolute;top:-6px;left:28px;width:12px;height:12px;background:#fff;border-left:1px solid var(--line);border-top:1px solid var(--line);transform:rotate(45deg)}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{transform:none}
+.dd-menu a{position:relative;transition:background-color .2s,padding-left .25s cubic-bezier(.16,1,.3,1),color .2s;opacity:0;transform:translateY(-4px)}
+.dd:hover .dd-menu a,.dd:focus-within .dd-menu a{opacity:1;transform:none;transition:background-color .2s,padding-left .25s cubic-bezier(.16,1,.3,1),color .2s,opacity .3s,transform .35s cubic-bezier(.16,1,.3,1)}
+.dd:hover .dd-menu a:nth-child(2),.dd:focus-within .dd-menu a:nth-child(2){transition-delay:0s,0s,0s,.03s,.03s}
+.dd:hover .dd-menu a:nth-child(3),.dd:focus-within .dd-menu a:nth-child(3){transition-delay:0s,0s,0s,.06s,.06s}
+.dd:hover .dd-menu a:nth-child(4),.dd:focus-within .dd-menu a:nth-child(4){transition-delay:0s,0s,0s,.09s,.09s}
+.dd:hover .dd-menu a:nth-child(5),.dd:focus-within .dd-menu a:nth-child(5){transition-delay:0s,0s,0s,.12s,.12s}
+.dd-menu a::before{content:'';position:absolute;left:6px;top:50%;width:3px;height:0;border-radius:2px;background:var(--gold);transform:translateY(-50%);transition:height .25s cubic-bezier(.16,1,.3,1)}
+.dd-menu a:hover{background:var(--gold-soft);padding-left:18px;color:var(--navy)}
+.dd-menu a:hover::before{height:16px}
+/* call-to-action: a slow light sweep */
+.nav a.btn.btn-n{background-image:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);background-size:250% 100%;background-repeat:no-repeat;animation:hdItem .6s .5s cubic-bezier(.16,1,.3,1) backwards,hdSheen 7s 1.6s ease-in-out infinite}
+.nav a.btn.btn-n:hover{background-color:#13294A}
+/* phone menu button */
+.menu-btn{transition:background-color .25s,border-color .25s,transform .2s}
+.menu-btn:hover{border-color:var(--gold)}
+.menu-btn:active{transform:scale(.94)}
+.menu-open .menu-btn{background:var(--navy);border-color:var(--navy)}
+.menu-open .menu-btn span{background:var(--gold)}
+@media (prefers-reduced-motion:reduce){
+ .hd,.hd .brand,.nav>a,.nav>.dd,.nav a.btn.btn-n{animation:none!important}
+ .nav-ink,.dd-menu,.dd-menu a,.hd-in,.brand img{transition:none!important}
+}
+
+/* ===== nk-style layer: big type, quiet white space, cinematic navy bands ===== */
+:root{--nk-ease:cubic-bezier(.16,1,.3,1)}
+
+/* star mark (Arcturus 4-point) used before labels */
+.eyebrow::before{width:10px;height:10px;background:var(--gold);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+.eyebrow{letter-spacing:.16em;font-size:11.5px}
+
+/* headings: larger, tighter, bolder */
+.h2{font-size:clamp(30px,4.4vw,60px);font-weight:700;letter-spacing:-.04em;line-height:1.04}
+.head{max-width:900px}
+.h1{font-weight:700;letter-spacing:-.045em}
+
+/* nav: small uppercase, spaced */
+@media (min-width:1101px){
+ .nav>a:not(.btn),.nav .dd>a{font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+}
+
+/* ---------- Home hero: centred giant statement ---------- */
+.hero{min-height:min(880px,calc(100svh - 72px))}
+.hero .wrap{display:flex;justify-content:center}
+.hero .txt{max-width:1180px;align-items:center;text-align:center;gap:26px;margin:0 auto}
+.hero .h1{font-size:clamp(40px,7.2vw,104px);line-height:.98;letter-spacing:-.05em}
+.hero .lead{max-width:640px}
+.hero .ctas{justify-content:center;align-items:center;gap:28px}
+.hero .pipe{display:none}
+.hero .bg{filter:saturate(.9)}
+.hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(8,22,41,.55),rgba(8,22,41,.15) 70%,transparent)}
+.hero>.wrap{position:relative;z-index:2}
+
+/* text-link CTA (nk underlined link) */
+.btn.btn-o,.nk-link{background:none;border:0;border-radius:0;min-height:44px;padding:0 2px;color:#fff;text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:10px;position:relative}
+.btn.btn-o::before,.nk-link::before{content:'';position:absolute;left:2px;right:2px;bottom:8px;height:1.5px;background:var(--gold);transform-origin:left;transition:transform .45s var(--nk-ease)}
+.btn.btn-o:hover::before,.nk-link:hover::before{transform:scaleX(.35)}
+.btn.btn-o:hover{background:none;transform:none}
+.btn.btn-o::after{display:none}
+.nk-link svg{transition:transform .3s var(--nk-ease)}
+.nk-link:hover svg{transform:translateX(4px)}
+.nk-link.ink{color:var(--navy)}
+.sec:not(.navybg):not(.dark) .btn.btn-o{color:var(--navy)}
+
+/* ---------- big-number strip ---------- */
+.trust{background:#fff;color:var(--navy);border-bottom:1px solid var(--line)}
+.trust .wrap{gap:0}
+.tstat{padding:clamp(36px,4.5vw,60px) 28px;border-left:1px solid var(--line)}
+.tstat .n{text-shadow:none!important;font-size:clamp(38px,4.6vw,66px);font-weight:700;letter-spacing:-.05em;color:var(--navy);line-height:1}
+.tstat span:not(.n){margin-top:14px;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);line-height:1.6;max-width:240px}
+@media (max-width:900px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.tstat:nth-child(3){border-left:0;padding-left:0}.tstat:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:520px){.trust .wrap{grid-template-columns:1fr}.tstat{border-left:0!important;padding-left:0!important}.tstat+.tstat{border-top:1px solid var(--line)}}
+
+/* ---------- inner page heads: centred, huge ---------- */
+.phead::after{display:none}
+.phead{background:#fff;padding:clamp(72px,10vw,150px) 0 clamp(56px,7vw,100px)}
+.phead .wrap{align-items:center;text-align:center;gap:24px}
+.phead .h1{font-size:clamp(38px,6.4vw,92px)!important;line-height:1!important;max-width:1100px!important;margin:0 auto}
+.phead .lead{margin:0 auto}
+.ihero{min-height:min(720px,80svh);display:flex;align-items:center}
+.ihero .wrap{align-items:center;text-align:center}
+.ihero .h1{font-size:clamp(38px,6.4vw,92px);line-height:1;max-width:1100px;margin:0 auto}
+.ihero .lead{margin:0 auto}
+.ihero .bg{background-position:center 60%}
+.ihero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(8,22,41,.5),rgba(8,22,41,.72))}
+.ihero>.wrap{position:relative;z-index:2}
+
+/* ---------- cinematic statement band ---------- */
+.nk-band{position:relative;overflow:hidden;background:var(--navy3);color:#fff;min-height:min(820px,100svh);display:flex;align-items:center;isolation:isolate}
+.nk-band .nk-bg{position:absolute;inset:-6% 0;background-size:cover;background-position:center 70%;z-index:-3;transform:translateY(var(--nkpy,0px));will-change:transform}
+.nk-band::before{content:'';position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(8,22,41,.92) 0%,rgba(8,22,41,.35) 45%,rgba(8,22,41,.55) 100%)}
+.nk-band canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.nk-band .wrap{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(80px,10vw,140px)}
+.nk-state{font-size:clamp(40px,7.4vw,112px);font-weight:700;letter-spacing:-.05em;line-height:1.04;margin:0;max-width:1150px;text-wrap:balance}
+.nk-state .w{opacity:var(--o,1);transition:opacity .25s linear}
+.nk-dot{color:var(--gold)}
+.nk-band .eyebrow{color:var(--gold)}
+.nk-band p{max-width:600px;color:var(--od1);font-size:clamp(16px,1.3vw,18px);line-height:1.7;margin:0}
+.nk-pause{position:absolute;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,28px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(8,22,41,.4);color:#fff;display:grid;place-items:center;cursor:pointer;transition:border-color .2s,background .2s}
+.nk-pause:hover{border-color:var(--gold);background:rgba(8,22,41,.7)}
+.nk-pause:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- work-style media cards ---------- */
+.nk-work .nk-wh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.nk-work .nk-wh h2{font-size:clamp(48px,8vw,120px);font-weight:700;letter-spacing:-.055em;line-height:.9;color:var(--navy);margin:0}
+.nk-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.nk-card{display:flex;flex-direction:column;gap:18px;text-decoration:none;color:var(--navy)}
+.nk-card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:var(--navy)}
+.nk-card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s var(--nk-ease)}
+.nk-card:hover .ph img{transform:scale(1.03)}
+.nk-card .ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,22,41,.35))}
+.nk-card .t{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.nk-card b{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.nk-card b i{font-style:normal;color:var(--gold-ink);font-weight:600}
+.nk-card p{margin:6px 0 0;color:var(--body);font-size:15.5px;line-height:1.6}
+.nk-card .ar{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .3s,border-color .3s,color .3s}
+.nk-card:hover .ar{background:var(--navy);border-color:var(--navy);color:#fff}
+.nk-card:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:6px}
+@media (max-width:760px){.nk-cards{grid-template-columns:1fr}}
+
+/* ---------- footer "Let's talk." ---------- */
+.nk-talk{display:flex;align-items:center;justify-content:space-between;gap:24px;text-decoration:none;color:#fff;padding-bottom:clamp(40px,5vw,64px);margin-bottom:clamp(40px,5vw,64px);border-bottom:1px solid rgba(255,255,255,.12)}
+.nk-talk span.big{font-size:clamp(52px,10vw,150px);font-weight:700;letter-spacing:-.055em;line-height:.9}
+.nk-talk .ar{flex:none;width:clamp(56px,7vw,96px);height:clamp(56px,7vw,96px);border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:background .35s var(--nk-ease),border-color .35s,transform .35s var(--nk-ease)}
+.nk-talk:hover .ar{background:var(--gold);border-color:var(--gold);color:var(--navy3);transform:rotate(-45deg)}
+.ft a.nk-talk{display:flex;min-height:0;font-size:inherit}
+.ft a.nk-talk:hover{color:#fff}
+.nk-talk:focus-visible{outline:2px solid var(--gold);outline-offset:8px}
+
+/* full-width photo strips */
+.nk-strip{padding:0 0 clamp(56px,7vw,96px);background:#fff}
+.nk-strip.nk-strip-b{padding:clamp(8px,2vw,24px) 0 clamp(56px,7vw,96px)}
+.nk-strip .ph{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:21/9;background:var(--navy)}
+.nk-strip img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.nk-strip .ph{aspect-ratio:4/3}}
+
+/* learning certifications: ridge photo */
+.nk-ridgebg{position:relative;isolation:isolate;background:var(--navy3) url(assets/nk-ridge.jpg) center 70%/cover}
+.nk-ridgebg::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,22,41,.9),rgba(8,22,41,.7))}
+
+/* long sticky statements stay readable */
+.split .sticky .h2{font-size:clamp(30px,3.6vw,50px)}
+
+@media (prefers-reduced-motion:reduce){
+ .nk-band .nk-bg{transform:none}
+ .nk-state .w{opacity:1!important}
+ .nk-card .ph img,.nk-talk .ar{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -863,8 +1045,8 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <nav class="mmenu" id="mmenu" aria-label="Mobile">
 <a href="#home">Home</a>
 <a href="#how-it-works">How it works</a>
-<a href="#pricing">Pricing</a>
 <a href="/insights/" class="sub">Insights</a>
+<a href="#pricing">Pricing</a>
 <a href="#industries">Industries</a>
 <a href="#about">About</a>
 <a href="#learning" class="sub">Learning</a>
@@ -888,7 +1070,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <p class="lead in">We manage your end-to-end AP operations — from Vendor Masters and Invoice Validation to Payments, AP Accruals and Reconciliations.</p>
 <div class="ctas in">
 <a href="#contact" class="btn btn-g">Request a free AP process audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a href="#savings" class="btn btn-o">See your value generation</a>
+<a href="#savings" class="btn btn-o">See your value generation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </div>
 <aside class="pipe" aria-hidden="true"><h3>End-to-end AP</h3><ol><li style="--i:0"><i>1</i>Vendor masters</li><li style="--i:1"><i>2</i>Invoice validation</li><li style="--i:2"><i>3</i>Payments</li><li style="--i:3"><i>4</i>AP accruals</li><li style="--i:4"><i>5</i>Reconciliations</li></ol><div class="bar"><span></span></div><small>Managed inside your ERP, every day.</small></aside>
@@ -915,6 +1097,18 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 </div>
 </section>
 
+<section class="nk-band" aria-labelledby="nkS1">
+<div class="nk-bg" style="background-image:url(assets/nk-ridge.jpg)" aria-hidden="true"></div>
+<canvas aria-hidden="true"></canvas>
+<div class="wrap">
+<span class="eyebrow">Managed accounts payable</span>
+<h2 class="nk-state" id="nkS1">Every invoice, accounted for<span class="nk-dot">.</span></h2>
+<p>Vendor masters, invoice validation, payments, accruals and reconciliations, handled by your dedicated AP team inside your ERP.</p>
+<a href="#how-it-works" class="nk-link">See how it works <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<button class="nk-pause" type="button" aria-label="Pause star animation" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+</section>
+
 <section class="sec">
 <div class="wrap">
 <div class="head rv"><span class="eyebrow">Why us</span><h2 class="h2">Why choose a pure managed AP service?</h2></div>
@@ -937,6 +1131,16 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <a href="#coverage" class="card svc rv"><span class="num">04</span><h3 class="h3">Payment scheduling &amp; execution</h3><p>Timely batch processing (NEFT/RTGS, ACH, wire, virtual cards) aligned with your cash-flow goals and early-payment discount windows.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
 <a href="#coverage" class="card svc rv d1"><span class="num">05</span><h3 class="h3">Tax compliance &amp; audit readiness</h3><p>Built-in validation for GST/TDS (India), VAT with digital audit trails and monthly vendor statement reconciliations.</p><span class="more">Learn more <span aria-hidden="true">→</span></span></a>
 <a href="#how-it-works" class="card rv d2" style="background:var(--navy);border-color:var(--navy);text-decoration:none;justify-content:space-between"><span class="num" style="color:var(--gold)">How it works</span><h3 class="h3" style="color:#fff">See how AI and our specialists process every invoice</h3><span style="color:var(--gold);font-weight:600;font-size:14.5px">Learn more →</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec nk-work" aria-labelledby="nkW">
+<div class="wrap">
+<div class="nk-wh"><h2 id="nkW">The work<span class="nk-dot">.</span></h2><a href="#contact" class="nk-link ink">Request a free AP audit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="nk-cards">
+<a href="#pricing" class="nk-card"><div class="ph"><img src="assets/nk-office.jpg" alt="An accounts payable team working at their desks in the evening" loading="lazy" decoding="async" width="1600" height="900"></div><div class="t"><div><b>Dedicated AP pod <i>(Pricing)</i></b><p>One flat monthly rate per FTE, with a team that works only on your books.</p></div><span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+<a href="#about" class="nk-card"><div class="ph"><img src="assets/nk-partner.jpg" alt="Two business people shaking hands across a meeting table" loading="lazy" decoding="async" width="1400" height="1090"></div><div class="t"><div><b>Built by AP practitioners <i>(About)</i></b><p>A team that has run accounts payable and P2P operations at global enterprises.</p></div><span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
 </div>
 </div>
 </section>
@@ -1074,6 +1278,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <p class="lead">Predictable costs, a team that works only for you, and no surcharges for complex exceptions.</p>
 </div>
 </section>
+<div class="nk-strip"><div class="wrap"><div class="ph"><img src="assets/nk-invoice.jpg" alt="A finance specialist reviewing an invoice beside a laptop" loading="lazy" decoding="async" width="1600" height="821"></div></div></div>
 
 <section class="sec">
 <div class="wrap">
@@ -1185,7 +1390,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <!-- ================= INDUSTRIES ================= -->
 <div class="page" data-page="industries">
 <section class="dark ihero">
-<div class="bg" style="background-image:url(assets/towers.jpg)"></div>
+<div class="bg" style="background-image:url(assets/nk-city.jpg)"></div>
 <div class="wrap">
 <span class="eyebrow">Industries</span>
 <h1 class="h1">Accounts payable, tuned to <span class="gold">your industry.</span></h1>
@@ -1203,6 +1408,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <article class="ind rv" id="ind-retail"><div class="ind-h"><span class="ind-n">07</span><span class="ind-i"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9h16v2a3 3 0 0 1-5.3 2 3 3 0 0 1-5.4 0A3 3 0 0 1 4 11z"/><path d="M5 13v8h14v-8"/></svg></span><h2>Retail</h2><p>Thousands of SKUs and shipments, matched quickly so stock keeps moving.</p><a href="#contact" class="ind-cta">Discuss retail AP <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><ul class="ind-c"><li>Goods receipt &amp; ASN</li><li>Advance shipping notice (ASN) matching</li><li>Discrepancy &amp; dispute resolution</li><li>Tolerance thresholds</li></ul></article>
 <article class="ind rv" id="ind-telecom"><div class="ind-h"><span class="ind-n">08</span><span class="ind-i"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v9"/><circle cx="12" cy="10" r="2"/><path d="M8.5 6.5a5 5 0 0 0 0 7M15.5 6.5a5 5 0 0 1 0 7M5.6 3.6a9 9 0 0 0 0 12.8M18.4 3.6a9 9 0 0 1 0 12.8"/></svg></span><h2>Telecom</h2><p>Network, equipment and service contracts managed from sourcing to settlement.</p><a href="#contact" class="ind-cta">Discuss telecom AP <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><ul class="ind-c"><li>Sourcing &amp; contract management</li><li>Purchase requisition (PR) &amp; purchase order (PO)</li><li>Invoice processing &amp; 3-way matching</li><li>Payment execution &amp; reconciliation</li></ul></article>
 </div></section>
+<div class="nk-strip nk-strip-b"><div class="wrap"><div class="ph"><img src="assets/nk-warehouse.jpg" alt="Neatly stacked pallets in a modern warehouse" loading="lazy" decoding="async" width="1600" height="821"></div></div></div>
 <section class="sec" style="padding-top:0">
 <div class="wrap">
 <div class="banner rv">
@@ -1291,6 +1497,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <p class="lead">The knowledge our specialists work with every day, from the first purchase request to the month-end close. It's organised in four modules, plus certificate courses for AP specialists and managers.</p>
 </div>
 </section>
+<div class="nk-strip"><div class="wrap"><div class="ph"><img src="assets/nk-training.jpg" alt="A facilitator explaining a process flow to finance professionals" loading="lazy" decoding="async" width="1600" height="821"></div></div></div>
 
 <section class="sec">
 <div class="wrap">
@@ -1343,7 +1550,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 </div>
 </section>
 
-<section class="sec navybg" id="certifications">
+<section class="sec navybg nk-ridgebg" id="certifications">
 <div class="wrap cert rv">
 <div><span class="eyebrow">Certificate courses</span><h2 class="h2">Professional certifications</h2>
 <p class="lead">Programs like the Certified Procure to Pay Practitioner (CP2P) offer structured self-paced modules and global credentials for AP specialists and managers.</p></div>
@@ -1407,6 +1614,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 </div>
 </section>
 
+<div class="nk-strip nk-strip-b"><div class="wrap"><div class="ph"><img src="assets/nk-lounge.jpg" alt="A calm reception lounge with navy walls and warm lights" loading="lazy" decoding="async" width="1600" height="821"></div></div></div>
 </div>
 <div class="page" data-page="privacy">
 <section class="sec"><div class="wrap"><article class="legal">
@@ -1519,6 +1727,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 
 <footer class="ft">
 <div class="wrap">
+<a href="#contact" class="nk-talk"><span class="big">Let’s talk<span class="nk-dot">.</span></span><span class="ar"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 <div class="ft-grid">
 <div style="display:flex;flex-direction:column;gap:20px"><img class="ft-logo" src="assets/logo-full-white.svg" alt="ArcturusRidge Corporate Services"><p style="max-width:320px;font-size:14px">Your dedicated accounts payable team — working inside your ERP from Day 1.</p></div>
 <div><h4>Explore</h4><div style="display:flex;flex-direction:column"><a href="#home">Home</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="/insights/">Insights</a><a href="#industries">Industries</a><a href="#about">About us</a><a href="#learning">Learning</a><a href="#faq">FAQ</a></div></div>
@@ -1954,6 +2163,96 @@ document.querySelectorAll('#svcGrid .card, .page[data-page="home"] .grid .card, 
  c.addEventListener('pointerleave',function(){c.classList.remove('tilting')});
 });
 })();
+</script>
+<script>
+(function(){
+var nav=document.querySelector('.nav');if(!nav)return;
+var ink=document.createElement('span');ink.className='nav-ink';ink.setAttribute('aria-hidden','true');nav.appendChild(ink);
+var tops=[].slice.call(nav.querySelectorAll(':scope>a:not(.btn), :scope>.dd>a'));
+function place(a){if(!a||!a.offsetWidth){ink.classList.remove('on');return}var pad=14;ink.style.width=(a.offsetWidth-pad*2)+'px';var x=a.getBoundingClientRect().left-nav.getBoundingClientRect().left+pad;ink.style.transform='translateX('+x+'px)';ink.classList.add('on')}
+function current(){return tops.filter(function(a){return a.getAttribute('aria-current')==='page'})[0]}
+tops.forEach(function(a){var t=a.closest('.dd')||a;t.addEventListener('mouseenter',function(){place(a)});a.addEventListener('focus',function(){place(a)})});
+nav.addEventListener('mouseleave',function(){place(current())});
+function home(){place(current())}
+addEventListener('hashchange',function(){setTimeout(home,60)});addEventListener('resize',home);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(home);setTimeout(home,700);home();
+/* keep the "On this page" bar under the header while it resizes */
+var hd=document.getElementById('hd');if(hd)hd.addEventListener('transitionend',function(e){if(e.target.classList&&e.target.classList.contains('hd-in'))dispatchEvent(new Event('resize'))});
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bands = [].slice.call(document.querySelectorAll('.nk-band'));
+  /* split statement words for scroll brightening */
+  [].slice.call(document.querySelectorAll('.nk-state')).forEach(function(h){
+    if (h.dataset.split) return; h.dataset.split = 1;
+    var parts = [];
+    [].slice.call(h.childNodes).forEach(function(n){
+      if (n.nodeType === 3) n.textContent.split(/(\s+)/).forEach(function(t){ if (t) parts.push(/^\s+$/.test(t) ? document.createTextNode(t) : mk(t)); });
+      else { var w = mk(''); w.appendChild(n.cloneNode(true)); parts.push(w); }
+    });
+    h.textContent = ''; parts.forEach(function(p){ h.appendChild(p); });
+    function mk(t){ var s = document.createElement('span'); s.className = 'w'; s.textContent = t; return s; }
+  });
+  function onScroll(){
+    var vh = window.innerHeight;
+    bands.forEach(function(b){
+      var r = b.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      var bg = b.querySelector('.nk-bg');
+      if (bg && !reduce) bg.style.setProperty('--nkpy', ((r.top + r.height / 2 - vh / 2) * -0.08).toFixed(1) + 'px');
+      var ws = b.querySelectorAll('.nk-state .w'); if (!ws.length) return;
+      var k = reduce ? 1 : Math.max(0, Math.min(1, (vh * 0.9 - r.top) / (vh * 0.6)));
+      for (var i = 0; i < ws.length; i++) {
+        var t = Math.max(0, Math.min(1, k * (ws.length + 2) - i));
+        ws[i].style.setProperty('--o', (0.22 + 0.78 * t).toFixed(3));
+      }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('hashchange', function(){ setTimeout(onScroll, 60); });
+  onScroll();
+
+  /* starfield over band photo: slow drifting, twinkling gold and white points */
+  bands.forEach(function(b){
+    var c = b.querySelector('canvas'); if (!c) return;
+    var ctx = c.getContext('2d'), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), stars = [], run = !reduce, vis = false, raf = 0;
+    function size(){
+      W = b.clientWidth; H = b.clientHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+      var n = Math.round(W * H / 9000); stars = [];
+      for (var i = 0; i < n; i++) stars.push({x:Math.random()*W, y:Math.random()*H*0.72, r:Math.random()*1.3+0.3, p:Math.random()*6.28, s:Math.random()*0.6+0.2, g:Math.random()<0.18});
+      draw(0);
+    }
+    function draw(t){
+      ctx.clearRect(0,0,W,H);
+      for (var i = 0; i < stars.length; i++){
+        var s = stars[i], a = 0.35 + 0.45 * (0.5 + 0.5 * Math.sin(s.p + t * 0.0012 * s.s * 2));
+        var x = (s.x + t * 0.004 * s.s) % W;
+        ctx.globalAlpha = a; ctx.fillStyle = s.g ? '#E6C77A' : '#FFFFFF';
+        ctx.beginPath(); ctx.arc(x, s.y, s.r, 0, 6.283); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    function loop(t){ draw(t); if (run && vis) raf = requestAnimationFrame(loop); }
+    function go(){ cancelAnimationFrame(raf); if (run && vis) raf = requestAnimationFrame(loop); }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ vis = e[0].isIntersecting; go(); }).observe(b);
+    var btn = b.querySelector('.nk-pause');
+    if (btn) {
+      if (reduce) btn.hidden = true;
+      btn.addEventListener('click', function(){
+        run = !run; btn.setAttribute('aria-pressed', String(!run));
+        btn.setAttribute('aria-label', run ? 'Pause star animation' : 'Play star animation');
+        btn.innerHTML = run ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>' : '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>';
+        go();
+      });
+    }
+    window.addEventListener('resize', size); window.addEventListener('hashchange', function(){ setTimeout(size, 80); });
+    size();
+  });
+})();
+
 </script>
 </body>
 </html>
