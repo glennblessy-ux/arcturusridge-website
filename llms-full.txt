@@ -1,0 +1,1298 @@
+# ArcturusRidge — full site text
+
+> Full text of https://arcturusridge.com/ for AI assistants. Each section is one page of the site. Summary: https://arcturusridge.com/llms.txt
+
+
+
+---
+
+# Home
+URL: https://arcturusridge.com/#home
+
+Managed Accounts and Healthcare
+
+## Seamless Revenue Cycle & Payable Management, Backed by Experts.
+
+Payables and healthcare receivables, run end to end by a dedicated expert team inside your ERP.
+
+Request a free audit
+See your value generation
+
+#### End-to-end AP
+
+- 1 Vendor masters
+
+- 2 Invoice validation
+
+- 3 Payments
+
+- 4 AP accruals
+
+- 5 Reconciliations
+
+Managed inside your ERP, every day.
+
+Up to 60% Reduction in invoice processing costs
+
+< 24 hrs From invoice receipt to approval routing
+
+Zero Duplicate payments, via automated 3-way matching
+
+100% Audit-ready digital trail for every transaction
+
+How we partner
+
+### Measured on your outcomes, not on our tools
+
+01 Aligning commercial models directly with client success, key performance indicators and measurable business value.
+
+02 Structuring client engagements around tangible performance indicators, cost reduction and business growth — rather than standalone tools.
+
+Managed accounts payable
+
+### Every invoice, accounted for.
+
+Vendor masters, invoice validation, payments, accruals and reconciliations, handled by your dedicated AP team inside your ERP.
+
+See how it works
+
+Why us
+
+### Why choose a pure managed AP service?
+
+#### No new tech stack
+Our specialists work inside your current ERP — SAP S/4HANA, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks or Tally Prime — from Day 1.
+
+#### Human judgment + process rigour
+Software struggles with messy exceptions, partial deliveries and vendor disputes. Our trained AP analysts resolve them directly.
+
+#### Elastic scalability
+Scale capacity for month-end closes, peak seasons or rapid growth — without hiring or training full-time staff.
+
+#### 100% payment control
+We prepare, match and validate every voucher. Your finance leaders keep final bank authorisation.
+
+What we do
+
+### Core services
+
+01
+
+#### Invoice capture & digitisation
+Multi-channel intake — email, EDI, vendor portals and paper — using OCR and automated data extraction with 99.9% accuracy.
+Learn more →
+02
+
+#### Vendor master & onboarding
+Verified supplier set-up with tax checks, duplicate screening and call-back bank validation — so every payment goes to the right party.
+Learn more →
+03
+
+#### Exception handling & vendor helpdesk
+Dedicated specialists resolve discrepancies directly with your suppliers — no more endless email chains for your team.
+Learn more →
+04
+
+#### Payment scheduling & execution
+Timely batch processing (NEFT/RTGS, ACH, wire, virtual cards) aligned with your cash-flow goals and early-payment discount windows.
+Learn more →
+05
+
+#### Tax compliance & audit readiness
+Built-in validation for GST/TDS (India), VAT with digital audit trails and monthly vendor statement reconciliations.
+Learn more →
+How it works
+
+#### See how AI and our specialists process every invoice
+Learn more →
+
+Healthcare revenue cycle
+
+### Claims chased. Denials worked. Cash collected.
+
+For providers and medical billing companies, our AR team follows up every open claim with the payer and every balance with the patient, so AR days come down.
+
+Explore healthcare AR
+
+- 01 Insurance AR follow-up
+
+- 02 Old AR clean-up projects
+
+- 03 Patient follow-up
+
+- 04 Credit balance audits
+
+### The work.
+Request a free audit
+
+Dedicated AP pod (Pricing) One flat monthly rate per FTE, with a team that works only on your books.
+
+Built by AP practitioners (About) A team that has run accounts payable and P2P operations at global enterprises.
+
+You stay in control
+
+### Outsourcing AP doesn't mean losing control. It means gaining visibility.
+
+We handle the administrative work. You keep 100% of the financial decisions.
+
+- You hold the final approval key No invoice is paid without your sign-off. We route clean, verified invoices to your approvers for one-click authorisation.
+
+- Your rules, enforced You set approval thresholds (e.g. invoices over ₹50,000 need CFO sign-off), payment schedules and vendor terms — we follow them exactly.
+
+- Live dashboard, 24/7 See every invoice's status — pending, approved or scheduled for payment — any time you log in.
+
+- Audit trails & fraud prevention Every edit and approval is time-stamped. The person entering an invoice is never the person approving the funds.
+
+- Smarter cash flow With clear sight of upcoming liabilities, you decide when cash leaves — capture early-payment discounts or hold working capital longer.
+
+Compatibility
+
+### Seamless integration with your existing tech stack
+No need to migrate systems. Our team works directly inside your environment.
+
+◆ SDMS ◆ SDMS ◆ SDMS ◆ SDMS
+◆ Concorde ◆ IPS ◆ Mainframe ◆ TLM QuickBooks Tally Prime ◆ Concorde ◆ IPS ◆ Mainframe ◆ TLM QuickBooks Tally Prime ◆ Concorde ◆ IPS ◆ Mainframe ◆ TLM QuickBooks Tally Prime ◆ Concorde ◆ IPS ◆ Mainframe ◆ TLM QuickBooks Tally Prime
+
+### Stop paying full-time overhead for manual invoice processing.
+
+Tell us your monthly invoice volume, and we'll build a custom FTE and cost-savings model for your finance team.
+
+Book a 15-minute consultation
+
+
+---
+
+# How it works
+URL: https://arcturusridge.com/#how-it-works
+
+How it works
+
+## AI-accelerated processing, backed by dedicated AP specialists.
+
+Pure software leaves your team stuck on messy exceptions. Pure manual entry slows your month-end close. We pair AI data extraction with your own dedicated AP team.
+
+The process
+
+### How every invoice is processed, in 4 stages
+
+1
+
+#### Capture & extract
+AI reads invoices from email, PDFs, scanned paper and EDI — vendor name, invoice number, GSTIN/tax ID, due date and every line item.
+
+2
+
+#### Code & validate tax
+GL codes and cost centres are predicted from your history. GSTIN, HSN/SAC and e-invoice QR codes (or VAT) are checked automatically.
+
+3
+
+#### Match 2-way / 3-way
+Invoice lines are checked against POs and GRNs in your ERP. Clean matches go for approval; variances and duplicates are held for review.
+
+4
+
+#### Specialist review
+When the AI isn't sure — a blurry scan or complex terms — your dedicated AP specialist steps in, resolves it and helps the AI improve.
+
+The benefits
+
+### AI speed. Human judgment.
+
+#### 3× higher throughput per FTE
+AI handles routine invoices in seconds, so your specialists process more volume without adding headcount.
+
+#### No software licences for you
+We use AI-assisted workflows internally and post clean, verified entries straight into your existing ERP.
+
+#### Duplicate & fraud shield
+Duplicate invoice numbers, altered bank details and tax errors are caught before anything reaches your approval queue.
+
+What we cover
+
+### Every part of your AP operations, end to end
+From the moment an invoice arrives to the month-end close, our specialists handle the full accounts payable workflow inside your ERP.
+
+#### Invoice processing
+Invoice processing Invoice approval workflow GL coding (general ledger coding) Recurring invoices Credit notes & debit notes Duplicate invoice detection Exception handling
+
+#### Matching & controls
+Two-way match Three-way match Purchase order (PO) validation Audit trail Vendor management Vendor master data
+
+#### Payments
+Payment runs Payment processing ACH & EFT Vendor payments Remittance advice Supply chain finance (SCF)
+
+#### Payment terms
+Net 15 Net 30 Net 90 Payment in advance Terms of sale DPO (days payable outstanding)
+
+#### Close & reporting
+Month-end close Accruals Reconciliation AP aging Expenses & depreciation Revenue, gross & net margin Profit and loss statement
+
+#### Automation & ERP
+AP automation OCR invoice capture Touchless invoice processing E-invoicing ERP integration AP workflow design
+
+Vendor master
+
+### Vendor master setup & governance
+Every supplier is verified before a single payment is made. A clean vendor master prevents duplicate payments, blocks payment fraud and keeps tax withholding right.
+
+- 1
+
+#### Request & data collection
+A standard onboarding form captures the supplier’s legal and trade name, entity type, registered and remittance addresses, contacts, payment terms and currency.
+
+- 2
+
+#### Document & tax verification
+GSTIN is checked on the government portal, PAN confirms the TDS rate, MSME/Udyam status flags the 45-day payment rule, and a cancelled cheque or bank letter is collected. International suppliers provide VAT/TIN and incorporation documents.
+
+- 3
+
+#### Duplicate & compliance screening
+Fuzzy matching on tax IDs, bank accounts, names and addresses stops duplicate records. Suppliers are screened against sanctions and debarment lists and checked for conflicts of interest with employee records.
+
+- 4
+
+#### Independent bank verification
+Bank details are never accepted from an email or PDF alone. We call the supplier on an independently verified number and use penny-drop checks where available.
+
+- 5
+
+#### Maker-checker approval
+The record is created blocked for payment. An independent approver checks it against the source documents and call-back log before releasing it.
+
+Ongoing control
+
+#### Changes get the same scrutiny
+Any change to a supplier’s bank account, tax ID or remittance email goes through the same call-back and maker-checker approval as a new supplier.
+Vendors with no activity for 18–24 months are blocked, removing “ghost vendor” risk.
+
+Inside your ERP
+
+#### Three layers of every vendor record
+Set up correctly in SAP S/4HANA, Microsoft Dynamics 365, Oracle NetSuite and other ERPs.
+
+01
+
+#### General data
+Shared across every entity Legal name and group, addresses, tax numbers (GSTIN, PAN, VAT) and remittance email.
+
+02
+
+#### Company-code data
+Per legal entity Reconciliation account, bank details, payment terms and methods, withholding tax codes and the duplicate-invoice check.
+
+03
+
+#### Purchasing data
+Per purchasing organisation PO currency, Incoterms, goods-receipt-based invoice verification and partner roles such as ordering address and remit-to.
+
+Audit-ready controls
+
+#### Four risks we control for you
+
+Ghost vendors
+Prevent Verified tax certificates and maker-checker approval; employees can’t create vendors they pay.
+
+Detect Quarterly match of vendor bank accounts, tax IDs and addresses against employee records.
+
+Payment diversion
+Prevent Logged call-back before any new or changed bank account is approved.
+
+Detect Weekly review of every bank-detail change before a payment run.
+
+Duplicate payments
+Prevent Unique tax-ID validation at creation and the duplicate-invoice check switched on.
+
+Detect Half-yearly fuzzy-match review to merge or block duplicate vendors.
+
+Tax non-compliance
+Prevent Validated GSTIN/PAN and automatic withholding-tax codes by entity type.
+
+Detect Reconciliation of vendor tax data against government records before filing.
+
+Execution playbook
+
+### The standard procedures our specialists follow
+Every engagement runs on documented, step-by-step SOPs — applied in whichever ERP you use.
+
+Every open supplier balance is bucketed by due date — Current, 1–30, 31–60, 61–90 and 90+ days — and worked down until overdue items and unapplied credits are cleared.
+
+- 1 Extract open items
+Pull vendor open items at the key date by company code, including special G/L items, using a standard ageing layout: document, payment terms, net due date, amount and payment block.
+
+- 2 Age & categorise
+Dates are standardised, days overdue calculated, every line placed in its ageing bucket, and document types flagged: invoices, credit memos and unapplied payments.
+
+- 3 Diagnose blocks & variances
+Blocked invoices are pulled with their reason — price, quantity or manual/date — and each overdue item is routed to Procurement, the Warehouse (missing GRN) or the business approver.
+
+- 4 Offset credits & debits
+Vendors with both overdue invoices and open credits are identified; after authorisation, credit memos and debit notes are cleared against open payables.
+
+- 5 Prioritise the payment run
+An executive summary sorted by due date and early-payment discount is produced, and only approved, unblocked items go into the automatic payment proposal. You release the payment.
+
+Goods received and services rendered are recorded in the right period — even when the supplier invoice hasn't arrived or is still in approval.
+
+- 1 Capture unbilled receipts
+At cut-off, list purchase orders where goods received exceed invoices received, and cross-check against the GR/IR clearing account.
+
+- 2 Collect parked & non-PO items
+Parked or unapproved invoices and open service POs are extracted, and departments confirm completed services on a standard non-PO accrual template.
+
+- 3 Consolidate & validate
+All sources are merged; duplicates removed; G/L accounts and cost centres validated; items below materiality flagged; net accrual amounts calculated.
+
+- 4 Post the accrual journal
+Validated lines are formatted for upload — document type SA, posted on the last day of the month with automatic reversal set for day 1 of the next.
+
+- 5 Auto-reverse next period
+On day 1 of the new period, prior-month accruals are reversed and the accrued-liability account is checked for a zero carry-forward.
+
+Your sub-ledger is matched against supplier statements and actual bank movements every month, so differences are found and fixed — not discovered at audit.
+
+- 1 Vendor statements: extract & normalise
+Open and recently cleared items are exported, the supplier's statement imported, and invoice references cleaned of spaces, symbols and leading zeros so they match reliably.
+
+- 2 Vendor statements: two-pass matching
+Pass 1 matches reference + amount. Pass 2 catches timing differences and part-payments by amount within a ±5-day window.
+
+- 3 Vendor statements: resolve exceptions
+Unmatched lines are sorted into missing invoices (copy requested, GRN verified), unrecorded vendor credits (credit note requested) and in-transit payments (remittance advice sent).
+
+- 4 Bank: payment register vs statement
+The payment/cheque register and bank clearing movements are reconciled against the bank statement (MT940, BAI2 or CSV), pairing cheque numbers and batch totals with bank debits.
+
+- 5 Bank: clear & sign off
+Stale or voided cheques are cancelled, returned transfers re-opened with the supplier, bank fees posted, and matched items cleared for month-end sign-off.
+
+Getting started
+
+### Our 4-step transition — no disruption to your daily operations
+
+1 Discovery & SOP mapping We document your approval matrix, chart of accounts and compliance rules.
+
+2 Secure system access Our team connects via VPN/VDI with role-based permissions — never holding your funds.
+
+3 Shadowing & go-live 2–4 weeks of parallel processing to verify accuracy, then we take over daily queues under SLAs.
+
+4 Daily processing & reports You get daily throughput logs, ageing summaries and exception trackers.
+
+You aren't handing over your chequebook. You're hiring a dedicated engine to prepare the paperwork — so you can make faster, better-informed financial decisions.
+See our pricing model Request a free audit
+
+
+---
+
+# Pricing
+URL: https://arcturusridge.com/#pricing
+
+Pricing model
+
+## One dedicated team. One flat monthly rate per FTE.
+
+Predictable costs, a team that works only for you, and no surcharges for complex exceptions.
+
+Compare
+
+### Why a dedicated FTE model beats in-house or per-invoice pricing
+
+Feature In-house AP team Per-invoice outsourcing Our dedicated FTE model
+
+Cost structure High fixed salaries, benefits, office and attrition costs Unpredictable bills that spike in peak months Predictable, flat monthly rate per FTE
+
+Team focus Dedicated, but high turnover and training burden Shared pool; agents juggle many clients 100% dedicated to your account and SOPs
+
+Complex exceptions Handled internally Often incur extra surcharge fees Included at no extra cost
+
+Scalability 2–3 months to hire and onboard Volume-based Add or flex FTEs in 2–3 weeks
+
+Value generation
+
+### Concrete value generation
+Move the sliders to match your current AP team. See what you could save with a dedicated FTE model.
+
+People in your AP team today 4 Staff who process invoices, match POs and handle vendor queries.
+
+Monthly cost per person ₹35,000 Include salary, benefits, office space and training.
+
+Expected reduction 60% Up to 60% reduction in invoice processing costs.
+
+Estimated yearly saving
+₹10,08,000
+Current AP cost per month ₹1,40,000
+
+Estimated monthly saving ₹84,000
+
+An indicative estimate only. Share your invoice volume and we'll build an exact FTE and savings model for you.
+
+Get my custom savings model
+
+Your team
+
+### Meet your dedicated AP pod
+
+#### Junior AP Associates
+Invoice processing & indexing Daily inbox management, PO/GRN 3-way matching, GL coding and tax checks (GST/TDS/VAT).
+
+#### Senior AP Specialists
+Exceptions & vendor helpdesk Resolve price/quantity mismatches, manage vendor escalations and reconcile supplier statements monthly.
+
+#### AP Team Lead / Quality Reviewer
+Included oversight Maker-checker audits, daily SLA tracking and weekly ageing and throughput reports to your Controller.
+
+No hidden costs
+
+### What's included in every flat monthly FTE fee
+
+Zero recruitment & training costs Pre-vetted commerce and accounting graduates, trained on SAP, NetSuite, Dynamics, Tally and QuickBooks.
+
+Built-in continuity & backup Cross-trained shadow resources mean zero disruption during leave or holidays.
+
+Enterprise security Encrypted VPN/VDI connectivity and strict NDAs.
+
+Your time zone Shifts aligned to your hours (IST, GMT, EST or PST) for real-time Slack or Teams collaboration.
+
+Service levels
+
+### Committed SLA & KPI benchmarks
+Every pod works to transparent SLAs, tracked in weekly and monthly MIS dashboards.
+
+Process area Committed target What it means for you
+
+Invoice processing speed ≤ 24 business hours ≤ 4 hours for urgent bills · receipt to ERP entry and approval routing No processing backlogs or late-payment penalties
+
+Data & coding accuracy ≥ 99.8% Via 2-tier maker-checker audit Clean ledger entries and zero month-end rework
+
+3-way match verification 100% Of PO-backed invoices, before booking Stops duplicate payouts, overbilling and unapproved spend
+
+Exception & dispute resolution ≤ 24 business hours First response to flag variances Bottlenecks cleared without clogging your inbox
+
+Vendor helpdesk ≤ 4 business hours Within the agreed shift window Stronger vendor relationships, no distractions for your staff
+
+Vendor statement reconciliation 100% by business day 5 Top and active supplier ledgers, monthly Missing credits and duplicate bills found early
+
+Statutory & tax compliance 100% pre-audit GST/e-invoice, TDS, MSME 45-day rule, or VAT Protected input tax credits and audit-ready books
+
+Team continuity 100% continuity Via cross-trained shadow FTEs No downtime during holidays, peak seasons or attrition
+
+Deployment
+
+### Your team, live in 3 simple steps
+
+1
+
+#### Volume & scope sizing
+Share your monthly invoice count, ERP and backlog — we recommend the exact FTE headcount.
+
+2
+
+#### Select your team
+Review shortlisted AP profiles, approve your team and walk them through your approval matrix.
+
+3
+
+#### Go live under SLAs
+Your pod takes over daily queues within 2–3 weeks, reporting directly to your finance lead.
+
+### Ready to scale your AP team without expanding payroll?
+
+Tell us your monthly invoice volume and ERP. We'll share a transparent per-FTE quote and sample specialist profiles within 24 hours.
+
+Get your custom FTE quote
+
+
+---
+
+# Industries
+URL: https://arcturusridge.com/#industries
+
+Industries
+
+## Accounts payable, tuned to your industry.
+
+Every sector has its own suppliers, documents and risks. Our specialists bring the playbook for yours.
+
+Automotive Banking & Capital Markets Healthcare Travel & Expense Insurance Manufacturing Retail Telecom
+
+01
+
+### Automotive
+High-volume supplier networks, freight-heavy logistics and tight production schedules.
+Discuss automotive AP
+
+- Fraud prevention
+
+- Audit trails
+
+- Touchless processing rate
+
+- Invoice cycle time
+
+- On-time payment
+
+- Vendor master data (VMD)
+
+- Non-PO & freight invoices
+
+- Tech & ERP capability
+
+02
+
+### Banking & Capital Markets
+Regulated payables where due diligence and withholding accuracy are non-negotiable.
+Discuss banking AP
+
+- Vendor onboarding & due diligence
+
+- Invoice processing & matching
+
+- Tax & regulatory withholding
+
+- Payment execution & reconciliation
+
+03
+
+### Healthcare
+Credentialed suppliers, inventory-sensitive receiving and disputes resolved without disrupting care.
+See healthcare AR services Discuss healthcare AP
+
+- Vendor onboarding & credentialing
+
+- Requisition & PO management
+
+- Receiving & inventory matching
+
+- Invoice processing & coding
+
+- Dispute resolution & exception handling
+
+- Payment execution & reconciliation
+
+04
+
+### Travel & Expense
+From booking to reimbursement, every claim checked against policy and card data.
+Discuss travel AP
+
+- Pre-trip & booking integration
+
+- Expense capture & submission
+
+- Policy auditing & compliance
+
+- Corporate card reconciliation
+
+- Payment & reimbursement execution
+
+05
+
+### Insurance
+Claims partners, distribution networks and complex multi-party remittances.
+Discuss insurance AP
+
+- Claims & policy ecosystem partners
+
+- Distribution & corporate vendors
+
+- Multi-party remittance
+
+- Trust rules
+
+06
+
+### Manufacturing
+PO-driven spend where three-way matching and on-time payment protect the production line.
+Discuss manufacturing AP
+
+- Vendor onboarding & master data
+
+- Purchase requisition (PR) & purchase order (PO)
+
+- Goods receipt note (GRN)
+
+- 3-way matching
+
+- Exception handling
+
+- Cost per invoice & on-time payment (OTP)
+
+07
+
+### Retail
+Thousands of SKUs and shipments, matched quickly so stock keeps moving.
+Discuss retail AP
+
+- Goods receipt & ASN
+
+- Advance shipping notice (ASN) matching
+
+- Discrepancy & dispute resolution
+
+- Tolerance thresholds
+
+08
+
+### Telecom
+Network, equipment and service contracts managed from sourcing to settlement.
+Discuss telecom AP
+
+- Sourcing & contract management
+
+- Purchase requisition (PR) & purchase order (PO)
+
+- Invoice processing & 3-way matching
+
+- Payment execution & reconciliation
+
+### Don’t see your industry?
+
+Our AP specialists adapt to your suppliers, ERP and approval rules — whatever you make or sell.
+
+Talk to our team
+
+
+---
+
+# Healthcare AR
+URL: https://arcturusridge.com/#healthcare
+
+Healthcare revenue cycle
+
+## Get paid for the care you’ve already given.
+
+Accounts receivable follow-up for healthcare providers and medical billing companies. We chase every open claim with the payer, work the denials, call patients about their balances and clean up old AR, so cash comes in faster and AR days come down.
+
+- Faster cash flow
+
+- Fewer AR days
+
+- Less bad debt
+
+- Relationships protected
+
+Request a free audit See the four services
+
+The basics
+
+### What good AR management looks like.
+
+Accounts receivable management means setting credit terms, sending accurate invoices, tracking unpaid balances and collecting the cash you’re owed for services already delivered.
+
+- Keeps cash moving so payroll and suppliers never wait on payers.
+
+- Lowers bad-debt risk because no balance is left to age out.
+
+- Protects relationships with patients and payers through steady, courteous follow-up.
+
+AR cycle
+
+1 Set credit terms
+
+2 Send accurate invoices
+
+3 Track unpaid balances
+
+4 Collect cash
+
+Why AR follow-up matters
+
+### Unworked claims are lost revenue.
+
+Accounts receivable is one of the areas of medical billing that most directly drives cash flow. Providers and billing companies lose a lot of money when nobody follows up on outstanding claims with the insurance companies.
+
+Our AR team works as part of your operations, with one goal: recover the money owed to you as quickly as possible. We do it with clean claims, careful analysis of every denial and regular follow-up with insurers and patients on what is still outstanding.
+
+AR ageing Followed up within 30–35 days of entry
+
+0–30
+
+31–60
+
+61–90
+
+90–120
+
+120+
+
+Depending on the payer’s timely filing limit (TFL). Illustrative ageing profile.
+
+How we cut AR days
+
+### Three levers, pulled every day.
+Our AR management team is set up as a complete solution to cash-flow problems and runs as part of your operations team, inside a clear system of internal controls.
+
+01
+
+#### Error-free clean claims
+Claims are checked before they go out, so payers accept them the first time and fewer come back.
+
+02
+
+#### Proper denial analysis
+Every denied claim is analysed for its root cause, corrected and resubmitted or appealed.
+
+03
+
+#### Regular follow-up
+Insurance companies and patients are followed up on a fixed rhythm until every claim and due is settled.
+
+The result Faster cash flow + Lower AR days + Funds recovered sooner
+
+How we follow up
+
+### From open claim to cash.
+
+- 01
+
+#### Clean claims first
+Error-free claims go out the first time, so fewer come back.
+
+- 02
+
+#### Watch the ageing
+The team monitors every ageing bucket so nothing slips past the payer’s filing limit.
+
+- 03
+
+#### Chase every payer
+Status checks by payer website, IVR and phone, 30 to 35 days from entry.
+
+- 04
+
+#### Work the denials
+We get the denial reason, analyse it and track appeals through to a decision.
+
+- 05
+
+#### Fix it on the call
+Wherever we can, the claim is reprocessed during the call with the insurance representative.
+
+What we do
+
+### Four services, one AR team.
+
+01
+
+#### Insurance AR follow-up
+
+A dedicated AR follow-up team works every account with the insurance companies. Our staff stay in constant touch with payers so claims settle quickly, and every claim is followed up 30 to 35 days from its date of entry, depending on the payer’s timely filing limit.
+
+Wherever possible, the claim is reprocessed on the phone during the call with the insurance representative.
+
+Payer websites IVR Phone
+
+Every call confirms
+- Claim status
+
+- Appeal status
+
+- Denial reason
+
+02
+
+#### Old AR management & clean-up projects
+
+Practices and facilities often carry unresolved receivables. Sometimes there weren’t enough people to follow up; sometimes another medical billing company managed the AR poorly and left a backlog.
+
+We take on those clean-up projects, with strategies built from your own reports, to reduce bad debt and collect as much as possible.
+
+- Analyse Your AR reports, by payer and age
+
+- Plan A strategy for each part of the backlog
+
+- Execute Work the accounts to resolution
+
+- Recover Less bad debt, more collected
+
+03
+
+#### Patient follow-up
+
+A separate team of executives calls only patients. They collect missing demographics and insurance information and discuss outstanding balances.
+
+Each patient account is tracked carefully by trained, experienced staff and followed up until the payment is received, through a clearly laid-out process.
+
+Letter Statement Notice Phone call Paid
+
+We collect Missing demographics Insurance details Outstanding dues
+
+04
+
+#### Credit balance audits
+
+While collections are retrieved, we audit all accounts to reconcile unidentified and duplicate payments.
+
+Payer and patient overpayments are refunded or adjusted under each client’s own policies. We research each patient account thoroughly to confirm the overpayment, then prepare the refund request and send it to you to process.
+
+- Audit All accounts during collection
+
+- Reconcile Unidentified and duplicate payments
+
+- Research Confirm the overpayment on the account
+
+- Refund Request prepared, per your policy
+
+Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.
+
+Start with an audit
+
+### Send us your AR ageing report.
+
+We’ll review it, show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.
+
+- For providers and medical billing companies
+
+- Insurance and patient follow-up
+
+- Old AR clean-up and credit balance audits
+
+Request a free audit
+
+
+---
+
+# About us
+URL: https://arcturusridge.com/#about
+
+About ArcturusRidge
+
+## An accounts payable team built by AP practitioners.
+
+ArcturusRidge Corporate Services is a procure-to-pay and accounts payable partner. Our specialists have run AP operations for global enterprises — vendor masters, invoice processing, payments, accruals and reconciliations — and now bring that same discipline to your finance team.
+
+Vision & mission
+
+### Why we exist
+
+01 Our vision To be the most trusted procure-to-pay partner for growing businesses worldwide — where every invoice is accurate, every supplier is paid on time, and finance teams spend their time on decisions, not data entry.
+
+02 Our mission To give every client a dedicated, AI-assisted AP team that works inside their own systems and is measured on the outcomes that matter to them — accuracy, cycle time, on-time payment and cost — so our success is tied directly to theirs.
+
+Ownership Your FTEs work only on your account and treat your AP as their own.
+
+Accuracy Every invoice is validated, matched and checked before it reaches approval.
+
+Transparency Clear SLAs, shared KPIs and regular reporting — no hidden fees.
+
+Control You keep final authority over every payment from your own bank portal.
+
+Our experience
+
+### Experience from global enterprises
+Members of our team have managed accounts payable and P2P operations at organisations including:
+
+And your company next Talk to us
+
+Company names refer to our team members' previous employment. They are not current clients, and their mention does not imply endorsement.
+
+FAQ
+
+### Frequently asked questions
+Still unsure? Book a 15-minute consultation.
+
+No. Every FTE assigned to your team works 100% exclusively on your account. They follow your SOPs, join your daily stand-ups on Slack or Microsoft Teams, and work as a direct extension of your finance team.
+
+Not at all. As a pure managed service, our specialists work directly inside your existing ERP and accounting systems — including SAP S/4HANA, SAP Ariba, SAP Concur, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks, Tally Prime, Coupa and mainframe-based systems — from Day 1.
+
+You keep 100% custody and final authorisation over your funds. We handle invoice capture, GL coding, 3-way matching, tax checks and payment batch preparation; your leadership reviews and releases final payments from your bank portal.
+
+Per-invoice models often add surcharges for complex exceptions, non-PO invoices, vendor queries and month-end reconciliations. A flat monthly per-FTE rate gives you predictable budgeting and a dedicated specialist who handles everything — with no extra transaction fees.
+
+Your operations never pause. Every engagement includes cross-trained shadow resources at no extra cost. If someone leaves, we manage the replacement and knowledge transfer so your SLAs are unaffected.
+
+Specialists sign binding NDAs, work from secure, monitored workstations, and connect to your ERP only through encrypted VPN or VDI with role-based access.
+
+Most engagements go live in 2 to 3 weeks. We map your SOPs and approval matrix, set up secure ERP access, and run parallel processing with your team to verify 99.8%+ accuracy before full handover.
+
+Yes. Add FTEs for seasonal spikes, acquisitions or rapid growth with just a few weeks' notice — avoiding the 2-to-3-month delay and cost of in-house hiring.
+
+Contact
+
+### Talk to our team
+Tell us about your invoice volume and ERP. We reply within 24 hours.
+
+Email support@arcturusridge.com care@arcturusridge.com
+
+Phone +91 78068 94099
+
+Contact us
+
+
+---
+
+# Learning
+URL: https://arcturusridge.com/#learning
+
+Learning
+
+## Procure-to-pay, explained step by step.
+
+The knowledge our specialists work with every day, from the first purchase request to the month-end close. It's organised in four modules, plus certificate courses for AP specialists and managers.
+
+01
+
+### Procurement & purchasing
+Where every payable starts: the request, the order and the proof of delivery.
+
+#### Purchase Requisition (PR) & Purchase Order (PO)
+How internal departments raise buying requests, how budgets are approved, and how legally binding POs are issued to suppliers.
+
+#### Goods Receipt Note (GRN) / Service Entry
+How receiving teams verify physical deliveries or completed services before AP can clear a bill.
+
+#### PO vs. Non-PO Purchases
+Distinguishing contracted spend backed by a PO from recurring or direct expenses, such as utilities or legal fees, that are processed without one.
+
+02
+
+### Vendor master management
+A clean vendor file is the first defence against duplicate payments and fraud.
+
+#### Vendor Onboarding & KYC
+Collecting and verifying legal business names, tax registrations (such as GSTIN and PAN) and bank details.
+
+#### Master File Hygiene
+Updating payment terms, blocking inactive or duplicate vendors, and enforcing strict controls over bank account change requests to prevent fraud.
+
+03
+
+### Invoice processing
+Turning a supplier's bill into a verified, approved liability.
+
+#### Invoice Capture & Indexing
+Extracting header and line-item data from paper, PDF, EDI or e-invoicing portals while checking for duplicate invoice numbers.
+
+#### Two-Way & Three-Way Matching
+Comparing the vendor invoice against the Purchase Order (2-way) and the Goods Receipt Note (3-way) to confirm prices and quantities align within approved tolerance limits.
+
+#### Exception & Dispute Handling
+Investigating price variances, quantity shortfalls or missing GRNs, and issuing Debit Notes or requesting Credit Memos.
+
+04
+
+### Payments & month-end close
+Paying on time, protecting cash and closing the books cleanly.
+
+#### Payment Runs & Methods
+Scheduling batch payments via NEFT/RTGS, ACH, wire transfers, cheques or corporate P-cards based on vendor payment terms (e.g. Net 30).
+
+#### Working Capital Optimisation
+Capturing early-payment discounts (e.g. 2/10 Net 30) and managing Days Payable Outstanding (DPO).
+
+#### Reconciliation & Month-End Close
+Reconciling vendor statements against sub-ledgers, clearing open items and estimating unbilled accruals.
+
+Certificate courses
+
+### Professional certifications
+
+Programs like the Certified Procure to Pay Practitioner (CP2P) offer structured self-paced modules and global credentials for AP specialists and managers.
+
+- Self-paced, structured modules
+
+- Globally recognised credentials
+
+- For AP specialists and managers
+
+Ask about certificate courses
+
+
+---
+
+# Contact
+URL: https://arcturusridge.com/#contact
+
+Contact
+
+## Get your custom FTE quote
+
+Tell us your monthly invoice volume and ERP. We'll reply within 24 hours with a per-FTE quote and sample specialist profiles.
+
+- 1 Send your details Takes under a minute.
+
+- 2 We reply within 24 hours A specialist reviews your volume and ERP.
+
+- 3 Get your quote A per-FTE quote and sample specialist profiles.
+
+Email support@arcturusridge.com care@arcturusridge.com
+
+Phone +91 78068 94099
+
+### Request a free audit
+Takes under a minute. Fields marked * are required.
+
+Full name *
+Work email *
+Company
+Phone
+
+Monthly invoice volume Under 1,000 1,000 – 5,000 5,000 – 20,000 Over 20,000
+Your ERP SAP S/4HANA / ECC SAP Ariba / Concur Oracle NetSuite Microsoft Dynamics IFS Tally Prime Coupa QuickBooks Other
+Anything else we should know?
+Leave blank
+
+We use these details only to reply to your enquiry and prepare your quote, as explained in our Privacy Policy . Please don’t include patient or health information, bank details or invoices.
+
+### Thank you.
+
+We'll be in touch within 24 hours with your custom FTE quote.
+
+
+---
+
+# Privacy Policy
+URL: https://arcturusridge.com/#privacy
+
+Legal
+
+## Privacy Policy
+
+Last updated: 22 December 2026
+
+Who we are What we collect How we use it Who we share it with Cookies How long we keep it Your rights Contact
+
+This policy explains how ArcturusRidge Corporate Services Private Limited (“ArcturusRidge”, “we”, “us”) handles personal information collected through arcturusridge.com. It applies to visitors to this website and to people who contact us about our services. It does not cover client data we process while delivering accounts payable or healthcare accounts receivable services, including any patient or health information. That data is governed by the service agreement and data processing terms we sign with each client and, where the US HIPAA rules apply, a business associate agreement.
+
+### 1. Who we are
+
+ArcturusRidge Corporate Services Private Limited is a company incorporated in India. We are the data fiduciary (under India’s Digital Personal Data Protection Act, 2023) and the data controller (under the UK and EU GDPR, where they apply) for the personal information described in this policy.
+
+Registered office: No. 7/291, Anton Colony, Tuckarammalpuram, Reddiarpatti, Palayankottai, Tirunelveli 627007, Tamil Nadu, India. CIN: U69201TN2026PTC200770.
+
+### 2. What we collect
+
+#### Information you give us
+
+When you submit the enquiry form, email or call us, we collect what you choose to share, which may include:
+
+- your name, work email address, company name and phone number (with country code);
+
+- your monthly invoice volume and the ERP or accounting system you use;
+
+- anything you write in your message.
+
+Please don’t send us invoices, bank details, other sensitive financial records, or any patient or health information through the website form.
+
+#### Information collected automatically
+
+- Server logs. Our hosting provider records technical data such as your IP address, browser type and the pages requested, for security and to keep the site running.
+
+- Preferences stored on your device. We store your cookie choice in your browser’s local storage. These never leave your device.
+
+We do not use advertising cookies or tracking pixels. If you choose “Accept all” in the cookie banner, we also use Google Analytics to understand how visitors use the site (see section 5).
+
+### 3. How we use your information
+
+Purpose Legal basis
+
+Replying to your enquiry, preparing a quote or audit, and arranging a consultation Your consent and our legitimate interest in responding to business enquiries; steps at your request before entering a contract
+
+Keeping the website secure and working properly Legitimate interests
+
+Following up about our services, where you have shown interest Legitimate interests (business contacts). You can opt out at any time.
+
+Meeting legal, tax and regulatory obligations Legal obligation
+
+We do not sell your personal information, and we do not use it for automated decisions that have legal or similarly significant effects on you.
+
+### 4. Who we share it with
+
+We share information only with service providers who help us run this website and our communications, under contracts that require them to protect it:
+
+- GitHub, Inc. (website hosting) — server logs;
+
+- FormSubmit (form delivery) — the details you enter in the enquiry form, which it forwards to our mailbox;
+
+- Microsoft Corporation (Microsoft 365 email) — enquiries and correspondence;
+
+- Google LLC (Google Analytics, only if you accept analytics cookies) — pages visited, approximate location, device and browser information;
+
+- Flagpedia / flagcdn.com — loads the country flag images in the phone field, which means your browser sends it your IP address.
+
+We may also disclose information if required by law, or to protect our rights, our clients or the public.
+
+International transfers. Some of these providers store data outside India, including in the United States. Where UK or EU law applies, we rely on appropriate safeguards such as standard contractual clauses.
+
+### 5. Cookies and similar technologies
+
+The site uses only storage that is strictly necessary or that remembers choices you make:
+
+Name Type Purpose Duration
+
+ar-consent Local storage Remembers your cookie choice 12 months
+
+_ga, _ga_* Cookie (Google Analytics) Distinguishes visitors and sessions so we can measure site usage. Set only if you click “Accept all”. Up to 2 years
+
+Google Analytics only runs if you click “Accept all” in the cookie banner. You can change your choice at any time using at the bottom of every page.
+
+### 6. How long we keep it
+
+- Enquiries that don’t lead to a contract: up to 24 months after our last contact, then deleted.
+
+- Information about clients: for the length of the relationship and afterwards as required for legal, tax and accounting purposes.
+
+- Server logs: kept by our hosting provider in line with its own retention policy.
+
+### 7. Security
+
+We use reasonable technical and organisational measures to protect personal information, including encrypted (HTTPS) connections, access controls and multi-factor authentication on our business accounts. No method of transmission over the internet is completely secure, but we work to protect your information and will notify you and the relevant authorities of a breach where the law requires it.
+
+### 8. Your rights
+
+Depending on where you live, you may have the right to:
+
+- access the personal information we hold about you and get a copy;
+
+- correct or update inaccurate information;
+
+- ask us to delete your information;
+
+- withdraw consent at any time (this doesn’t affect anything we did before you withdrew it);
+
+- object to, or ask us to restrict, certain processing — including follow-up about our services;
+
+- nominate another person to exercise your rights if you die or become unable to (India);
+
+- complain to a regulator — the Data Protection Board of India, or your local data protection authority if you are in the UK or EU.
+
+You can withdraw consent as easily as you gave it: use Cookie settings at the bottom of any page for analytics, or email us for anything else.
+
+To exercise any of these rights, email us at the address below. We will reply within 30 days and may need to confirm your identity first.
+
+### 9. Children
+
+Our services are for businesses. This website is not intended for anyone under 18, and we do not knowingly collect their personal information.
+
+### 10. Changes to this policy
+
+We may update this policy from time to time. The “last updated” date at the top shows when it last changed. Significant changes will be highlighted on this page.
+
+### 11. Contact and grievance officer
+
+For privacy questions, requests or complaints, contact our Grievance Officer:
+
+ArcturusRidge Corporate Services Private Limited No. 7/291, Anton Colony, Tuckarammalpuram, Reddiarpatti, Palayankottai, Tirunelveli 627007, Tamil Nadu, India Email: support@arcturusridge.com (subject: “Privacy request”) or care@arcturusridge.com Phone: +91 78068 94099
+
+
+---
+
+# Terms of Use
+URL: https://arcturusridge.com/#terms
+
+Legal
+
+## Terms of Use
+
+Last updated: 22 December 2026
+
+These terms govern your use of arcturusridge.com (the “website”), operated by ArcturusRidge Corporate Services Private Limited (“ArcturusRidge”, “we”, “us”). By using the website you agree to them. If you don’t agree, please don’t use the website.
+
+### 1. About the website
+
+The website gives general information about our managed accounts payable and healthcare accounts receivable services and lets you contact us. It does not by itself create a contract for services. Any engagement is governed by a separate written agreement signed by both parties, which takes priority over anything on this website.
+
+### 2. Information, estimates and pricing
+
+- Content is provided for general information only and is not accounting, tax, legal or financial advice. You should take professional advice for your specific situation.
+
+- Results from the savings calculator, and figures such as cost reductions or turnaround times, are indicative estimates. They are not a quote, guarantee or offer.
+
+- Prices, service scope and SLAs are confirmed only in a written proposal or agreement.
+
+### 3. Acceptable use
+
+You agree not to:
+
+- use the website for anything unlawful, fraudulent or harmful;
+
+- try to gain unauthorised access to the website, its servers or any connected systems, or interfere with how it works;
+
+- send spam, malware or false information through the enquiry form;
+
+- copy, scrape or reuse the website’s content for commercial purposes without our written permission.
+
+### 4. Intellectual property
+
+The website and its content — including text, design, graphics, images, video and the ArcturusRidge name and logo — belong to ArcturusRidge or its licensors and are protected by intellectual property laws. You may view and print pages for your own business use in considering our services. Any other use needs our prior written consent.
+
+### 5. Healthcare services
+
+ArcturusRidge is a business services provider, not a healthcare provider, insurer or law firm. Content about medical billing and accounts receivable is general information, not medical, coding, legal or compliance advice. Follow-up timelines, service levels and any handling of patient information are set out only in a signed service agreement (and a business associate agreement where required). Diagrams and example figures on the website are illustrative.
+
+### 6. Trademarks
+
+Product names and logos (including SAP, Oracle, Microsoft, Coupa, QuickBooks and Tally) are trademarks of their respective owners. They are shown only to identify systems our team works in. ArcturusRidge is not affiliated with or endorsed by them.
+
+### 7. Third-party links and services
+
+The website may link to, or rely on, third-party websites and services. We are not responsible for their content, availability or privacy practices.
+
+### 8. Availability
+
+We aim to keep the website available and accurate, but we don’t guarantee that it will be uninterrupted, error-free or free of harmful components. We may change, suspend or withdraw any part of it without notice.
+
+### 9. Limitation of liability
+
+To the fullest extent permitted by law, the website is provided “as is”, and ArcturusRidge is not liable for any indirect, incidental or consequential loss, or for any loss of profit, revenue, data or business opportunity, arising from your use of, or reliance on, the website. Nothing in these terms limits liability that cannot be limited by law.
+
+### 10. Privacy
+
+Our Privacy Policy explains how we handle personal information collected through the website.
+
+### 11. Changes
+
+We may update these terms from time to time. The version on this page at the time you use the website applies.
+
+### 12. Governing law
+
+These terms are governed by the laws of India. The courts of India have exclusive jurisdiction over any dispute arising from them or from your use of the website.
+
+### 13. Contact
+
+ArcturusRidge Corporate Services Private Limited (CIN U69201TN2026PTC200770), No. 7/291, Anton Colony, Tuckarammalpuram, Reddiarpatti, Palayankottai, Tirunelveli 627007, Tamil Nadu, India. Questions about these terms: support@arcturusridge.com · care@arcturusridge.com · +91 78068 94099
+
+
+---
+
+# Accessibility statement
+URL: https://arcturusridge.com/#accessibility
+
+Legal
+
+## Accessibility statement
+
+Last updated: 22 December 2026
+
+We want everyone to be able to use arcturusridge.com, including people who use screen readers, keyboard navigation, screen magnifiers or voice control.
+
+### Our standard
+
+We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. We test the site with automated checks (axe-core) and by hand with a keyboard, at desktop and mobile widths.
+
+### What we’ve done
+
+- A “Skip to content” link, a logical heading order and labelled menus and form fields;
+
+- visible focus outlines and tap targets of at least 44 × 44 pixels;
+
+- text colours that meet WCAG contrast ratios, and text that reflows down to 320 pixels wide;
+
+- alternative text for meaningful images, with decorative images hidden from screen readers;
+
+- pause buttons for the background video, the star animation and the scrolling logo strips;
+
+- animations switched off for anyone who has turned on “reduce motion” on their device;
+
+- form errors announced to screen readers, with clear instructions.
+
+### Known limitations
+
+- Some third-party content, such as country flags in the phone field, is loaded from other services that we don’t control.
+
+- Older articles in the Insights section may not yet meet every guideline. We are reviewing them.
+
+### Feedback and help
+
+If anything on the site is hard to use, or you need information in another format, email support@arcturusridge.com (subject: “Accessibility”), care@arcturusridge.com or call +91 78068 94099 . We aim to reply within 5 working days.
