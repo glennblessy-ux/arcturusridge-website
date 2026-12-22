@@ -1081,6 +1081,107 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 .hero .lead{max-width:520px;margin:0}
 .hero .ctas{justify-content:flex-start}
 .hero::after{background:linear-gradient(90deg,rgba(8,22,41,.82) 0%,rgba(8,22,41,.55) 45%,rgba(8,22,41,.1) 80%,transparent)}
+/* ===== Healthcare v2: richer sections + motion ===== */
+.hc-chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 0;padding:0}
+.hc-chips li{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--b2);font-size:13.5px;font-weight:600;color:var(--navy);box-shadow:var(--d-rest);opacity:0;transform:translateY(8px);animation:hcUp .7s cubic-bezier(.16,1,.3,1) forwards}
+.hc-chips li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:1px}
+.hc-chips li:nth-child(2){animation-delay:.12s}.hc-chips li:nth-child(3){animation-delay:.24s}.hc-chips li:nth-child(4){animation-delay:.36s}
+@keyframes hcUp{to{opacity:1;transform:none}}
+.hc-ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.hc-ticks li{position:relative;padding-left:30px;color:var(--body);line-height:1.6}
+.hc-ticks li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--gold-soft);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.hc-ticks li::after{content:"";position:absolute;left:6px;top:8px;width:5px;height:8px;border:solid var(--gold-ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.hc-ticks b{color:var(--navy)}
+/* AR cycle ring */
+.hc-cycle{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.hc-ring{position:absolute;inset:12%;width:76%;height:76%;transform:rotate(-90deg)}
+.hc-ring circle{fill:none;stroke-width:3}
+.hc-ring .t{stroke:var(--b2)}
+.hc-ring .p{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:528;stroke-dashoffset:528;transition:stroke-dashoffset 2.2s cubic-bezier(.65,0,.35,1)}
+.hc-cycle.on .hc-ring .p{stroke-dashoffset:0}
+.hc-core{position:absolute;inset:34%;border-radius:50%;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:var(--d-up)}
+.hc-core b{font-size:clamp(26px,3vw,38px);font-weight:800;color:var(--gold);line-height:1}
+.hc-core span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-top:4px}
+.hc-node{position:absolute;width:44%;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--b2);border-radius:12px;padding:10px 12px;box-shadow:var(--d-rest);opacity:0;transform:scale(.92);transition:opacity .5s,transform .6s cubic-bezier(.16,1,.3,1),border-color .4s}
+.hc-node i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy);font-size:12px;font-weight:700}
+.hc-node.n1{top:0;left:28%}.hc-node.n2{top:42%;right:-6%}.hc-node.n3{bottom:0;left:28%}.hc-node.n4{top:42%;left:-6%}
+.hc-cycle.on .hc-node{opacity:1;transform:none}
+.hc-cycle.on .n1{transition-delay:.2s}.hc-cycle.on .n2{transition-delay:.75s}.hc-cycle.on .n3{transition-delay:1.3s}.hc-cycle.on .n4{transition-delay:1.85s}
+.hc-cycle.on .hc-node{animation:hcGlow 8s 2.6s infinite}
+.hc-cycle.on .n2{animation-delay:4.6s}.hc-cycle.on .n3{animation-delay:6.6s}.hc-cycle.on .n4{animation-delay:8.6s}
+@keyframes hcGlow{0%,22%,100%{border-color:var(--b2)}6%,16%{border-color:var(--gold)}}
+/* three levers */
+.hc-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hc-p{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--d-rest);transition:transform .45s cubic-bezier(.16,1,.3,1),box-shadow .45s}
+.hc-p:hover{transform:translateY(-2px);box-shadow:var(--d-up)}
+.hc-pn{font-size:clamp(34px,3.4vw,48px);font-weight:800;color:var(--gold);line-height:1;letter-spacing:-.03em}
+.hc-p h3{font-size:20px;color:var(--navy);margin:4px 0 0}.hc-p p{margin:0;color:var(--body);line-height:1.65}
+.hc-pbar{margin-top:auto;height:4px;border-radius:4px;background:var(--b3);overflow:hidden}
+.hc-pbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--gold),#e3c77f);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.hc-g3.on .hc-pbar i{transform:none}.hc-g3.on .hc-p:nth-child(2) .hc-pbar i{transition-delay:.2s}.hc-g3.on .hc-p:nth-child(3) .hc-pbar i{transition-delay:.4s}
+.hc-result{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:20px 26px;border-radius:14px;background:var(--navy);color:#fff}
+.hc-result span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-right:6px}
+.hc-result b{font-size:clamp(16px,1.5vw,19px)}.hc-result em{font-style:normal;color:var(--gold);font-weight:700}
+/* process line */
+#hc-process .hc-steps{border-top:0}
+.hc-line{height:2px;background:rgba(255,255,255,.2);position:relative;margin-bottom:-2px}
+.hc-line i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 2.4s cubic-bezier(.65,0,.35,1)}
+.hc-line.on i{transform:none}
+.hc-steps li::before{transform:scale(0);transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.hc-steps.on li::before{transform:none}
+.hc-steps.on li:nth-child(2)::before{transition-delay:.5s}.hc-steps.on li:nth-child(3)::before{transition-delay:1s}.hc-steps.on li:nth-child(4)::before{transition-delay:1.5s}.hc-steps.on li:nth-child(5)::before{transition-delay:2s}
+/* service rows */
+.hc-jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.hc-jump a{padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid var(--b2);font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;transition:border-color .25s,background .25s}
+.hc-jump a:hover{border-color:var(--gold);background:var(--gold-soft)}
+.hc-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(36px,4.5vw,60px) 0;border-top:1px solid var(--line);scroll-margin-top:110px}
+.hc-rev .hc-rt{order:2}
+.hc-rn{display:block;font-size:13px;letter-spacing:.16em;color:var(--gold-ink);font-weight:700;margin-bottom:10px}
+.hc-rt h3{font-size:clamp(24px,2.4vw,32px);color:var(--navy);margin:0 0 14px;letter-spacing:-.02em}
+.hc-rt p{color:var(--body);line-height:1.75;margin:0 0 12px}
+.hc-row:target .hc-viz{box-shadow:0 0 0 3px rgba(201,162,74,.3),var(--d-up)}
+.hc-viz{background:var(--stone);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);transition:box-shadow .4s}
+.hc-chs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hc-chs span{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:14px;background:#fff;border:1px solid var(--b2);font-size:13.5px;font-weight:600;color:var(--navy);text-align:center}
+.hc-chs svg{color:var(--gold-ink)}
+.hc-flow{display:grid;grid-template-columns:repeat(3,1fr);height:34px}
+.hc-flow i{justify-self:center;width:2px;height:100%;background:linear-gradient(var(--gold) 50%,transparent 0) 0 0/2px 8px;animation:hcDash 1s linear infinite}
+@keyframes hcDash{to{background-position:0 8px}}
+.hc-get{background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px}
+.hc-get b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.hc-get ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hc-get li{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);font-size:14px}
+.hc-mini{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:m;position:relative}
+.hc-mini::before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:var(--b2)}
+.hc-mini::after{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:var(--gold);transform:scaleY(0);transform-origin:top;transition:transform 1.8s cubic-bezier(.65,0,.35,1)}
+.hc-viz.on .hc-mini::after{transform:none}
+.hc-mini li{counter-increment:m;position:relative;padding:10px 0 10px 54px;color:var(--body);font-size:15px;line-height:1.5}
+.hc-mini li::before{content:counter(m);position:absolute;left:0;top:8px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--b2);color:var(--navy);font-weight:700;font-size:14px;z-index:1;transition:background .4s,border-color .4s,color .4s}
+.hc-viz.on .hc-mini li::before{background:var(--navy);border-color:var(--gold);color:var(--gold)}
+.hc-viz.on .hc-mini li:nth-child(2)::before{transition-delay:.45s}.hc-viz.on .hc-mini li:nth-child(3)::before{transition-delay:.9s}.hc-viz.on .hc-mini li:nth-child(4)::before{transition-delay:1.35s}
+.hc-mini b{display:block;color:var(--navy);font-size:17px}
+.hc-tl{display:grid;grid-template-columns:repeat(5,1fr);position:relative;margin:6px 0 24px}
+.hc-tl::before{content:"";position:absolute;left:10%;right:10%;top:13px;height:2px;background:var(--b2)}
+.hc-tl::after{content:"";position:absolute;left:10%;right:10%;top:13px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 2s cubic-bezier(.65,0,.35,1)}
+.hc-viz.on .hc-tl::after{transform:none}
+.hc-tl span{position:relative;text-align:center;font-size:12.5px;font-weight:600;color:var(--navy);padding-top:38px}
+.hc-tl span::before{content:"";position:absolute;top:4px;left:50%;margin-left:-10px;width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--b2);z-index:1;transition:background .3s,border-color .3s}
+.hc-viz.on .hc-tl span::before{background:var(--gold);border-color:var(--gold)}
+.hc-viz.on .hc-tl span:nth-child(2)::before{transition-delay:.45s}.hc-viz.on .hc-tl span:nth-child(3)::before{transition-delay:.9s}.hc-viz.on .hc-tl span:nth-child(4)::before{transition-delay:1.35s}.hc-viz.on .hc-tl span:nth-child(5)::before{transition-delay:1.8s}
+.hc-tl .paid{color:var(--gold-ink)}
+.hc-viz.on .hc-tl .paid::before{background:var(--navy);border-color:var(--gold);box-shadow:0 0 0 6px rgba(201,162,74,.22)}
+.hc-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hc-tags b{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-right:4px}
+.hc-tags span{padding:7px 12px;border-radius:999px;background:#fff;border:1px solid var(--b2);font-size:13.5px;color:var(--navy)}
+@media (max-width:1024px){.hc-g3{grid-template-columns:1fr}.hc-line{display:none}}
+@media (max-width:860px){.hc-row{grid-template-columns:1fr}.hc-rev .hc-rt{order:0}.hc-cycle{max-width:360px}}
+@media (max-width:560px){.hc-node{font-size:12px;padding:8px;width:48%;gap:6px}.hc-node i{width:20px;height:20px}.hc-node.n2{right:-2%}.hc-node.n4{left:-2%}.hc-tl span{font-size:11px}.hc-chs span{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.hc-chips li{animation:none;opacity:1;transform:none}.hc-ring .p,.hc-node,.hc-pbar i,.hc-line i,.hc-mini::after,.hc-tl::after,.hc-steps li::before{transition:none!important}.hc-cycle .hc-node{animation:none!important}.hc-flow i{animation:none}}
+.hc-node{width:34%;font-size:13.5px}
+.hc-node.n1{top:0;left:33%}.hc-node.n3{bottom:0;left:33%}.hc-node.n2{top:50%;right:0;margin-top:-24px}.hc-node.n4{top:50%;left:0;margin-top:-24px}
+.hc-core{inset:38%}
+.hc-core b{font-size:clamp(20px,2.4vw,30px)}
+@media (max-width:560px){.hc-node{width:36%;font-size:11.5px;padding:7px}.hc-node.n1,.hc-node.n3{left:32%}.hc-node.n2{right:0}.hc-node.n4{left:0}.hc-core span{font-size:9px}}
 
 </style>
 </head>
@@ -1093,8 +1194,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <a href="#home" class="brand" aria-label="ArcturusRidge home"><img src="assets/logo-horizontal-navy.svg" alt="ArcturusRidge Corporate Services"></a>
 <nav class="nav" aria-label="Main">
 <a href="#home" data-nav="home">Home</a>
-<div class="dd"><a href="#how-it-works" data-nav="how-it-works">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#how-it-works" role="menuitem">The process</a><a href="#vendor-master" role="menuitem">Vendor master</a><a href="#playbook" role="menuitem">Execution playbook</a><a href="/insights/" role="menuitem">Insights</a></div></div>
-<a href="#pricing" data-nav="pricing">Pricing</a>
+<div class="dd"><a href="#how-it-works" data-nav="how-it-works pricing">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#how-it-works" role="menuitem">The process</a><a href="#vendor-master" role="menuitem">Vendor master</a><a href="#playbook" role="menuitem">Execution playbook</a><a href="#pricing" role="menuitem">Pricing</a><a href="/insights/" role="menuitem">Insights</a></div></div>
 <a href="#industries" data-nav="industries">Industries</a>
 <a href="#healthcare" data-nav="healthcare">Healthcare</a>
 <div class="dd"><a href="#about" data-nav="about contact learning">About<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu" role="menu"><a href="#about" role="menuitem">About us</a><a href="#vision" role="menuitem">Vision &amp; mission</a><a href="#experience" role="menuitem">Our experience</a><a href="#learning" role="menuitem">Learning</a><a href="#faq" role="menuitem">FAQs</a><a href="#contact" role="menuitem">Contact</a></div></div>
@@ -1106,8 +1206,8 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <nav class="mmenu" id="mmenu" aria-label="Mobile">
 <a href="#home">Home</a>
 <a href="#how-it-works">How it works</a>
+<a href="#pricing" class="sub">Pricing</a>
 <a href="/insights/" class="sub">Insights</a>
-<a href="#pricing">Pricing</a>
 <a href="#industries">Industries</a>
 <a href="#healthcare">Healthcare</a>
 <a href="#about">About</a>
@@ -1648,7 +1748,31 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 <span class="eyebrow">Healthcare revenue cycle</span>
 <h1 class="h1" style="color:var(--navy);max-width:980px">Get paid for the care <span class="gold">you’ve already given.</span></h1>
 <p class="lead">Accounts receivable follow-up for healthcare providers and medical billing companies. We chase every open claim with the payer, work the denials, call patients about their balances and clean up old AR, so cash comes in faster and AR days come down.</p>
+<ul class="hc-chips" aria-label="Outcomes"><li>Faster cash flow</li><li>Fewer AR days</li><li>Less bad debt</li><li>Relationships protected</li></ul>
 <div class="hc-ctas"><a href="#contact" class="btn btn-g">Request a free audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#hc-services" class="nk-link ink">See the four services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</section>
+
+<section class="sec stone" id="hc-basics" aria-labelledby="hcBasics">
+<div class="wrap hc-split">
+<div class="rv">
+<span class="eyebrow">The basics</span>
+<h2 class="h2" id="hcBasics">What good AR management looks like<span class="nk-dot">.</span></h2>
+<p class="lead">Accounts receivable management means setting credit terms, sending accurate invoices, tracking unpaid balances and collecting the cash you’re owed for services already delivered.</p>
+<ul class="hc-ticks">
+<li><b>Keeps cash moving</b> so payroll and suppliers never wait on payers.</li>
+<li><b>Lowers bad-debt risk</b> because no balance is left to age out.</li>
+<li><b>Protects relationships</b> with patients and payers through steady, courteous follow-up.</li>
+</ul>
+</div>
+<div class="hc-cycle rv d2" aria-label="The receivables cycle: set credit terms, send accurate invoices, track unpaid balances, collect cash">
+<svg class="hc-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" class="t"/><circle cx="100" cy="100" r="84" class="p"/></svg>
+<div class="hc-core"><b>AR</b><span>cycle</span></div>
+<div class="hc-node n1"><i>1</i>Set credit terms</div>
+<div class="hc-node n2"><i>2</i>Send accurate invoices</div>
+<div class="hc-node n3"><i>3</i>Track unpaid balances</div>
+<div class="hc-node n4"><i>4</i>Collect cash</div>
+</div>
 </div>
 </section>
 
@@ -1674,9 +1798,22 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 </div>
 </section>
 
+<section class="sec hc-goals" id="hc-goals" aria-labelledby="hcGoals">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">How we cut AR days</span><h2 class="h2" id="hcGoals">Three levers, pulled every day<span class="nk-dot">.</span></h2><p class="lead">Our AR management team is set up as a complete solution to cash-flow problems and runs as part of your operations team, inside a clear system of internal controls.</p></div>
+<div class="hc-g3">
+<article class="hc-p rv"><span class="hc-pn">01</span><h3>Error-free clean claims</h3><p>Claims are checked before they go out, so payers accept them the first time and fewer come back.</p><span class="hc-pbar"><i></i></span></article>
+<article class="hc-p rv d1"><span class="hc-pn">02</span><h3>Proper denial analysis</h3><p>Every denied claim is analysed for its root cause, corrected and resubmitted or appealed.</p><span class="hc-pbar"><i></i></span></article>
+<article class="hc-p rv d2"><span class="hc-pn">03</span><h3>Regular follow-up</h3><p>Insurance companies and patients are followed up on a fixed rhythm until every claim and due is settled.</p><span class="hc-pbar"><i></i></span></article>
+</div>
+<div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
+</div>
+</section>
+
 <section class="sec navybg nk-ridgebg" id="hc-process" aria-labelledby="hcProc">
 <div class="wrap">
 <div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2></div>
+<div class="hc-line" aria-hidden="true"><i></i></div>
 <ol class="hc-steps">
 <li class="rv"><b>01</b><h3>Clean claims first</h3><p>Error-free claims go out the first time, so fewer come back.</p></li>
 <li class="rv d1"><b>02</b><h3>Watch the ageing</h3><p>The team monitors every ageing bucket so nothing slips past the payer’s filing limit.</p></li>
@@ -1689,13 +1826,59 @@ a.card.svc:hover .more span{transform:translateX(4px)}
 
 <section class="sec" id="hc-services" aria-labelledby="hcSvc">
 <div class="wrap">
-<div class="head rv"><span class="eyebrow">What we do</span><h2 class="h2" id="hcSvc">Four services, one AR team<span class="nk-dot">.</span></h2></div>
-<div class="hc-g">
-<article class="hc-c rv" id="hc-followup"><span class="hc-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><h3>Insurance AR follow-up</h3><p>A dedicated team follows up every account with the insurance companies by website, IVR and phone. We get the claim status, appeal status and denial reasons, and push to have claims reprocessed on the call.</p></article>
-<article class="hc-c rv d1" id="hc-cleanup"><span class="hc-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Old AR clean-up projects</h3><p>Backlogs build up when a practice is short of staff or a previous billing company let them slide. We analyse your AR reports, agree a strategy and work it, to cut bad debt and collect as much as possible.</p></article>
-<article class="hc-c rv d2" id="hc-patient"><span class="hc-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><h3>Patient follow-up</h3><p>A separate team calls only patients, to collect missing demographics and insurance details and to discuss balances due. Letters, statements, notices and calls follow a set process until each account is paid.</p></article>
-<article class="hc-c rv d3" id="hc-credit"><span class="hc-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Credit balance audits</h3><p>We audit accounts to reconcile unidentified and duplicate payments. After researching each account, we prepare refund requests so payer and patient overpayments are refunded or adjusted under your own policies.</p></article>
+<div class="head rv"><span class="eyebrow">What we do</span><h2 class="h2" id="hcSvc">Four services, one AR team<span class="nk-dot">.</span></h2>
+<nav class="hc-jump" aria-label="Services"><a href="#hc-followup">Insurance AR follow-up</a><a href="#hc-cleanup">Old AR clean-up</a><a href="#hc-patient">Patient follow-up</a><a href="#hc-credit">Credit balance audits</a></nav></div>
+
+<article class="hc-row rv" id="hc-followup">
+<div class="hc-rt"><span class="hc-rn">01</span><h3>Insurance AR follow-up</h3>
+<p>A dedicated AR follow-up team works every account with the insurance companies. Our staff stay in constant touch with payers so claims settle quickly, and every claim is followed up 30 to 35 days from its date of entry, depending on the payer’s timely filing limit.</p>
+<p>Wherever possible, the claim is reprocessed on the phone during the call with the insurance representative.</p></div>
+<div class="hc-viz hc-chan" aria-label="Channels: payer websites, IVR and phone. Each call confirms claim status, appeal status and denial reasons.">
+<div class="hc-chs"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Payer websites</span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 6h4M9 11h.01M12 11h.01M15 11h.01M9 14h.01M12 14h.01M15 14h.01M9 17h.01M12 17h.01M15 17h.01"/></svg>IVR</span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Phone</span></div>
+<div class="hc-flow" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="hc-get"><b>Every call confirms</b><ul><li>Claim status</li><li>Appeal status</li><li>Denial reason</li></ul></div>
 </div>
+</article>
+
+<article class="hc-row hc-rev rv" id="hc-cleanup">
+<div class="hc-rt"><span class="hc-rn">02</span><h3>Old AR management &amp; clean-up projects</h3>
+<p>Practices and facilities often carry unresolved receivables. Sometimes there weren’t enough people to follow up; sometimes another medical billing company managed the AR poorly and left a backlog.</p>
+<p>We take on those clean-up projects, with strategies built from your own reports, to reduce bad debt and collect as much as possible.</p></div>
+<div class="hc-viz">
+<ol class="hc-mini">
+<li><b>Analyse</b>Your AR reports, by payer and age</li>
+<li><b>Plan</b>A strategy for each part of the backlog</li>
+<li><b>Execute</b>Work the accounts to resolution</li>
+<li><b>Recover</b>Less bad debt, more collected</li>
+</ol>
+</div>
+</article>
+
+<article class="hc-row rv" id="hc-patient">
+<div class="hc-rt"><span class="hc-rn">03</span><h3>Patient follow-up</h3>
+<p>A separate team of executives calls only patients. They collect missing demographics and insurance information and discuss outstanding balances.</p>
+<p>Each patient account is tracked carefully by trained, experienced staff and followed up until the payment is received, through a clearly laid-out process.</p></div>
+<div class="hc-viz">
+<div class="hc-tl" aria-label="Patient touchpoints: letter, statement, notice, phone call, then paid">
+<span>Letter</span><span>Statement</span><span>Notice</span><span>Phone call</span><span class="paid">Paid</span>
+</div>
+<div class="hc-tags"><b>We collect</b><span>Missing demographics</span><span>Insurance details</span><span>Outstanding dues</span></div>
+</div>
+</article>
+
+<article class="hc-row hc-rev rv" id="hc-credit">
+<div class="hc-rt"><span class="hc-rn">04</span><h3>Credit balance audits</h3>
+<p>While collections are retrieved, we audit all accounts to reconcile unidentified and duplicate payments.</p>
+<p>Payer and patient overpayments are refunded or adjusted under each client’s own policies. We research each patient account thoroughly to confirm the overpayment, then prepare the refund request and send it to you to process.</p></div>
+<div class="hc-viz">
+<ol class="hc-mini">
+<li><b>Audit</b>All accounts during collection</li>
+<li><b>Reconcile</b>Unidentified and duplicate payments</li>
+<li><b>Research</b>Confirm the overpayment on the account</li>
+<li><b>Refund</b>Request prepared, per your policy</li>
+</ol>
+</div>
+</article>
 </div>
 </section>
 
@@ -1895,7 +2078,7 @@ a.card.svc:hover .more span{transform:translateX(4px)}
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var pages = {}; $$('.page').forEach(function (p) { pages[p.dataset.page] = p; });
   // section anchors that live inside a page
-  var SECTIONS = { 'hc-why': 'healthcare', 'hc-process': 'healthcare', 'hc-services': 'healthcare', 'hc-followup': 'healthcare', 'hc-cleanup': 'healthcare', 'hc-patient': 'healthcare', 'hc-credit': 'healthcare', 'hc-start': 'healthcare', 'ind-automotive': 'industries', 'ind-banking': 'industries', 'ind-healthcare': 'industries', 'ind-travel': 'industries', 'ind-insurance': 'industries', 'ind-manufacturing': 'industries', 'ind-retail': 'industries', 'ind-telecom': 'industries', savings: 'pricing', 'vendor-master': 'how-it-works', playbook: 'how-it-works', coverage: 'how-it-works', faq: 'about', vision: 'about', experience: 'about', certifications: 'learning' };
+  var SECTIONS = { 'hc-basics': 'healthcare', 'hc-goals': 'healthcare', 'hc-why': 'healthcare', 'hc-process': 'healthcare', 'hc-services': 'healthcare', 'hc-followup': 'healthcare', 'hc-cleanup': 'healthcare', 'hc-patient': 'healthcare', 'hc-credit': 'healthcare', 'hc-start': 'healthcare', 'ind-automotive': 'industries', 'ind-banking': 'industries', 'ind-healthcare': 'industries', 'ind-travel': 'industries', 'ind-insurance': 'industries', 'ind-manufacturing': 'industries', 'ind-retail': 'industries', 'ind-telecom': 'industries', savings: 'pricing', 'vendor-master': 'how-it-works', playbook: 'how-it-works', coverage: 'how-it-works', faq: 'about', vision: 'about', experience: 'about', certifications: 'learning' };
   var TITLES = { home: 'ArcturusRidge — Streamlined Payables Management', 'how-it-works': 'How it works — ArcturusRidge', pricing: 'Pricing — ArcturusRidge', industries: 'Industries — ArcturusRidge', about: 'About us — ArcturusRidge', learning: 'Learning — ArcturusRidge', healthcare: 'Healthcare AR management — ArcturusRidge', contact: 'Contact — ArcturusRidge', privacy: 'Privacy Policy — ArcturusRidge', terms: 'Terms of Use — ArcturusRidge' };
   var current = null;
 
@@ -2261,7 +2444,7 @@ document.querySelectorAll('img[src*="flagcdn.com"]').forEach(function(i){i.addEv
 var MAP={
  'how-it-works':[['How every invoice','4 stages'],['AI speed','AI + specialists'],['Every part','What we cover'],['Vendor master','Vendor master'],['Four risks','Risk controls'],['The standard procedures','Playbook'],['Our 4-step transition','Transition']],
  'pricing':[['Why a dedicated','FTE vs. others'],['Concrete value','Savings calculator'],['Meet your dedicated','Your AP pod'],['What’s included','What’s included'],["What's included",'What’s included'],['Committed SLA','SLAs'],['Your team, live','Get started']],
- 'healthcare':[['Unworked claims','Why it matters'],['From open claim','How we follow up'],['Four services','Services'],['Send us your AR','Free audit']],
+ 'healthcare':[['What good AR','The basics'],['Unworked claims','Why it matters'],['Three levers','How we cut AR days'],['From open claim','Process'],['Four services','Services'],['Send us your AR','Free audit']],
  'learning':[['Procurement','Procurement'],['Vendor master management','Vendor master'],['Invoice processing','Invoices'],['Payments','Payments & close'],['Professional certifications','Certifications']],
  'about':[['Why we exist','Vision & mission'],['Experience from','Experience'],['Frequently asked','FAQs'],['Talk to our team','Contact']]
 };
@@ -2405,10 +2588,10 @@ var hd=document.getElementById('hd');if(hd)hd.addEventListener('transitionend',f
   });
 })();
 
-/* Healthcare: grow ageing bars when visible */
-(function(){var f=document.querySelectorAll('.hc-age');if(!f.length)return;
+/* Healthcare: start each diagram's animation when it comes into view */
+(function(){var f=document.querySelectorAll('.hc-age,.hc-cycle,.hc-g3,.hc-line,.hc-steps,.hc-viz');if(!f.length)return;
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){f.forEach(function(e){e.classList.add('on')});return}
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{threshold:.35});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{threshold:.3});
 f.forEach(function(e){io.observe(e)})})();
 
 </script>
