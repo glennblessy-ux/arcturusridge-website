@@ -1,7 +1,4 @@
 <section class="dark hero">
-<div class="bg hero-ph"></div>
-<video class="bg" id="heroVideo" src="/assets/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-<button class="mv-pause hero-vp" type="button" aria-pressed="false" aria-label="Pause video in the background"><svg class="i-pa" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-pl" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg><span>Pause video</span></button>
 <div class="wrap">
 <div class="txt">
 <span class="eyebrow in">Managed Accounts and Healthcare</span>
@@ -12,9 +9,12 @@
 <a href="/pricing/#savings" class="btn btn-o">See your value generation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </div>
-<aside class="pipe" aria-hidden="true"><h3>End-to-end AP</h3><ol><li style="--i:0"><i>1</i>Vendor masters</li><li style="--i:1"><i>2</i>Invoice validation</li><li style="--i:2"><i>3</i>Payments</li><li style="--i:3"><i>4</i>AP accruals</li><li style="--i:4"><i>5</i>Reconciliations</li></ol><div class="bar"><span></span></div><small>Managed inside your ERP, every day.</small></aside>
 </div>
-<span class="cue" aria-hidden="true"></span>
+<!--stage:pile hero|Loose invoices, purchase orders and receipts that settle into one clean stack-->
+<div class="st-ctl">
+<button type="button" class="st-tidy" data-tidy aria-pressed="false" hidden><i aria-hidden="true"></i><span>Tidy the pile</span></button>
+<button class="mv-pause st-pause" data-stage-pause type="button" aria-pressed="false" aria-label="Pause animation" hidden><svg class="i-pa" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span>Pause</span></button>
+</div>
 </section>
 
 <section class="trust" aria-label="Our service commitments">
@@ -156,7 +156,7 @@
 <section class="sec" style="padding-top:0">
 <div class="wrap">
 <div class="banner rv">
-<video class="loop" src="/assets/towers.mp4" poster="/assets/towers.webp" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<video class="loop" src="/assets/hero.mp4" poster="/assets/hero.webp" muted loop playsinline preload="metadata" aria-hidden="true"></video>
 <div class="in">
 <h2 class="h2">Stop paying full-time overhead for manual invoice processing.</h2>
 <p class="lead">Tell us your monthly invoice volume, and we'll build a custom FTE and cost-savings model for your finance team.</p>

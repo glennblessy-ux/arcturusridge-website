@@ -23,9 +23,9 @@
 <link rel="preload" href="/assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=825dbbbe">
+<link rel="stylesheet" href="/assets/site.css?v=600d8b0f">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/assets/app.js?v=dae4136e" defer></script>
+<script src="/assets/app.js?v=46f45449" defer></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arcturusridge.com/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://arcturusridge.com/contact/"}]}</script>
 </head>
@@ -62,34 +62,27 @@
 </nav>
 <main id="main">
 <div class="page active" data-page="contact">
-<section class="sec" style="padding-bottom:clamp(56px,7vw,88px)">
+<section class="sec aud">
 <div class="wrap contact">
 <div class="cinfo">
 <span class="eyebrow">Contact</span>
-<h1 class="h1" style="color:var(--navy);font-size:clamp(34px,4.4vw,56px)" id="cH">Get your custom FTE quote</h1>
-<p class="lead" id="cL">Tell us what you need help with and the systems you use. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.</p>
-<ol class="next" aria-label="What happens next">
-<li><b>1</b><span><strong>Send your details</strong>Takes under a minute.</span></li>
-<li><b>2</b><span><strong>We reply within 24 hours</strong>A specialist reviews your volumes and systems.</span></li>
-<li><b>3</b><span id="cS"><strong>Get your quote</strong>A per-FTE quote and sample specialist profiles.</span></li>
-</ol>
-<div style="margin-top:4px">
-<div class="crow"><span>Email</span><span class="crow-m"><a href="mailto:support@arcturusridge.com">support@arcturusridge.com</a><a href="mailto:care@arcturusridge.com">care@arcturusridge.com</a></span></div>
-<div class="crow"><span>Phone</span><a href="tel:+917806894099">+91 78068 94099</a></div>
-</div>
+<h1 class="h1">Request a free audit</h1>
+<p class="lead" id="cL">Tell us how your payables run today. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.</p>
+<div class="stage st-form" data-stage="mail" data-order="form" style="--fit:1;--ar:1.2" role="img" aria-label="A request letter in an open navy envelope. Each part is ticked off as you fill in the form, and the envelope is sealed when you send it"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/stage/mail-tidy-s.webp 600w, /assets/stage/mail-tidy.webp 1200w" sizes="(max-width: 900px) 100vw, 560px" type="image/webp"><img src="/assets/stage/mail.webp" srcset="/assets/stage/mail-s.webp 600w, /assets/stage/mail.webp 1200w" sizes="(max-width: 900px) 100vw, 560px" width="1200" height="1000" alt="" decoding="async" loading="lazy"></picture></div>
 </div>
 <div class="formcard" id="formWrap">
 <form id="form" action="https://formsubmit.co/support@arcturusridge.com" method="post" novalidate>
-<div class="full"><h2 class="h3" style="font-size:22px">Request a free audit</h2><p class="small" style="margin-top:4px">Takes under a minute. Fields marked * are required.</p></div>
-<fieldset class="full svc-pick"><legend>What do you need help with?</legend>
+<h2 class="vh">Your request</h2>
+<fieldset class="full svc-pick"><legend>What do you need help with?</legend><div class="seg3">
 <label><input type="radio" name="service" value="Accounts payable" checked><span>Accounts payable</span></label>
 <label><input type="radio" name="service" value="Healthcare AR"><span>Healthcare AR</span></label>
 <label><input type="radio" name="service" value="Both"><span>Both</span></label>
-</fieldset>
+</div></fieldset>
 <div class="full est" id="est" hidden><div><b>Sent with your request</b><span id="estT"></span></div><button type="button" id="estX" aria-label="Remove the estimate from this request">Remove</button></div>
-<label class="fl">Full name *<input class="f" type="text" name="fullname" autocomplete="name" placeholder="Jane Smith" required></label>
-<label class="fl">Work email *<input class="f" type="email" name="email" autocomplete="email" placeholder="jane@company.com" required></label>
-<label class="fl">Company<input class="f" type="text" name="company" autocomplete="organization" placeholder="Company name"></label>
+<h3 class="full fh">About you</h3>
+<label class="fl">Full name *<input class="f" type="text" name="fullname" autocomplete="name" required></label>
+<label class="fl">Work email *<input class="f" type="email" name="email" autocomplete="email" required></label>
+<label class="fl">Company<input class="f" type="text" name="company" autocomplete="organization"></label>
 <div class="fl"><label for="fPhone">Phone</label>
 <div class="tel" id="tel">
 <button type="button" class="cc" id="ccBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="US +1, country code for United States"><span class="ci" id="ccIso">US</span><span id="ccCode">+1</span><svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -100,21 +93,33 @@
 <ul class="cclist" id="ccList" role="listbox" aria-label="Country code"></ul>
 </div>
 </div></div>
+<h3 class="full fh">About the work</h3>
 <label class="fl"><span id="volL">Monthly invoice volume</span><select class="f" name="volume" id="fVol"><option value="">Choose a range</option><option>Under 1,000</option><option>1,000 – 5,000</option><option>5,000 – 20,000</option><option>Over 20,000</option></select></label>
 <label class="fl" id="erpW">Your ERP<select class="f" name="erp" id="fErp"><option value="">Choose a system</option><option>SAP S/4HANA / ECC</option><option>SAP Ariba / Concur</option><option>Oracle NetSuite</option><option>Microsoft Dynamics</option><option>IFS</option><option>Tally Prime</option><option>Coupa</option><option>QuickBooks</option><option>Other</option></select></label>
 <label class="fl" id="bilW" hidden>Your billing system<input class="f" type="text" name="billing" id="fBil" placeholder="Name of your PM or billing software"></label>
-<label class="fl full">Anything else we should know?<textarea class="f" name="message" rows="4" style="resize:vertical" placeholder="Current challenges, timelines, number of entities…"></textarea></label>
+<label class="fl full">Anything else we should know?<textarea class="f" name="message" rows="3" style="resize:vertical" placeholder="Current challenges, timelines, number of entities…"></textarea></label>
 <label class="hp" aria-hidden="true">Leave blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
 <p class="err full" id="formErr" role="alert"></p>
-<div class="full"><button type="submit" class="btn btn-n" style="width:100%">Send my request</button><p class="formnote">We use these details only to reply to your enquiry and prepare your quote, as explained in our <a href="/privacy/">Privacy Policy</a>. Please don’t include patient or health information, bank details or invoices.</p></div>
+<div class="full"><button type="submit" class="btn btn-n" style="width:100%">Send my request</button><p class="formnote">Fields marked * are required. Please leave out patient details, bank details and invoices. We use your details only to reply, as our <a href="/privacy/">Privacy Policy</a> explains.</p></div>
 </form>
 <div class="thanks" role="status">
 <span class="tick"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>
-<h2 class="h2">Thank you.</h2>
-<p class="lead">Your request is with our team. We'll be in touch within 24 hours.</p>
+<h2 class="h2">Your request is on its way.</h2>
+<p class="lead">Our team has it and will reply within 24 hours.</p>
 <button type="button" class="btn btn-ol" id="again">Send another request</button>
 </div>
 </div>
+</div>
+</section>
+<section class="sec tight aud2" aria-labelledby="nxH">
+<div class="wrap">
+<h2 class="h3" id="nxH">What happens next</h2>
+<ol class="next">
+<li><b>1</b><span><strong>Send your request</strong>It takes under a minute.</span></li>
+<li><b>2</b><span><strong>We reply within 24 hours</strong>A specialist reviews your volumes and systems.</span></li>
+<li><b>3</b><span id="cS"><strong>Get your quote</strong>A per-FTE quote and sample specialist profiles.</span></li>
+</ol>
+<div class="direct"><h2 class="h3">Prefer to contact us directly?</h2><p><a href="mailto:support@arcturusridge.com">support@arcturusridge.com</a><a href="mailto:care@arcturusridge.com">care@arcturusridge.com</a><a href="tel:+917806894099">+91 78068 94099</a></p></div>
 </div>
 </section>
 </div>
