@@ -61,6 +61,8 @@ const docs = PAGES.map((p) => {
   const path = urlOf(p.slug), ld = [];
   if (p.slug === 'home') ld.push(ORG, SITE); else ld.push(crumbs([['Home', '/'], [p.name, path]]));
   if (p.slug === 'about') ld.push(FAQ);
+  // question and answer details for search engines, read from the page itself
+  if (p.faq) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [...read(`pages/${p.slug}.html`).matchAll(/<div class="qa"><button[^>]*>(.*?)<span.*?<p>(.*?)<\/p>/g)].map((m) => ({ '@type': 'Question', name: m[1], acceptedAnswer: { '@type': 'Answer', text: m[2] } })) });
   if (p.service) ld.push({ '@context': 'https://schema.org', '@type': 'Service', name: p.service.name, serviceType: p.service.type, description: p.service.desc, url: ORIGIN + path, provider: orgRef, areaServed: ORG.areaServed });
   return { ...p, path, ld, key: p.slug, body: pageBody(p) };
 });

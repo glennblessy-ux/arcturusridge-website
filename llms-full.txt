@@ -719,35 +719,17 @@ Accounts receivable follow-up for healthcare providers and medical billing compa
 
 Request a free audit See the four services
 
-The basics
-
-### What good AR management looks like.
-
-Accounts receivable management means setting credit terms, sending accurate invoices, tracking unpaid balances and collecting the cash you’re owed for services already delivered.
-
-- Keeps cash moving so payroll and suppliers never wait on payers.
-
-- Lowers bad-debt risk because no balance is left to age out.
-
-- Protects relationships with patients and payers through steady, courteous follow-up.
-
-AR cycle
-
-1 Set credit terms
-
-2 Send accurate invoices
-
-3 Track unpaid balances
-
-4 Collect cash
-
 Why AR follow-up matters
 
 ### Unworked claims are lost revenue.
 
 Accounts receivable is one of the areas of medical billing that most directly drives cash flow. Providers and billing companies lose a lot of money when nobody follows up on outstanding claims with the insurance companies.
 
-Our AR team works as part of your operations, with one goal: recover the money owed to you as quickly as possible. We do it with clean claims, careful analysis of every denial and regular follow-up with insurers and patients on what is still outstanding.
+- Keeps cash moving so payroll and suppliers never wait on payers.
+
+- Lowers bad-debt risk because no balance is left to age out.
+
+- Protects relationships with patients and payers through steady, courteous follow-up.
 
 AR ageing Followed up within 30–35 days of entry
 
@@ -763,82 +745,30 @@ AR ageing Followed up within 30–35 days of entry
 
 Depending on the payer’s timely filing limit (TFL). Illustrative ageing profile.
 
-Work out your number
+See how we work a denial
 
-### How many days are you waiting to be paid?
-Days in AR is your open receivables divided by your average daily charges. The lower it is, the sooner your work turns into cash.
+### Hand us a denied claim.
+Payers give a reason code with every denial. Pick one and see what it means, what our team does next and what we need from you.
 
-Total open AR today Please enter an amount, such as 900,000 or 1.2m. All unpaid balances from insurers and patients, less credit balances.
+Reason code 16
 
-Average monthly charges Please enter an amount, such as 900,000 or 1.2m. Gross charges billed in a typical month.
+What the payer is saying Something on the claim is missing or wrong. A second code, the remark code, says what.
 
-Your target 40 days The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.
+Where it usually starts A member ID, provider number or date left blank or mistyped.
 
-Your days in AR
-61 days
-Now
-Target
+Sample cases. Codes follow the X12 claim adjustment reason list .
 
-Average daily charges $14,795
+Correct and resubmit
 
-AR above your target $308,219
+#### Usually the quickest to fix
 
-Based on gross charges, so the cash you collect will be lower after contractual adjustments. Nothing you type here leaves this page unless you send it to us.
+- Read the remark code to find the exact field.
 
-Send this with my audit request
+- Correct it in your billing system from the patient record.
 
-How days in AR is calculated, and how to lower it
+- Resubmit, then check the payer has accepted it.
 
-Patient data
-
-### Our team is in India. Here’s how we handle your data.
-
--
-
-#### Agreement first
-No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.
-
--
-
-#### Your systems, limited access
-Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.
-
--
-
-#### Offshore rules checked per payer
-Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.
-
-How we follow up
-
-### From open claim to cash.
-Our AR team runs as part of your operations team, inside a clear system of internal controls.
-
-- 01
-
-#### Clean claims first
-Error-free claims go out the first time, so fewer come back.
-
-- 02
-
-#### Watch the ageing
-The team monitors every ageing bucket so nothing slips past the payer’s filing limit.
-
-- 03
-
-#### Chase every payer
-Status checks by payer website, IVR and phone, 30 to 35 days from entry.
-
-- 04
-
-#### Work the denials
-We get the denial reason, analyse it and track appeals through to a decision.
-
-- 05
-
-#### Fix it on the call
-Wherever we can, the claim is reprocessed during the call with the insurance representative.
-
-The result Faster cash flow + Lower AR days + Funds recovered sooner
+What we need from you Only the missing detail, if it isn’t on file.
 
 What we do
 
@@ -905,21 +835,173 @@ Payer and patient overpayments are refunded or adjusted under each client’s ow
 
 - Refund Request prepared, per your policy
 
-Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.
+How we follow up
 
-Start with an audit
+### From open claim to cash.
+Our AR team runs as part of your operations team, inside a clear system of internal controls.
+
+- 01
+
+#### Clean claims first
+Error-free claims go out the first time, so fewer come back.
+
+- 02
+
+#### Watch the ageing
+The team monitors every ageing bucket so nothing slips past the payer’s filing limit.
+
+- 03
+
+#### Chase every payer
+Status checks by payer website, IVR and phone, 30 to 35 days from entry.
+
+- 04
+
+#### Work the denials
+We get the denial reason, analyse it and track appeals through to a decision.
+
+- 05
+
+#### Fix it on the call
+Wherever we can, the claim is reprocessed during the call with the insurance representative.
+
+The result Faster cash flow + Lower AR days + Funds recovered sooner
+
+Deadlines
+
+### Old AR isn’t only slow. It expires.
+These are Medicare’s limits. Commercial payers and Medicaid set their own, often shorter, so we record each payer’s limit and work the claims closest to it first.
+
+- 1 calendar year
+
+#### To file the claim
+Counted from the date of service. After that, Medicare denies it, with few exceptions.
+42 CFR 424.44
+
+- 120 days
+
+#### To ask for a first appeal
+Counted from the day you receive the decision, which is taken as five days after its date.
+CMS, first level of appeal
+
+- 60 days
+
+#### To return an overpayment
+Counted from when you identify it. A good-faith investigation can pause the clock for up to 180 days.
+42 CFR 401.305
+
+General information, checked on 24 December 2026. It isn’t legal advice.
+
+Work out your number
+
+### How many days are you waiting to be paid?
+Days in AR is your open receivables divided by your average daily charges. The lower it is, the sooner your work turns into cash.
+
+Total open AR today Please enter an amount, such as 900,000 or 1.2m. All unpaid balances from insurers and patients, less credit balances.
+
+Average monthly charges Please enter an amount, such as 900,000 or 1.2m. Gross charges billed in a typical month.
+
+Your target 40 days The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.
+
+Your days in AR
+61 days
+Now
+Target
+
+Average daily charges $14,795
+
+AR above your target $308,219
+
+Based on gross charges, so the cash you collect will be lower after contractual adjustments. Nothing you type here leaves this page unless you send it to us.
+
+Send this with my audit request
+
+How days in AR is calculated, and how to lower it
+
+Who does what
+
+### Where we fit in your revenue cycle.
+You keep the clinical and financial decisions. We take the follow-up work that fills your team’s day.
+
+Each stage of the revenue cycle, with what your team does and what ArcturusRidge does
+Stage Your team or biller Our AR team
+
+Registration and coverage Collect patient and insurance details Tell you which coverage errors keep causing denials
+
+Prior authorization Request approval before the visit Trace approvals that were given but left off the claim
+
+Coding and charges Code the visit and own the record Flag patterns that payers keep rejecting
+
+Claims Submit through your billing system Check claims before they go out, and correct and resubmit those that come back
+
+Insurance follow-up Answer clinical questions Check status by payer website, IVR and phone
+
+Denials and appeals Approve and sign appeals Find the cause, prepare the appeal and track the decision
+
+Patient balances Set the payment policy Call patients, complete missing details and follow up
+
+Credit balances Issue the refund Confirm the overpayment and prepare the request
+
+Patient data
+
+### Our team is in India. Here’s how we handle your data.
+
+-
+
+#### Agreement first
+No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.
+
+-
+
+#### Your systems, limited access
+Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.
+
+-
+
+#### Offshore rules checked per payer
+Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.
+
+FAQ
+
+### What practices and billers ask us.
+Something else? Ask our team.
+
+No. We work inside the system you already use, through access that you control and can switch off.
+
+Yes. We work for practices and facilities directly, and as extra follow-up capacity for medical billing companies.
+
+Claims closest to a filing or appeal deadline, then the largest balances. After that we work through each payer’s ageing in order.
+
+Yes. We first sort it into claims that can still be filed or appealed, balances that belong to the patient, and amounts that are unlikely to be collected. You decide what is written off.
+
+Each contact with a payer is noted on the account in your system. You also get a weekly and a monthly summary of what was worked, what was paid and why claims were denied.
+
+Our healthcare service is AR follow-up, denials, patient balances and credit balances. If you need one of the others, ask, and we’ll tell you plainly whether we can help.
+
+It depends on your claim volume, payers and the age of the balances. After the free review you get a written proposal with the scope, price and service levels.
+
+Start with a free audit
 
 ### See where your AR is stuck.
 
-Tell us your claim volume and billing system. We’ll agree a secure way to share an ageing report with patient details removed, then show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.
+-
 
-- For providers and medical billing companies
+#### You send a summary
+An ageing report by payer and age, with patient details removed. We agree a secure way to share it.
 
-- Insurance and patient follow-up
+-
 
-- Old AR clean-up and credit balance audits
+#### We show you the picture
+Which payers hold the most, which balances are close to a deadline, and what looks worth working first.
+
+-
+
+#### You get a written proposal
+Scope, price and service levels for follow-up, denials and any old AR clean-up. There is no obligation.
 
 Request a free audit
+
+Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.
 
 ---
 

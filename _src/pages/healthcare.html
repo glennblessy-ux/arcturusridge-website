@@ -8,36 +8,17 @@
 </div>
 </section>
 
-<section class="sec stone" id="hc-basics" aria-labelledby="hcBasics">
-<div class="wrap hc-split">
-<div class="rv">
-<span class="eyebrow">The basics</span>
-<h2 class="h2" id="hcBasics">What good AR management looks like<span class="nk-dot">.</span></h2>
-<p class="lead">Accounts receivable management means setting credit terms, sending accurate invoices, tracking unpaid balances and collecting the cash you’re owed for services already delivered.</p>
-<ul class="hc-ticks">
-<li><b>Keeps cash moving</b> so payroll and suppliers never wait on payers.</li>
-<li><b>Lowers bad-debt risk</b> because no balance is left to age out.</li>
-<li><b>Protects relationships</b> with patients and payers through steady, courteous follow-up.</li>
-</ul>
-</div>
-<div class="hc-cycle rv d2" aria-label="The receivables cycle: set credit terms, send accurate invoices, track unpaid balances, collect cash">
-<svg class="hc-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" class="t"/><circle cx="100" cy="100" r="84" class="p"/></svg>
-<div class="hc-core"><b>AR</b><span>cycle</span></div>
-<div class="hc-node n1"><i>1</i>Set credit terms</div>
-<div class="hc-node n2"><i>2</i>Send accurate invoices</div>
-<div class="hc-node n3"><i>3</i>Track unpaid balances</div>
-<div class="hc-node n4"><i>4</i>Collect cash</div>
-</div>
-</div>
-</section>
-
 <section class="sec" id="hc-why" aria-labelledby="hcWhy">
 <div class="wrap hc-split">
 <div class="rv">
 <span class="eyebrow">Why AR follow-up matters</span>
 <h2 class="h2" id="hcWhy">Unworked claims are lost revenue<span class="nk-dot">.</span></h2>
 <p class="lead">Accounts receivable is one of the areas of medical billing that most directly drives cash flow. Providers and billing companies lose a lot of money when nobody follows up on outstanding claims with the insurance companies.</p>
-<p>Our AR team works as part of your operations, with one goal: recover the money owed to you as quickly as possible. We do it with clean claims, careful analysis of every denial and regular follow-up with insurers and patients on what is still outstanding.</p>
+<ul class="hc-ticks">
+<li><b>Keeps cash moving</b> so payroll and suppliers never wait on payers.</li>
+<li><b>Lowers bad-debt risk</b> because no balance is left to age out.</li>
+<li><b>Protects relationships</b> with patients and payers through steady, courteous follow-up.</li>
+</ul>
 </div>
 <figure class="hc-age rv d2" aria-label="Illustration: open claims move through ageing buckets, and each claim is followed up within 30 to 35 days of entry">
 <div class="hc-age-h"><span>AR ageing</span><b>Followed up within <em>30–35 days</em> of entry</b></div>
@@ -53,53 +34,33 @@
 </div>
 </section>
 
-<section class="sec stone" id="days-in-ar" aria-labelledby="darH">
+<section class="sec desk-s" id="hc-denials" aria-labelledby="dnH">
 <div class="wrap">
-<div class="head rv"><span class="eyebrow">Work out your number</span><h2 class="h2" id="darH">How many days are you waiting to be paid<span class="nk-dot">?</span></h2><p class="lead">Days in AR is your open receivables divided by your average daily charges. The lower it is, the sooner your work turns into cash.</p></div>
-<div class="calc rv" id="dar">
-<div class="calc-in">
-<div class="cur" role="group" aria-label="Currency" id="dCur"></div>
-<div class="field"><label for="dAr">Total open AR today</label><input class="f num" type="text" inputmode="text" id="dAr" aria-describedby="dArE" value="900,000" autocomplete="off"><span class="calc-err" id="dArE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">All unpaid balances from insurers and patients, less credit balances.</span></div>
-<div class="field"><label for="dCh">Average monthly charges</label><input class="f num" type="text" inputmode="text" id="dCh" aria-describedby="dChE" value="450,000" autocomplete="off"><span class="calc-err" id="dChE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">Gross charges billed in a typical month.</span></div>
-<div class="field"><label for="dTg">Your target <output id="oTg" for="dTg">40 days</output></label><input type="range" id="dTg" min="25" max="60" step="1" value="40"><span class="hint">The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.</span></div>
+<div class="head rv"><span class="eyebrow">See how we work a denial</span><h2 class="h2" id="dnH">Hand us a denied claim<span class="nk-dot">.</span></h2><p class="lead">Payers give a reason code with every denial. Pick one and see what it means, what our team does next and what we need from you.</p></div>
+<div class="desk dn" id="dn">
+<div class="desk-pick" role="group" aria-label="Choose a denial reason">
+<button type="button" data-k="16" aria-pressed="true">Missing information</button>
+<button type="button" data-k="197" aria-pressed="false">No prior authorization</button>
+<button type="button" data-k="22" aria-pressed="false">Another payer first</button>
+<button type="button" data-k="50" aria-pressed="false">Not medically necessary</button>
+<button type="button" data-k="97" aria-pressed="false">Bundled</button>
+<button type="button" data-k="29" aria-pressed="false">Filed too late</button>
 </div>
-<div class="calc-out">
-<span class="lbl">Your days in AR</span>
-<span class="big" id="dDays" aria-live="polite">61 days</span>
-<div class="cbar" aria-hidden="true"><div><span>Now</span><i id="dB1" style="width:100%"></i></div><div><span>Target</span><i id="dB2" style="width:66%"></i></div></div>
-<div class="row"><span>Average daily charges</span><b id="dDay">$14,795</b></div>
-<div class="row"><span id="dGapL">AR above your target</span><b id="dGap">$308,219</b></div>
-<p class="note">Based on gross charges, so the cash you collect will be lower after contractual adjustments. Nothing you type here leaves this page unless you send it to us.</p>
-<a href="/contact/" class="btn btn-g" id="dSend" data-service="healthcare">Send this with my audit request</a>
+<div class="desk-docs dn-c">
+<div class="dn-code"><span>Reason code</span><b id="dnK">16</b></div>
+<dl>
+<div><dt>What the payer is saying</dt><dd id="dnSay">Something on the claim is missing or wrong. A second code, the remark code, says what.</dd></div>
+<div><dt>Where it usually starts</dt><dd id="dnWhy">A member ID, provider number or date left blank or mistyped.</dd></div>
+</dl>
+<p class="desk-note">Sample cases. Codes follow the <a href="https://x12.org/codes/claim-adjustment-reason-codes" target="_blank" rel="noopener">X12 claim adjustment reason list</a>.</p>
+</div>
+<div class="desk-v" id="dnV" aria-live="polite">
+<span class="desk-st clear" id="dnSt">Correct and resubmit</span>
+<h3 id="dnT">Usually the quickest to fix</h3>
+<ol id="dnS"><li>Read the remark code to find the exact field.</li><li>Correct it in your billing system from the patient record.</li><li>Resubmit, then check the payer has accepted it.</li></ol>
+<p class="desk-you"><b>What we need from you</b><span id="dnY">Only the missing detail, if it isn’t on file.</span></p>
 </div>
 </div>
-<p class="calc-more rv"><a href="/insights/days-in-ar-explained/">How days in AR is calculated, and how to lower it</a></p>
-</div>
-</section>
-
-<section class="sec" id="hc-data" aria-labelledby="hcData">
-<div class="wrap hc-data">
-<div class="rv"><span class="eyebrow">Patient data</span><h2 class="h2" id="hcData">Our team is in India. Here’s how we handle your data<span class="nk-dot">.</span></h2></div>
-<ul class="rv d1">
-<li><h3>Agreement first</h3><p>No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.</p></li>
-<li><h3>Your systems, limited access</h3><p>Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.</p></li>
-<li><h3>Offshore rules checked per payer</h3><p>Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.</p></li>
-</ul>
-</div>
-</section>
-
-<section class="sec navybg nk-ridgebg" id="hc-process" aria-labelledby="hcProc">
-<div class="wrap">
-<div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2><p class="lead">Our AR team runs as part of your operations team, inside a clear system of internal controls.</p></div>
-<div class="hc-line" aria-hidden="true"><i></i></div>
-<ol class="hc-steps">
-<li class="rv"><b>01</b><h3>Clean claims first</h3><p>Error-free claims go out the first time, so fewer come back.</p></li>
-<li class="rv d1"><b>02</b><h3>Watch the ageing</h3><p>The team monitors every ageing bucket so nothing slips past the payer’s filing limit.</p></li>
-<li class="rv d2"><b>03</b><h3>Chase every payer</h3><p>Status checks by payer website, IVR and phone, 30 to 35 days from entry.</p></li>
-<li class="rv d3"><b>04</b><h3>Work the denials</h3><p>We get the denial reason, analyse it and track appeals through to a decision.</p></li>
-<li class="rv d4"><b>05</b><h3>Fix it on the call</h3><p>Wherever we can, the claim is reprocessed during the call with the insurance representative.</p></li>
-</ol>
-<div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
 </div>
 </section>
 
@@ -161,14 +122,112 @@
 </div>
 </section>
 
-<section class="sec hc-fine-s" aria-label="Notes"><div class="wrap"><p class="hc-fine">Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.</p></div></section>
-<section class="sec stone" id="hc-start">
-<div class="wrap cert rv">
-<div><span class="eyebrow">Start with an audit</span><h2 class="h2">See where your AR is stuck<span class="nk-dot">.</span></h2>
-<p class="lead">Tell us your claim volume and billing system. We’ll agree a secure way to share an ageing report with patient details removed, then show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.</p></div>
-<div class="cert-c hc-start-c">
-<ul><li>For providers and medical billing companies</li><li>Insurance and patient follow-up</li><li>Old AR clean-up and credit balance audits</li></ul>
-<a href="/contact/" class="btn btn-g" data-service="healthcare">Request a free audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<section class="sec navybg nk-ridgebg" id="hc-process" aria-labelledby="hcProc">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2><p class="lead">Our AR team runs as part of your operations team, inside a clear system of internal controls.</p></div>
+<div class="hc-line" aria-hidden="true"><i></i></div>
+<ol class="hc-steps">
+<li class="rv"><b>01</b><h3>Clean claims first</h3><p>Error-free claims go out the first time, so fewer come back.</p></li>
+<li class="rv d1"><b>02</b><h3>Watch the ageing</h3><p>The team monitors every ageing bucket so nothing slips past the payer’s filing limit.</p></li>
+<li class="rv d2"><b>03</b><h3>Chase every payer</h3><p>Status checks by payer website, IVR and phone, 30 to 35 days from entry.</p></li>
+<li class="rv d3"><b>04</b><h3>Work the denials</h3><p>We get the denial reason, analyse it and track appeals through to a decision.</p></li>
+<li class="rv d4"><b>05</b><h3>Fix it on the call</h3><p>Wherever we can, the claim is reprocessed during the call with the insurance representative.</p></li>
+</ol>
+<div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
+</div>
+</section>
+
+<section class="sec" id="hc-deadlines" aria-labelledby="ckH">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Deadlines</span><h2 class="h2" id="ckH">Old AR isn’t only slow. It expires<span class="nk-dot">.</span></h2><p class="lead">These are Medicare’s limits. Commercial payers and Medicaid set their own, often shorter, so we record each payer’s limit and work the claims closest to it first.</p></div>
+<ol class="hc-dl rv">
+<li><b>1 <small>calendar year</small></b><h3>To file the claim</h3><p>Counted from the date of service. After that, Medicare denies it, with few exceptions.</p><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44" target="_blank" rel="noopener">42 CFR 424.44</a></li>
+<li><b>120 <small>days</small></b><h3>To ask for a first appeal</h3><p>Counted from the day you receive the decision, which is taken as five days after its date.</p><a href="https://www.cms.gov/medicare/appeals-grievances/fee-for-service/first-level-appeal-redetermination-medicare-contractor" target="_blank" rel="noopener">CMS, first level of appeal</a></li>
+<li><b>60 <small>days</small></b><h3>To return an overpayment</h3><p>Counted from when you identify it. A good-faith investigation can pause the clock for up to 180 days.</p><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-A/part-401/subpart-D/section-401.305" target="_blank" rel="noopener">42 CFR 401.305</a></li>
+</ol>
+<p class="hc-dl-n">General information, checked on 24 December 2026. It isn’t legal advice.</p>
+</div>
+</section>
+
+<section class="sec stone" id="days-in-ar" aria-labelledby="darH">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Work out your number</span><h2 class="h2" id="darH">How many days are you waiting to be paid<span class="nk-dot">?</span></h2><p class="lead">Days in AR is your open receivables divided by your average daily charges. The lower it is, the sooner your work turns into cash.</p></div>
+<div class="calc rv" id="dar">
+<div class="calc-in">
+<div class="cur" role="group" aria-label="Currency" id="dCur"></div>
+<div class="field"><label for="dAr">Total open AR today</label><input class="f num" type="text" inputmode="text" id="dAr" aria-describedby="dArE" value="900,000" autocomplete="off"><span class="calc-err" id="dArE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">All unpaid balances from insurers and patients, less credit balances.</span></div>
+<div class="field"><label for="dCh">Average monthly charges</label><input class="f num" type="text" inputmode="text" id="dCh" aria-describedby="dChE" value="450,000" autocomplete="off"><span class="calc-err" id="dChE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">Gross charges billed in a typical month.</span></div>
+<div class="field"><label for="dTg">Your target <output id="oTg" for="dTg">40 days</output></label><input type="range" id="dTg" min="25" max="60" step="1" value="40"><span class="hint">The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.</span></div>
+</div>
+<div class="calc-out">
+<span class="lbl">Your days in AR</span>
+<span class="big" id="dDays" aria-live="polite">61 days</span>
+<div class="cbar" aria-hidden="true"><div><span>Now</span><i id="dB1" style="width:100%"></i></div><div><span>Target</span><i id="dB2" style="width:66%"></i></div></div>
+<div class="row"><span>Average daily charges</span><b id="dDay">$14,795</b></div>
+<div class="row"><span id="dGapL">AR above your target</span><b id="dGap">$308,219</b></div>
+<p class="note">Based on gross charges, so the cash you collect will be lower after contractual adjustments. Nothing you type here leaves this page unless you send it to us.</p>
+<a href="/contact/" class="btn btn-g" id="dSend" data-service="healthcare">Send this with my audit request</a>
+</div>
+</div>
+<p class="calc-more rv"><a href="/insights/days-in-ar-explained/">How days in AR is calculated, and how to lower it</a></p>
+</div>
+</section>
+
+<section class="sec" id="hc-scope" aria-labelledby="scH">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Who does what</span><h2 class="h2" id="scH">Where we fit in your revenue cycle<span class="nk-dot">.</span></h2><p class="lead">You keep the clinical and financial decisions. We take the follow-up work that fills your team’s day.</p></div>
+<div class="tbl-wrap rv"><table class="hc-sc">
+<caption class="vh">Each stage of the revenue cycle, with what your team does and what ArcturusRidge does</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Your team or biller</th><th scope="col" class="ours">Our AR team</th></tr></thead>
+<tbody>
+<tr><th scope="row">Registration and coverage</th><td data-l="Your team or biller">Collect patient and insurance details</td><td class="ours" data-l="Our AR team">Tell you which coverage errors keep causing denials</td></tr>
+<tr><th scope="row">Prior authorization</th><td data-l="Your team or biller">Request approval before the visit</td><td class="ours" data-l="Our AR team">Trace approvals that were given but left off the claim</td></tr>
+<tr><th scope="row">Coding and charges</th><td data-l="Your team or biller">Code the visit and own the record</td><td class="ours" data-l="Our AR team">Flag patterns that payers keep rejecting</td></tr>
+<tr><th scope="row">Claims</th><td data-l="Your team or biller">Submit through your billing system</td><td class="ours" data-l="Our AR team">Check claims before they go out, and correct and resubmit those that come back</td></tr>
+<tr><th scope="row">Insurance follow-up</th><td data-l="Your team or biller">Answer clinical questions</td><td class="ours" data-l="Our AR team">Check status by payer website, IVR and phone</td></tr>
+<tr><th scope="row">Denials and appeals</th><td data-l="Your team or biller">Approve and sign appeals</td><td class="ours" data-l="Our AR team">Find the cause, prepare the appeal and track the decision</td></tr>
+<tr><th scope="row">Patient balances</th><td data-l="Your team or biller">Set the payment policy</td><td class="ours" data-l="Our AR team">Call patients, complete missing details and follow up</td></tr>
+<tr><th scope="row">Credit balances</th><td data-l="Your team or biller">Issue the refund</td><td class="ours" data-l="Our AR team">Confirm the overpayment and prepare the request</td></tr>
+</tbody></table></div>
+</div>
+</section>
+
+<section class="sec stone" id="hc-data" aria-labelledby="hcData">
+<div class="wrap hc-data">
+<div class="rv"><span class="eyebrow">Patient data</span><h2 class="h2" id="hcData">Our team is in India. Here’s how we handle your data<span class="nk-dot">.</span></h2></div>
+<ul class="rv d1">
+<li><h3>Agreement first</h3><p>No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.</p></li>
+<li><h3>Your systems, limited access</h3><p>Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.</p></li>
+<li><h3>Offshore rules checked per payer</h3><p>Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="sec" id="hc-faq" aria-labelledby="hfH">
+<div class="wrap split">
+<div class="sticky"><span class="eyebrow">FAQ</span><h2 class="h2" id="hfH">What practices and billers ask us<span class="nk-dot">.</span></h2><p class="lead">Something else? <a href="/contact/" data-service="healthcare">Ask our team.</a></p></div>
+<div class="faq">
+<div class="qa"><button type="button" aria-expanded="false">Do we have to change our billing system?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>No. We work inside the system you already use, through access that you control and can switch off.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">Do you work with billing companies as well as practices?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>Yes. We work for practices and facilities directly, and as extra follow-up capacity for medical billing companies.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">Which claims do you work first?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>Claims closest to a filing or appeal deadline, then the largest balances. After that we work through each payer’s ageing in order.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">Can you help with AR that is more than 120 days old?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>Yes. We first sort it into claims that can still be filed or appealed, balances that belong to the patient, and amounts that are unlikely to be collected. You decide what is written off.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">How will we know what is happening?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>Each contact with a payer is noted on the account in your system. You also get a weekly and a monthly summary of what was worked, what was paid and why claims were denied.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">Do you do coding, credentialing or prior authorization?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>Our healthcare service is AR follow-up, denials, patient balances and credit balances. If you need one of the others, ask, and we’ll tell you plainly whether we can help.</p></div></div></div>
+<div class="qa"><button type="button" aria-expanded="false">What does it cost?<span class="pm" aria-hidden="true"></span></button><div class="ans"><div><p>It depends on your claim volume, payers and the age of the balances. After the free review you get a written proposal with the scope, price and service levels.</p></div></div></div>
 </div>
 </div>
 </section>
+
+<section class="sec stone" id="hc-start" aria-labelledby="hsH">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Start with a free audit</span><h2 class="h2" id="hsH">See where your AR is stuck<span class="nk-dot">.</span></h2></div>
+<ol class="hc-go">
+<li class="rv"><h3>You send a summary</h3><p>An ageing report by payer and age, with patient details removed. We agree a secure way to share it.</p></li>
+<li class="rv d1"><h3>We show you the picture</h3><p>Which payers hold the most, which balances are close to a deadline, and what looks worth working first.</p></li>
+<li class="rv d2"><h3>You get a written proposal</h3><p>Scope, price and service levels for follow-up, denials and any old AR clean-up. There is no obligation.</p></li>
+</ol>
+<div class="hc-ctas hc-ctas-l"><a href="/contact/" class="btn btn-g" data-service="healthcare">Request a free audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</section>
+
+<section class="sec hc-fine-s" aria-label="Notes"><div class="wrap"><p class="hc-fine">Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.</p></div></section>
