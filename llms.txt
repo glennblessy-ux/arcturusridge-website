@@ -7,27 +7,30 @@ Key facts:
 - Model: a dedicated team that works only on the client's account, inside the client's systems (SAP S/4HANA, SAP Ariba, SAP Concur, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks, Tally Prime, Coupa, mainframe). The client keeps full control of payments and bank approvals.
 - Healthcare AR: every claim is followed up with the payer by website, IVR and phone 30 to 35 days from entry, depending on the payer's timely filing limit. Patient data is handled only under a signed agreement, including a business associate agreement (BAA) where HIPAA applies.
 - Who it's for: finance teams, CFOs and controllers, plus healthcare providers and medical billing companies.
-- Contact: support@arcturusridge.com · care@arcturusridge.com · +91 78068 94099 · https://arcturusridge.com/#contact
+- Contact: support@arcturusridge.com · care@arcturusridge.com · +91 78068 94099 · https://arcturusridge.com/contact/
 - Free offer: a free audit of your AP process or your AR ageing.
 - Legal: CIN U69201TN2026PTC200770. Registered office: No. 7/291, Anton Colony, Tuckarammalpuram, Reddiarpatti, Palayankottai, Tirunelveli 627007, Tamil Nadu, India.
 
 ## Main pages
-- [Home](https://arcturusridge.com/): overview, value calculator, how we partner
-- [How it works](https://arcturusridge.com/#how-it-works): the 4-stage invoice process, vendor master controls, execution playbook, transition plan
-- [Pricing](https://arcturusridge.com/#pricing): per-FTE pricing model, savings calculator, what's included, SLAs
-- [Healthcare AR](https://arcturusridge.com/#healthcare): insurance AR follow-up, old AR clean-up, patient follow-up, credit balance audits
-- [Industries](https://arcturusridge.com/#industries): automotive, banking and capital markets, healthcare, travel, insurance, manufacturing, retail, telecom
-- [About us](https://arcturusridge.com/#about): vision, team experience, FAQs
-- [Learning](https://arcturusridge.com/#learning): procure-to-pay explained step by step
-- [Contact](https://arcturusridge.com/#contact): request a free audit or a custom FTE quote
+- [Home](https://arcturusridge.com/): Outsourced accounts payable and healthcare AR follow-up, run by dedicated specialists inside your own ERP or billing system. Request a free audit.
+- [How it works](https://arcturusridge.com/how-it-works/): How our AP team processes every invoice: capture, coding, tax checks, 2-way and 3-way matching, vendor master controls, documented SOPs and a 4-step transition.
+- [Pricing](https://arcturusridge.com/pricing/): One flat monthly rate per dedicated AP specialist, with no per-invoice surcharges. Compare models, estimate your saving and see our SLA targets.
+- [Industries](https://arcturusridge.com/industries/): AP outsourcing for automotive, banking, healthcare, travel, insurance, manufacturing, retail and telecom, each with its own documents, suppliers and controls.
+- [Healthcare AR](https://arcturusridge.com/healthcare/): Insurance AR follow-up, denial work, old AR clean-up, patient follow-up and credit balance audits for healthcare providers and medical billing companies.
+- [About us](https://arcturusridge.com/about/): Who we are, how we partner with finance teams, where our people have run accounts payable, and answers to the questions clients ask most.
+- [Learning](https://arcturusridge.com/learning/): The procure-to-pay cycle in four modules: purchasing, vendor master, invoice processing, and payments with month-end close. Plus AP certificate courses.
+- [Contact](https://arcturusridge.com/contact/): Tell us your invoice or claim volume and the systems you use. We reply within 24 hours with a per-FTE quote and sample specialist profiles.
 
 ## Insights
-- [3-way matching explained](https://arcturusridge.com/insights/three-way-matching-explained/): how it stops duplicate and fraudulent payments
-- [GST compliance for AP teams](https://arcturusridge.com/insights/gst-compliance-for-accounts-payable/): protecting your input tax credit
-- [In-house vs outsourced AP](https://arcturusridge.com/insights/in-house-vs-outsourced-accounts-payable/): what it really costs
+- [Days in AR: how to calculate it, and how to bring it down](https://arcturusridge.com/insights/days-in-ar-explained/): The days in AR formula with a worked example, what counts as a healthy number, why the average can mislead you and the follow-up habits that lower it.
+- [Vendor bank-detail change fraud: the call-back check that stops it](https://arcturusridge.com/insights/vendor-bank-detail-change-fraud/): How a fake “we’ve changed our bank” email works, a five-step control that stops it, and what to do in the first hour if a payment has already gone.
+- [Accounts payable KPIs: eight numbers worth tracking, with formulas](https://arcturusridge.com/insights/accounts-payable-kpis/): Eight accounts payable metrics with plain formulas, what each one tells you, and how to read them together without rewarding the wrong behaviour.
+- [3-way matching explained: how it stops duplicate and fraudulent payments](https://arcturusridge.com/insights/three-way-matching-explained/): What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
+- [GST compliance for accounts payable teams: protecting your input tax credit](https://arcturusridge.com/insights/gst-compliance-for-accounts-payable/): A practical checklist for Indian accounts payable teams: checking supplier invoices, reconciling with GSTR-2B, the 180-day payment rule and the deadlines that decide whether you keep your input tax credit.
+- [In-house vs outsourced accounts payable: what does it really cost?](https://arcturusridge.com/insights/in-house-vs-outsourced-accounts-payable/): How to work out the true cost of running accounts payable in-house, the hidden costs most companies miss, and when outsourcing to a managed AP team makes sense.
 
 ## Optional
 - [Full site text](https://arcturusridge.com/llms-full.txt): every page as plain text
-- [Privacy Policy](https://arcturusridge.com/#privacy)
-- [Terms of Use](https://arcturusridge.com/#terms)
-- [Accessibility statement](https://arcturusridge.com/#accessibility)
+- [Privacy Policy](https://arcturusridge.com/privacy/): What ArcturusRidge collects through this website, why, who it is shared with, how long it is kept and how to use your rights.
+- [Terms of Use](https://arcturusridge.com/terms/): The terms that apply when you use the ArcturusRidge website.
+- [Accessibility statement](https://arcturusridge.com/accessibility/): The accessibility standard this website follows, known limitations and how to get help.
