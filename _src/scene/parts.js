@@ -12,18 +12,18 @@ export const mats = {
 
 /* soft studio lighting, drawn once and used for reflections */
 export function studio(renderer, light) {
-  const s = new T.Scene(); s.background = new T.Color(light ? '#cfc8b6' : '#33456a');
+  const s = new T.Scene(); s.background = new T.Color(light ? '#d3d6dc' : '#33456a');
   const box = (w, h, x, y, z, color, power) => {
     const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(color).multiplyScalar(power), side: T.DoubleSide }));
     m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m);
   };
   box(9, 5, -4, 8, 5, '#ffffff', light ? 5 : 6);
-  box(3, 9, 9, 2, 4, '#ffe2a8', light ? 3 : 5);
+  box(3, 9, 9, 2, 4, light ? '#fff1d6' : '#ffe2a8', light ? 3 : 5);
   box(3, 8, -9, 0, 3, '#cfe0ff', 3);
   box(8, 2, 0, -8, 4, '#f3d9a0', 1.2);
   box(6, 6, 3, 3, -9, '#ffffff', 1.5);
-  box(7, 4, 3, 3.5, 11, '#fff3d6', light ? 2.6 : 3.4);
-  box(5, 3, -5, -2.5, 11, '#ffe9bd', light ? 1.8 : 2);
+  box(7, 4, 3, 3.5, 11, light ? '#ffffff' : '#fff3d6', light ? 2.8 : 3.4);
+  box(5, 3, -5, -2.5, 11, light ? '#fffaf0' : '#ffe9bd', light ? 1.8 : 2);
   const g = new T.PMREMGenerator(renderer), t = g.fromScene(s, 0.04).texture; g.dispose();
   return t;
 }
@@ -86,7 +86,7 @@ export function doc(kind, w = 1.7) {
 }
 export function label(text, sub, w, h, color) {
   const m = new T.Mesh(new T.PlaneGeometry(w, h), face(Math.round(w * 300), Math.round(h * 300), (x, W, H) => {
-    word(x, sub, 0, H * 0.72, font(700, H * 0.62), color === '#ffffff' ? GOLD : '#8a6f2e');
+    word(x, sub, 0, H * 0.72, font(700, H * 0.62), color === '#ffffff' ? GOLD : '#5d4610');
     word(x, text, H * 0.9, H * 0.72, font(600, H * 0.62), color);
   }));
   m.material.metalness = 0; return m;

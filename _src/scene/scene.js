@@ -11,11 +11,13 @@ function build(kind, canvas, small) {
   r.toneMapping = T.NeutralToneMapping; r.toneMappingExposure = 1.02; r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(FOV, 1, 1, 60), root = new T.Group(); cam.position.z = DIST;
   scene.environment = studio(r, def.light); scene.environmentIntensity = def.light ? 0.85 : def.calm ? 0.45 : 0.85; scene.add(root);
-  const sun = new T.DirectionalLight('#fffaf0', def.light ? 2.1 : 2.5); sun.position.set(def.sunX || -4, 8, 9); sun.castShadow = true;
-  Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 7, bottom: -7, near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
+  const sun = new T.DirectionalLight(def.light ? '#ffffff' : '#fffaf0', def.light ? 2.1 : 2.5); sun.position.set(def.sunX || -4, 8, 9); sun.castShadow = true;
+  Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 7, bottom: -7, near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = def.light ? 10 : 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
   scene.add(sun);
-  root.rotation.x = def.tilt || 0; root.scale.setScalar(def.scale || 1);
-  if (def.floor !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#3b2f12', opacity: 0.2 })); f.rotation.x = -Math.PI / 2; f.position.y = def.floor; f.receiveShadow = true; root.add(f); }
+  root.rotation.set(def.tilt || 0, def.turn || 0, 0); root.position.y = def.up || 0; root.scale.setScalar(def.scale || 1);
+  if (def.floor !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: 0.17 })); f.rotation.x = -Math.PI / 2; f.position.y = def.floor; f.receiveShadow = true; root.add(f); }
+  // paper lies just above the page, so its shadow falls on the page itself
+  if (def.wall !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: 0.16 })); f.position.z = def.wall; f.receiveShadow = true; root.add(f); }
   const E = new T.Euler(), Q = (a) => new T.Quaternion().setFromEuler(E.set(...a));
   const items = def.items.map(([o, lp, lr, tp, tr, mode], i) => {
     root.add(o); o.position.set(...lp); o.quaternion.copy(Q(lr));
@@ -30,21 +32,24 @@ function size(b, w, h, dpr) {
 function mount(el) {
   const canvas = document.createElement('canvas'), small = innerWidth < 800; canvas.setAttribute('aria-hidden', 'true');
   let b; try { b = build(el.dataset.stage, canvas, small); } catch (e) { return; }
-  const { def, items, root } = b, hero = el.dataset.order === 'hero', btn = el.parentElement.querySelector('[data-tidy]'), pause = el.parentElement.querySelector('[data-stage-pause]');
-  let dpr = Math.min(small ? 1.5 : 1.75, devicePixelRatio || 1), seen = false, raf = 0, last = 0, time = 0, order = 0, tidy = false, halted = false, slow = 0, frames = 0, first = true;
+  const { def, items, root } = b, mode = el.dataset.order, hero = mode === 'hero', form = mode === 'form' && document.getElementById('form'), btn = el.parentElement.querySelector('[data-tidy]'), pause = el.parentElement.querySelector('[data-stage-pause]');
+  let dpr = Math.min(small ? 1.5 : 1.75, devicePixelRatio || 1), seen = false, raf = 0, last = 0, time = 0, order = 0, tidy = false, halted = false, slow = 0, frames = 0, first = true, arrived = false;
   const mouse = { x: 0, y: 0, on: 0, want: 0, tx: 0, ty: 0 }, tgt = new T.Vector3(), q = new T.Quaternion(), q2 = new T.Quaternion(), eu = new T.Euler();
   const fit = () => { const w = el.clientWidth, h = el.clientHeight; if (w && h) { size(b, w, h, dpr); wake(); } };
   function goal() {
     if (tidy) return 1;
     if (hero) return clamp((scrollY - innerHeight * 0.06) / (innerHeight * 0.5));
-    const t = el.getBoundingClientRect(); return clamp((innerHeight * 0.72 - t.top) / (innerHeight * 0.5));
+    // the envelope closes as the form is filled in; everything else settles once, when it is first seen
+    if (form) return form.parentElement.classList.contains('sent') ? 1 : ['fullname', 'email', 'message'].filter((n) => form.elements.namedItem(n).value.trim()).length / 3;
+    if (!arrived && el.getBoundingClientRect().top < innerHeight * 0.8) arrived = true;
+    return arrived ? 1 : 0;
   }
   function step(dt) {
     let busy = 0; const g = goal();
-    order += (g - order) * (1 - Math.exp(-dt * 5)); busy += Math.abs(g - order);
+    order += (g - order) * (1 - Math.exp(-dt * (hero ? 5 : 2.4))); busy += Math.abs(g - order);
     mouse.on += (mouse.want - mouse.on) * (1 - Math.exp(-dt * 6)); mouse.tx += (mouse.x * mouse.want - mouse.tx) * (1 - Math.exp(-dt * 4)); mouse.ty += (mouse.y * mouse.want - mouse.ty) * (1 - Math.exp(-dt * 4));
     busy += Math.abs(mouse.want - mouse.on) + Math.abs(mouse.x * mouse.want - mouse.tx) + Math.abs(mouse.y * mouse.want - mouse.ty);
-    const calm = def.calm ? 0.35 : 1; root.rotation.y = mouse.tx * 0.14 * calm; root.rotation.x = (def.tilt || 0) - mouse.ty * 0.09 * calm;
+    const calm = def.calm ? 0.35 : 1; root.rotation.y = (def.turn || 0) + mouse.tx * 0.14 * calm; root.rotation.x = (def.tilt || 0) - mouse.ty * 0.09 * calm;
     if (def.drift && !halted) time += dt * (1 - ease(clamp(order)));
     const halfH = VH / 2 / b.cam.zoom / (def.scale || 1), mx = mouse.x * halfH * b.cam.aspect, my = mouse.y * halfH;
     for (const it of items) {
@@ -87,6 +92,7 @@ function mount(el) {
   ['pointerleave', 'pointercancel'].forEach((n) => area.addEventListener(n, () => { mouse.want = 0; wake(); }));
   if (btn) btn.addEventListener('click', () => { tidy = !tidy; btn.setAttribute('aria-pressed', String(tidy)); btn.querySelector('span').textContent = tidy ? 'Spread it out' : 'Tidy the pile'; wake(); });
   if (pause) pause.addEventListener('click', () => { halted = pause.getAttribute('aria-pressed') === 'true'; wake(); });
+  if (form) { ['input', 'change'].forEach((n) => form.addEventListener(n, wake)); new MutationObserver(wake).observe(form.parentElement, { attributes: true }); }
   fit();
 }
 

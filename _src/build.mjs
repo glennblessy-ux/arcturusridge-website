@@ -16,11 +16,11 @@ const bundle = (dir, ext) => readdirSync(join(SRC, dir)).filter((f) => f.endsWit
 
 /* ---------- 3D stages ----------
    <!--stage:kind tone|description--> becomes a still picture that scene.js later brings to life */
-const STAGE = { pile: [1400, 1080, 0.98], match: [2080, 800, 2], level: [2080, 800, 2.35], claims: [2080, 800, 2.12], ridge: [2200, 800, 1.5], books: [2080, 800, 1.32], mail: [1100, 800, 1.25] };
+const STAGE = { pile: [1400, 1080, 0.98], match: [1400, 1160, 1.2], level: [1400, 1160, 1.2], claims: [1400, 1160, 1.2], ridge: [2800, 560, 1.5], books: [1400, 1160, 1.2], mail: [1200, 800, 1.35], file: [1400, 1160, 1.2] };
 const stage = (kind, tone, alt) => {
-  const [w, h, fit] = STAGE[kind], f = (n) => `/assets/stage/${kind}${n}.webp`, hero = tone === 'hero', set = (n) => `${f(n + '-s')} ${w / 2}w, ${f(n)} ${w}w`;
-  const sizes = hero ? '(max-width: 1000px) 120vw, 900px' : '(max-width: 760px) 160vw, 1240px';
-  return `<div class="stage st-${tone}" data-stage="${kind}"${hero ? ' data-order="hero"' : ''} style="--fit:${fit};--ar:${w / h}" role="img" aria-label="${esc(alt)}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${set('-tidy')}" sizes="${sizes}" type="image/webp"><img src="${f('')}" srcset="${set('')}" sizes="${sizes}" width="${w}" height="${h}" alt="" decoding="async"${hero ? ' fetchpriority="high"' : ''}></picture></div>`;
+  const [w, h, fit] = STAGE[kind], f = (n) => `/assets/stage/${kind}${n}.webp`, order = { hero: 'hero', form: 'form' }[tone], top = tone !== 'form', set = (n) => `${f(n + '-s')} ${w / 2}w, ${f(n)} ${w}w`;
+  const sizes = tone === 'land' ? '(max-width: 760px) 300vw, 2100px' : tone === 'form' ? '(max-width: 900px) 100vw, 560px' : '(max-width: 1000px) 120vw, 900px';
+  return `<div class="stage st-${tone}" data-stage="${kind}"${order ? ` data-order="${order}"` : ''} style="--fit:${fit};--ar:${w / h}" role="img" aria-label="${esc(alt)}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${set('-tidy')}" sizes="${sizes}" type="image/webp"><img src="${f('')}" srcset="${set('')}" sizes="${sizes}" width="${w}" height="${h}" alt="" decoding="async"${top ? ' fetchpriority="high"' : ' loading="lazy"'}></picture></div>`;
 };
 const stages = (s) => s.replace(/<!--stage:(\w+) (\w+)\|(.*?)-->/g, (m, k, t, a) => stage(k, t, a));
 
@@ -72,8 +72,8 @@ function articleBody(a, n) {
 const insightsBody = `<section class="phead"><div class="wrap"><span class="eyebrow">Insights</span><h1 class="h1">Practical guides for finance and billing teams</h1><p class="lead">Controls, compliance and cost, written for CFOs, finance controllers, AP managers and practice managers.</p></div></section>
 <section class="sec tight"><div class="wrap"><h2 class="vh">All guides</h2><div class="grid g3 in-grid">${ARTICLES.map(card).join('')}</div></div></section>${nextUp('insights')}`;
 
-const notFound = stages(`<section class="phead nf"><div class="wrap"><span class="eyebrow">Page not found</span><h1 class="h1">This page isn’t on file.</h1><p class="lead">The link may be old or mistyped. These are the pages most people look for.</p><h2 class="vh">Popular pages</h2><div class="ctas"><a class="btn btn-g" href="/">Go to Home</a><a class="btn btn-ol" href="/how-it-works/">How it works</a><a class="btn btn-ol" href="/healthcare/">Healthcare AR</a><a class="btn btn-ol" href="/contact/">Contact</a></div></div></section>
-<!--stage:pile navy|Loose invoices, purchase orders and receipts floating around a gold star-->`);
+const notFound = stages(`<section class="phead ph-side nf"><div class="wrap"><span class="eyebrow">Page not found</span><h1 class="h1">This page isn’t on file.</h1><p class="lead">The link may be old or mistyped. These are the pages most people look for.</p><h2 class="vh">Popular pages</h2><div class="ctas"><a class="btn btn-g" href="/">Go to Home</a><a class="btn btn-ol" href="/how-it-works/">How it works</a><a class="btn btn-ol" href="/healthcare/">Healthcare AR</a><a class="btn btn-ol" href="/contact/">Contact</a></div></div>
+<!--stage:file side|Invoices, purchase orders and receipts gathering into one stack--></section>`);
 
 /* ---------- document list ---------- */
 const [ORG, FAQ, SITE] = JSON.parse(read('org.json'));

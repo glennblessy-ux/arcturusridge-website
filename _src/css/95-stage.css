@@ -7,16 +7,30 @@
 .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.45s; touch-action: pan-y; }
 .stage.live canvas { opacity: 1; }
 .stage.live img { opacity: 0; }
-.stage:not(.st-hero) { width: calc(min(100%, 1240px) - 2 * var(--g)); height: clamp(230px, 35vw, 470px); margin: 0 auto clamp(0px, 1.5vw, 20px); border-radius: 28px; }
-.st-navy { background: radial-gradient(90% 120% at 70% 0%, #1d3d6b 0%, var(--navy) 52%, var(--navy3) 100%); }
-.st-dusk { background: linear-gradient(180deg, #0a1a31 0%, #17335c 28%, #6f6a5e 47%, #d3ab5c 60%); }
-.st-ivory { background: radial-gradient(80% 110% at 50% 0%, #fffdf8 0%, #f6f1e4 60%, #ece3cd 100%); }
-.cinfo .stage.stage { width: 100%; height: 280px; margin: 8px 0 0; }
-.phead + .stage, .phead + .onpage + .stage { margin-top: clamp(20px, 3vw, 40px); }
-.page > .nf + .stage { margin: 0 auto clamp(56px, 7vw, 96px); }
 
-/* Home banner: one framed stage */
-.hero { margin: 0 clamp(8px, 1.2vw, 18px); border-radius: clamp(20px, 2.2vw, 32px); min-height: min(780px, calc(100svh - 92px)); background: radial-gradient(70% 90% at 76% 34%, #234a80 0%, #12305a 34%, var(--navy) 62%, var(--navy3) 100%); }
+/* The objects stand on the page itself: no frame and no background of their own.
+   Only the far edges fade, so a shadow never ends in a straight line. */
+.st-side, .st-form { -webkit-mask: linear-gradient(#000 90%, transparent), linear-gradient(90deg, transparent, #000 7%, #000 96%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(#000 90%, transparent), linear-gradient(90deg, transparent, #000 7%, #000 96%, transparent); mask-composite: intersect; }
+.phead.ph-side { display: grid; align-items: center; min-height: min(680px, calc(100svh - 150px)); padding: clamp(48px, 5vw, 80px) 0; }
+.phead.ph-side .wrap { width: 100%; align-items: flex-start; text-align: left; gap: 22px; }
+.phead.ph-side .wrap > * { max-width: min(560px, 46%) !important; margin-left: 0; margin-right: 0; }
+.phead.ph-side .h1 { font-size: clamp(36px, 4.5vw, 66px) !important; line-height: 1.06 !important; max-width: min(640px, 52%) !important; position: relative; z-index: 1; }
+.phead.ph-side .hc-ctas, .phead.ph-side .hc-chips, .phead.ph-side .ctas { justify-content: flex-start; margin-top: 4px; }
+.st-side { position: absolute; top: 0; bottom: 0; left: 50%; width: min(50vw, 800px); }
+/* About: the hills are the ground the page stands on */
+.phead.ph-land { padding: clamp(48px, 5vw, 76px) 0 0; border-bottom: 0; }
+.phead.ph-land .wrap { gap: 20px; }
+.phead.ph-land .h1 { font-size: clamp(36px, 5.2vw, 76px) !important; max-width: 940px !important; }
+.st-land { width: 100%; height: max(20vw, clamp(230px, 27vw, 420px)); margin-top: 8px; }
+.cinfo .st-form { width: 100%; height: clamp(270px, 27vw, 380px); margin: 12px 0 0; }
+@media (max-width: 1000px) {
+  .phead.ph-side { display: block; min-height: 0; padding: clamp(48px, 9vw, 72px) 0 0; }
+  .phead.ph-side .wrap > *, .phead.ph-side .h1 { max-width: 640px !important; }
+  .st-side { position: relative; inset: auto; width: 100%; height: clamp(300px, 80vw, 540px); }
+}
+
+/* Home banner: the paperwork floats in the banner itself */
+.hero { min-height: min(800px, calc(100svh - 76px)); background: radial-gradient(70% 90% at 76% 34%, #234a80 0%, #12305a 34%, var(--navy) 62%, var(--navy3) 100%); }
 .hero::before { display: none; }
 .hero::after { background: linear-gradient(90deg, rgba(8, 22, 41, 0.72) 0, rgba(8, 22, 41, 0.42) 42%, transparent 62%); z-index: 1; }
 .st-hero { position: absolute; inset: 58px 0 0 auto; width: 47%; z-index: 0; }
