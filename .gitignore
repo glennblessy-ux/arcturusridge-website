@@ -1,0 +1,43 @@
+# Everything committed here is public, both on GitHub and on the live site.
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Source maps
+*.map
+
+# Backups, archives and data dumps
+*.bak
+*.old
+*.orig
+*~
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.sql
+*.sqlite
+*.db
+backup/
+backups/
+
+# Test and debug pages
+/test/
+/debug/
+test.html
+debug.html
+
+# Build and system files
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
