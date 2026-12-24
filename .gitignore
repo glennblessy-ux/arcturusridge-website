@@ -41,3 +41,6 @@ node_modules/
 Thumbs.db
 .vscode/
 .idea/
+
+# Site preview built from _src/
+_src/.preview/
