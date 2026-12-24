@@ -21,12 +21,12 @@ const kinds = {
   /* How it works: order, receipt and invoice line up on one gold thread that ends in the approval seal */
   match() {
     const y = 0.1, w = 2.3, rod = new T.Mesh(slab(9.2, 0.07, 0.07, 0.03, 0.02), mats.gold); rod.castShadow = true;
-    return { fit: 1.2, scale: 0.94, light: true, wall: -0.55, turn: -0.2, items: [
+    return { fit: 1.2, scale: 0.94, light: true, wall: -0.62, turn: -0.2, items: [
       [doc('po', w), [-2.75, 0.75, -0.3], [0.1, 0.3, 0.1], [-2.8, y, 0], [0, 0, 0]],
       [doc('grn', w), [0.05, -0.45, 0.5], [-0.1, -0.16, -0.07], [-0.2, y, 0], [0, 0, 0]],
       [doc('inv', w), [2.8, 0.55, -0.2], [0.08, -0.3, -0.1], [2.4, y, 0], [0, 0, 0]],
-      [rod, [-9.5, y, -0.2], [0, 0, 0], [-1.6, y, -0.2], [0, 0, 0]],
-      [seal(0.56), [3.4, -2.6, 0.5], [0.3, -0.9, 0.3], [3.1, -1.6, 0.5], [0, 0, 0]],
+      [rod, [-9.5, y, -0.45], [0, 0, 0], [-1.6, y, -0.45], [0, 0, 0]],
+      [seal(0.56), [3.4, -2.6, 0.5], [0.3, -0.9, 0.3], [3.1, -1.6, 0.2], [0, 0, 0]],
     ] };
   },
   /* Pricing: twelve months, laid out like a calendar; uneven stacks become equal ones */
@@ -49,7 +49,7 @@ const kinds = {
       items.push([g, [x + (off > -1 ? 0.2 : 0), -0.35 + lift, z], [off > -1 ? -0.06 : 0, 0.42 + Math.sin(i * 4) * 0.05, off > -1 ? [-0.14, 0.12, 0.15][off] : Math.sin(i * 9) * 0.015], [x, -0.35, z], [0, 0.42, 0]]);
     }
     items.push([cross(0.72), [-1.5, -2.2, 2.4], [0.25, 0.9, 0.2], [-0.35, -1.75, 2.6], [0.04, 0.3, 0]]);
-    return { fit: 1.2, scale: 0.92, items, light: true, tilt: 0.16, floor: -2.26 };
+    return { fit: 1.2, scale: 0.92, items, light: true, still: true, tilt: 0.16, floor: -2.26 };
   },
   /* About: the ridges rise into place under the star */
   ridge() {
@@ -80,15 +80,17 @@ const kinds = {
       return [g, [[-0.3, 0.3, -0.2, 0.3][n], y + i * 0.13, 0], [0, yaw[n], 0], [0, y, 0], [0, 0.07 - n * 0.04, 0]];
     });
     items.push([star(0.72), [2.5, 2.6, 0.9], [0.1, -0.5, 0.05], [1.7, 2.35, 0.9], [0, -0.2, 0]]);
-    return { fit: 1.2, scale: 0.88, items, tilt: 0.2, turn: -0.12, floor: -2.08, light: true };
+    return { fit: 1.2, scale: 0.88, items, still: true, tilt: 0.2, turn: -0.12, floor: -2.08, light: true };
   },
   /* Contact: the request slips into its envelope as the form is filled in */
   mail() {
     const W = 4.6, H = 2.9, back = new T.Mesh(slab(W, H, 0.08, 0.12), mats.navy), front = new T.Group(), tri = new T.Shape();
     tri.moveTo(-W / 2 + 0.04, H / 2 - 0.35); tri.lineTo(0, -0.25); tri.lineTo(W / 2 - 0.04, H / 2 - 0.35); tri.lineTo(W / 2 - 0.04, -H / 2 + 0.04); tri.lineTo(-W / 2 + 0.04, -H / 2 + 0.04); tri.closePath();
     const f = new T.Mesh(new T.ExtrudeGeometry(tri, { depth: 0.05, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 3 }), mats.navy); f.castShadow = f.receiveShadow = back.receiveShadow = back.castShadow = true;
-    front.add(f); const r = [-0.12, -0.32, 0.05];
-    return { fit: 1.35, scale: 1.02, light: true, wall: -0.5, items: [[back, [0, -0.75, 0], r, [0, -0.45, 0], [-0.05, -0.16, 0]], [doc('inv', 3.1), [0.12, 0.95, 0.2], r, [0, 0.4, 0.2], [-0.05, -0.16, 0]], [front, [0.1, -0.75, 0.42], r, [0.05, -0.45, 0.4], [-0.05, -0.16, 0]], [star(0.62), [2.5, 1.35, 0.6], [0, -0.3, 0], [0.1, -0.7, 0.85], [0, -0.16, 0]]] };
+    front.add(f);
+    // one assembly: the envelope never moves, and the letter only slides up and down between its two layers
+    const flat = [0, 0, 0], y = -0.6;
+    return { fit: 1.35, scale: 0.98, light: true, still: true, wall: -0.16, tilt: -0.07, turn: -0.2, items: [[back, [0, y, 0], flat, [0, y, 0], flat, 2], [doc('inv', 3.1), [0, 1.05, 0.2], flat, [0, 0.25, 0.2], flat], [front, [0, y, 0.38], flat, [0, y, 0.38], flat, 2], [star(0.62), [2.75, 1.5, 0.5], [0, -0.3, 0], [0, y - 0.25, 0.75], flat]] };
   },
 };
 /* Page not found: the same pile, lit for a white page */

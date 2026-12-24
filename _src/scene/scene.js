@@ -12,7 +12,7 @@ function build(kind, canvas, small) {
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(FOV, 1, 1, 60), root = new T.Group(); cam.position.z = DIST;
   scene.environment = studio(r, def.light); scene.environmentIntensity = def.light ? 0.85 : def.calm ? 0.45 : 0.85; scene.add(root);
   const sun = new T.DirectionalLight(def.light ? '#ffffff' : '#fffaf0', def.light ? 2.1 : 2.5); sun.position.set(def.sunX || -4, 8, 9); sun.castShadow = true;
-  Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 7, bottom: -7, near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = def.light ? 10 : 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
+  Object.assign(sun.shadow.camera, def.calm || !def.light ? { left: -9, right: 9, top: 7, bottom: -7 } : { left: -7, right: 7, top: 6, bottom: -6 }, { near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = def.light ? 10 : 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
   scene.add(sun);
   root.rotation.set(def.tilt || 0, def.turn || 0, 0); root.position.y = def.up || 0; root.scale.setScalar(def.scale || 1);
   if (def.floor !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: 0.17 })); f.rotation.x = -Math.PI / 2; f.position.y = def.floor; f.receiveShadow = true; root.add(f); }
@@ -53,7 +53,7 @@ function mount(el) {
     if (def.drift && !halted) time += dt * (1 - ease(clamp(order)));
     const halfH = VH / 2 / b.cam.zoom / (def.scale || 1), mx = mouse.x * halfH * b.cam.aspect, my = mouse.y * halfH;
     for (const it of items) {
-      if (it.fixed) continue;
+      if (it.fixed) continue; // tidy items hold their place: only loose paper moves away from the pointer
       const k = ease(clamp(order * 1.55 - it.d * 0.55));
       tgt.lerpVectors(it.lp, it.tp, k); q.slerpQuaternions(it.lq, it.tq, k);
       if (it.mode === 1) tgt.y += Math.sin(k * Math.PI) * 1.5;
@@ -62,7 +62,7 @@ function mount(el) {
         q.multiply(q2.setFromEuler(eu.set((Math.sin(time * 0.45 + it.f) - Math.sin(it.f)) * 0.1 * a, (Math.sin(time * 0.36 + it.f * 3) - Math.sin(it.f * 3)) * 0.16 * a, 0)));
       }
       if (mouse.on > 0.01 && !def.still && !def.calm) {
-        const s = (DIST - tgt.z) / DIST, dx = tgt.x - mx * s, dy = tgt.y - my * s, dd = Math.hypot(dx, dy) + 0.001, f = Math.exp(-dd * dd * 0.35) * mouse.on * (1 - k * 0.75);
+        const s = (DIST - tgt.z) / DIST, dx = tgt.x - mx * s, dy = tgt.y - my * s, dd = Math.hypot(dx, dy) + 0.001, f = Math.exp(-dd * dd * 0.35) * mouse.on * (1 - k);
         tgt.x += (dx / dd) * f * 0.75; tgt.y += (dy / dd) * f * 0.75; tgt.z += f * 0.35;
         q.premultiply(q2.setFromEuler(eu.set((-dy / dd) * f * 0.38, (dx / dd) * f * 0.45, 0)));
       }
