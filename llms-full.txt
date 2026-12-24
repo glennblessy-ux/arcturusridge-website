@@ -16,20 +16,6 @@ Payables and healthcare receivables, run end to end by a dedicated expert team i
 Request a free audit
 See your value generation
 
-#### End-to-end AP
-
-- 1 Vendor masters
-
-- 2 Invoice validation
-
-- 3 Payments
-
-- 4 AP accruals
-
-- 5 Reconciliations
-
-Managed inside your ERP, every day.
-
 100% Of PO invoices 3-way matched before booking
 
 < 24 hrs From invoice receipt to approval routing
@@ -416,7 +402,7 @@ Stale or voided cheques are cancelled, returned transfers re-opened with the sup
 
 Getting started
 
-### Our 4-step transition — no disruption to your daily operations
+### A 4-step transition, with no disruption to your daily work
 
 1 Discovery & SOP mapping We document your approval matrix, chart of accounts and compliance rules.
 
@@ -428,6 +414,8 @@ Getting started
 
 You aren't handing over your chequebook. You're hiring a dedicated engine to prepare the paperwork — so you can make faster, better-informed financial decisions.
 See our pricing model Request a free audit
+
+Next Pricing One flat monthly rate per dedicated specialist.
 
 ---
 
@@ -550,6 +538,8 @@ Your pod takes over daily queues in 2 to 4 weeks, after a parallel run, reportin
 Tell us your monthly invoice volume and ERP. We'll share a transparent per-FTE quote and sample specialist profiles within 24 hours.
 
 Get your custom FTE quote
+
+Next Industries How the work changes from sector to sector.
 
 ---
 
@@ -697,6 +687,8 @@ What we do Recurring invoices are checked against the current contract before ap
 Our AP specialists adapt to your suppliers, ERP and approval rules — whatever you make or sell.
 
 Talk to our team
+
+Next Healthcare AR Claims followed up until they are resolved.
 
 ---
 
@@ -1003,6 +995,8 @@ Request a free audit
 
 Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.
 
+Next About us The people who will run your accounts.
+
 ---
 
 # About us
@@ -1018,9 +1012,9 @@ Vision & mission
 
 ### Why we exist
 
-01 Our vision To be the most trusted procure-to-pay partner for growing businesses worldwide — where every invoice is accurate, every supplier is paid on time, and finance teams spend their time on decisions, not data entry.
+Our vision To be the most trusted procure-to-pay partner for growing businesses worldwide — where every invoice is accurate, every supplier is paid on time, and finance teams spend their time on decisions, not data entry.
 
-02 Our mission To give every client a dedicated, AI-assisted AP team that works inside their own systems and is measured on the outcomes that matter to them — accuracy, cycle time, on-time payment and cost — so our success is tied directly to theirs.
+Our mission To give every client a dedicated, AI-assisted AP team that works inside their own systems and is measured on the outcomes that matter to them — accuracy, cycle time, on-time payment and cost — so our success is tied directly to theirs.
 
 Ownership Your FTEs work only on your account and treat your AP as their own.
 
@@ -1034,9 +1028,9 @@ How we partner
 
 ### Measured on your outcomes, not on our tools
 
-01 Aligning commercial models directly with client success, key performance indicators and measurable business value.
+Aligning commercial models directly with client success, key performance indicators and measurable business value.
 
-02 Structuring client engagements around tangible performance indicators, cost reduction and business growth — rather than standalone tools.
+Structuring client engagements around tangible performance indicators, cost reduction and business growth — rather than standalone tools.
 
 Our experience
 
@@ -1080,6 +1074,8 @@ Email support@arcturusridge.com care@arcturusridge.com
 Phone +91 78068 94099
 
 Contact us
+
+Next Learning Procure-to-pay in four modules.
 
 ---
 
@@ -1158,6 +1154,8 @@ Programs like the Certified Procure to Pay Practitioner (CP2P) offer structured 
 - For AP specialists and managers
 
 Ask about certificate courses
+
+Next Insights Practical guides for finance and billing teams.
 
 ---
 
@@ -1498,6 +1496,8 @@ A practical checklist for Indian accounts payable teams: checking supplier invoi
 #### In-house vs outsourced accounts payable: what does it really cost?
 How to work out the true cost of running accounts payable in-house, the hidden costs most companies miss, and when outsourcing to a managed AP team makes sense.
 5 min read
+
+Next Contact Request a free audit of your payables or AR.
 
 ---
 

@@ -71,8 +71,8 @@
         if (e.isIntersecting && !v.dataset.userPaused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
       });
     }, { threshold: 0.05 });
-    $$('video.loop, #heroVideo').forEach(function (v) { vio.observe(v); });
-  } else $$('.hero-vp').forEach(function (b) { b.hidden = true; });
+    $$('video.loop').forEach(function (v) { vio.observe(v); });
+  }
 
   /* mobile menu */
   var menuBtn = $('#menuBtn'), mmenu = $('#mmenu'), outside = $$('main, footer, .arc, .totop');
@@ -88,7 +88,7 @@
   });
 
   /* header, progress line, back to top */
-  var hd = $('#hd'), top = $('#totop'), prog = $('#prog'), hero = $('.hero'), heroBg = $$('.hero .bg'), lastY = 0, queued = false;
+  var hd = $('#hd'), top = $('#totop'), prog = $('#prog'), lastY = 0, queued = false;
   function setHdh() { document.documentElement.style.setProperty('--hdh', (hd.classList.contains('hide') ? 0 : hd.offsetHeight) + 'px'); }
   function onScroll() {
     queued = false;
@@ -101,7 +101,6 @@
     document.documentElement.classList.toggle('reading', hd.classList.contains('hide'));
     lastY = y;
     prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
-    if (!reduce && hero && y < hero.offsetHeight) heroBg.forEach(function (b) { b.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px'); });
     spy();
   }
   addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(onScroll); } }, { passive: true });

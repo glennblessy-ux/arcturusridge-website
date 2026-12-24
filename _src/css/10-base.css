@@ -2840,21 +2840,21 @@ textarea.f {
   z-index: -1;
   background: radial-gradient(600px circle at var(--mx, 0%) var(--my, 0%), rgba(var(--ac), 0.1), transparent 50%);
 }
-.ind:nth-child(even) {
+.ind:nth-of-type(even) {
   background: linear-gradient(135deg, var(--navy), var(--navy3));
   border-color: var(--navy);
 }
-.ind:nth-child(even) h2 {
+.ind:nth-of-type(even) h2 {
   color: #fff;
 }
-.ind:nth-child(even) .ind-h p {
+.ind:nth-of-type(even) .ind-h p {
   color: var(--od1);
 }
-.ind:nth-child(even) .ind-c li {
+.ind:nth-of-type(even) .ind-c li {
   color: #fff;
   border-color: rgba(255, 255, 255, 0.12);
 }
-.ind:nth-child(even) .ind-cta {
+.ind:nth-of-type(even) .ind-cta {
   color: var(--gold);
 }
 .ind-h {
@@ -2869,7 +2869,7 @@ textarea.f {
   letter-spacing: 0.16em;
   color: var(--gold-ink);
 }
-.ind:nth-child(even) .ind-n {
+.ind:nth-of-type(even) .ind-n {
   color: var(--gold);
 }
 .ind-i {

@@ -2,6 +2,12 @@
   "name": "arcturusridge-website",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node build.mjs", "preview": "node build.mjs --preview" },
-  "devDependencies": { "esbuild": "0.25.10" }
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --preview"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "three": "0.184.0"
+  }
 }
