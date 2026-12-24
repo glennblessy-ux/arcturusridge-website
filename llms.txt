@@ -1,6 +1,6 @@
 # ArcturusRidge
 
-> ArcturusRidge Corporate Services Private Limited (Tirunelveli, Tamil Nadu, India) provides managed accounts payable (AP) outsourcing and healthcare accounts receivable (AR) follow-up. Dedicated specialists work inside the client's existing ERP, accounting or billing systems from Day 1. There is no software to buy or migrate. Pricing is a flat monthly rate per dedicated FTE.
+> ArcturusRidge Corporate Services Private Limited (Tirunelveli, Tamil Nadu, India) provides managed accounts payable (AP) outsourcing and healthcare accounts receivable (AR) follow-up. Dedicated specialists work inside the client's existing ERP, accounting or billing systems. There is no software to buy or migrate. Pricing is a flat monthly rate per dedicated FTE.
 
 Key facts:
 - Services: end-to-end accounts payable (vendor master, invoice capture, GL coding, 2-way and 3-way matching, GST/VAT checks, payment runs, accruals, reconciliations, month-end close), plus healthcare AR (insurance follow-up, denial analysis and appeals, old AR clean-up, patient follow-up, credit balance audits).

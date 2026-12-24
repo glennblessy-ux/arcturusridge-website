@@ -5,12 +5,20 @@
   var EX = {"us": "(201) 555-0123", "ca": "(506) 234-5678", "in": "98765 43210", "gb": "07400 123456", "ae": "050 123 4567", "sg": "8123 4567", "au": "0412 345 678", "nz": "021 123 4567", "de": "01512 3456789", "fr": "06 12 34 56 78", "it": "312 345 6789", "es": "612 34 56 78", "pt": "912 345 678", "nl": "06 12345678", "be": "0470 12 34 56", "ch": "078 123 45 67", "at": "0664 123456", "ie": "085 012 3456", "se": "070-123 45 67", "no": "406 12 345", "dk": "32 12 34 56", "fi": "041 2345678", "pl": "512 345 678", "cz": "601 123 456", "gr": "691 234 5678", "tr": "0501 234 56 78", "ru": "8 (912) 345-67-89", "ua": "050 123 4567", "il": "050-234-5678", "sa": "051 234 5678", "qa": "3312 3456", "kw": "500 12345", "bh": "3600 1234", "om": "9212 3456", "jo": "07 9012 3456", "lb": "71 123 456", "eg": "0100 123 4567", "za": "071 123 4567", "ng": "0802 123 4567", "ke": "0712 123456", "gh": "023 123 4567", "ma": "0650-123456", "tz": "0621 234 567", "ug": "0712 345678", "et": "091 123 4567", "pk": "0301 2345678", "bd": "01812-345678", "lk": "071 234 5678", "np": "984-1234567", "mv": "771-2345", "my": "012-345 6789", "id": "0812-345-678", "th": "081 234 5678", "vn": "091 234 56 78", "ph": "0905 123 4567", "cn": "131 2345 6789", "hk": "5123 4567", "tw": "0912 345 678", "jp": "090-1234-5678", "kr": "010-2000-0000", "br": "(11) 96123-4567", "mx": "222 123 4567", "ar": "011 15-2345-6789", "cl": "(2) 2123 4567", "co": "321 1234567", "pe": "912 345 678", "ve": "0412-1234567", "kz": "8 (771) 000 9998", "mu": "5251 2345", "fj": "701 2345", "ro": "0712 034 567", "hu": "06 20 123 4567", "bg": "048 123 456", "hr": "092 123 4567", "rs": "060 1234567", "sk": "0912 123 456", "si": "031 234 567", "lt": "(8-612) 34567", "lv": "21 234 567", "ee": "5123 4567", "is": "611 1234", "lu": "628 123 456", "mt": "9696 1234", "cy": "96 123456", "iq": "0791 234 5678", "ir": "0912 345 6789", "af": "070 123 4567", "mm": "09 212 3456", "kh": "091 234 567", "la": "020 23 123 456", "bt": "17 12 34 56", "mn": "8812 3456", "uz": "8 91 234 56 78", "az": "040 123 45 67", "ge": "555 12 34 56", "am": "077 123456"};
   var wrap = $('#formWrap'), err = $('#formErr'), F = form.elements, EMAIL = /^\S+@\S+\.\S+$/;
 
+  // heading, intro, step 3 title, step 3 text for each service
+  var COPY = {
+    'Accounts payable': ['Get your custom FTE quote', 'Tell us what you need help with and the systems you use. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.', 'Get your quote', 'A per-FTE quote and sample specialist profiles.'],
+    'Healthcare AR': ['Find out where your AR is stuck', 'Tell us your claim volume and billing system. We’ll reply within 24 hours and agree what to review first.', 'Agree a safe way to share', 'We review an ageing report with patient details removed, then send a written proposal.'],
+    'Both': ['Payables and healthcare AR, reviewed together', 'Tell us your volumes and the systems you use. We’ll reply within 24 hours with next steps for each service.', 'Get your proposal', 'A per-FTE quote for accounts payable, and a review plan for healthcare AR.']
+  };
+
   /* the form asks about invoices and ERPs, or claims and billing systems */
   function service() { return (form.querySelector('[name=service]:checked') || {}).value || 'Accounts payable'; }
   function setService() {
     var s = service(), hc = s !== 'Accounts payable', ap = s !== 'Healthcare AR';
     $('#volL').textContent = hc && ap ? 'Monthly invoices or claims' : hc ? 'Monthly claim volume' : 'Monthly invoice volume';
     $('#erpW').hidden = !ap; $('#bilW').hidden = !hc;
+    var c = COPY[s]; $('#cH').textContent = c[0]; $('#cL').textContent = c[1]; $('#cS').innerHTML = '<strong>' + c[2] + '</strong>' + c[3];
   }
   AR.$$('[name=service]', form).forEach(function (r) { r.addEventListener('change', setService); });
 

@@ -59,8 +59,8 @@
 <div class="calc rv" id="dar">
 <div class="calc-in">
 <div class="cur" role="group" aria-label="Currency" id="dCur"></div>
-<div class="field"><label for="dAr">Total open AR today</label><input class="f num" type="text" inputmode="numeric" id="dAr" value="900,000" autocomplete="off"><span class="hint">All unpaid balances from insurers and patients, less credit balances.</span></div>
-<div class="field"><label for="dCh">Average monthly charges</label><input class="f num" type="text" inputmode="numeric" id="dCh" value="450,000" autocomplete="off"><span class="hint">Gross charges billed in a typical month.</span></div>
+<div class="field"><label for="dAr">Total open AR today</label><input class="f num" type="text" inputmode="text" id="dAr" aria-describedby="dArE" value="900,000" autocomplete="off"><span class="calc-err" id="dArE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">All unpaid balances from insurers and patients, less credit balances.</span></div>
+<div class="field"><label for="dCh">Average monthly charges</label><input class="f num" type="text" inputmode="text" id="dCh" aria-describedby="dChE" value="450,000" autocomplete="off"><span class="calc-err" id="dChE" role="alert" hidden>Please enter an amount, such as 900,000 or 1.2m.</span><span class="hint">Gross charges billed in a typical month.</span></div>
 <div class="field"><label for="dTg">Your target <output id="oTg" for="dTg">40 days</output></label><input type="range" id="dTg" min="25" max="60" step="1" value="40"><span class="hint">The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.</span></div>
 </div>
 <div class="calc-out">
@@ -77,21 +77,20 @@
 </div>
 </section>
 
-<section class="sec hc-goals" id="hc-goals" aria-labelledby="hcGoals">
-<div class="wrap">
-<div class="head rv"><span class="eyebrow">How we cut AR days</span><h2 class="h2" id="hcGoals">Three levers, pulled every day<span class="nk-dot">.</span></h2><p class="lead">Our AR management team is set up as a complete solution to cash-flow problems and runs as part of your operations team, inside a clear system of internal controls.</p></div>
-<div class="hc-g3">
-<article class="hc-p rv"><span class="hc-pn">01</span><h3>Error-free clean claims</h3><p>Claims are checked before they go out, so payers accept them the first time and fewer come back.</p><span class="hc-pbar"><i></i></span></article>
-<article class="hc-p rv d1"><span class="hc-pn">02</span><h3>Proper denial analysis</h3><p>Every denied claim is analysed for its root cause, corrected and resubmitted or appealed.</p><span class="hc-pbar"><i></i></span></article>
-<article class="hc-p rv d2"><span class="hc-pn">03</span><h3>Regular follow-up</h3><p>Insurance companies and patients are followed up on a fixed rhythm until every claim and due is settled.</p><span class="hc-pbar"><i></i></span></article>
-</div>
-<div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
+<section class="sec" id="hc-data" aria-labelledby="hcData">
+<div class="wrap hc-data">
+<div class="rv"><span class="eyebrow">Patient data</span><h2 class="h2" id="hcData">Our team is in India. Here’s how we handle your data<span class="nk-dot">.</span></h2></div>
+<ul class="rv d1">
+<li><h3>Agreement first</h3><p>No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.</p></li>
+<li><h3>Your systems, limited access</h3><p>Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.</p></li>
+<li><h3>Offshore rules checked per payer</h3><p>Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.</p></li>
+</ul>
 </div>
 </section>
 
 <section class="sec navybg nk-ridgebg" id="hc-process" aria-labelledby="hcProc">
 <div class="wrap">
-<div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2></div>
+<div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2><p class="lead">Our AR team runs as part of your operations team, inside a clear system of internal controls.</p></div>
 <div class="hc-line" aria-hidden="true"><i></i></div>
 <ol class="hc-steps">
 <li class="rv"><b>01</b><h3>Clean claims first</h3><p>Error-free claims go out the first time, so fewer come back.</p></li>
@@ -100,6 +99,7 @@
 <li class="rv d3"><b>04</b><h3>Work the denials</h3><p>We get the denial reason, analyse it and track appeals through to a decision.</p></li>
 <li class="rv d4"><b>05</b><h3>Fix it on the call</h3><p>Wherever we can, the claim is reprocessed during the call with the insurance representative.</p></li>
 </ol>
+<div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
 </div>
 </section>
 
@@ -164,8 +164,8 @@
 <section class="sec hc-fine-s" aria-label="Notes"><div class="wrap"><p class="hc-fine">Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.</p></div></section>
 <section class="sec stone" id="hc-start">
 <div class="wrap cert rv">
-<div><span class="eyebrow">Start with an audit</span><h2 class="h2">Send us your AR ageing report<span class="nk-dot">.</span></h2>
-<p class="lead">We’ll review it, show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.</p></div>
+<div><span class="eyebrow">Start with an audit</span><h2 class="h2">See where your AR is stuck<span class="nk-dot">.</span></h2>
+<p class="lead">Tell us your claim volume and billing system. We’ll agree a secure way to share an ageing report with patient details removed, then show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.</p></div>
 <div class="cert-c hc-start-c">
 <ul><li>For providers and medical billing companies</li><li>Insurance and patient follow-up</li><li>Old AR clean-up and credit balance audits</li></ul>
 <a href="/contact/" class="btn btn-g" data-service="healthcare">Request a free audit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>

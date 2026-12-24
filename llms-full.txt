@@ -30,13 +30,13 @@ See your value generation
 
 Managed inside your ERP, every day.
 
-Up to 60% Reduction in invoice processing costs
+100% Of PO invoices 3-way matched before booking
 
 < 24 hrs From invoice receipt to approval routing
 
-Zero Duplicate payments, via automated 3-way matching
+≥ 99.8% Target coding accuracy, checked by a second person
 
-100% Audit-ready digital trail for every transaction
+0 Payments released without your approval
 
 See the check
 
@@ -85,7 +85,7 @@ Why us
 ### Why choose a pure managed AP service?
 
 #### No new tech stack
-Our specialists work inside your current ERP — SAP S/4HANA, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks or Tally Prime — from Day 1.
+Our specialists work inside your current ERP — SAP S/4HANA, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks or Tally Prime. There is nothing to migrate.
 
 #### Human judgment + process rigour
 Software struggles with messy exceptions, partial deliveries and vendor disputes. Our trained AP analysts resolve them directly.
@@ -103,7 +103,7 @@ What we do
 01
 
 #### Invoice capture & digitisation
-Multi-channel intake — email, EDI, vendor portals and paper — using OCR and automated data extraction with 99.9% accuracy.
+Multi-channel intake — email, EDI, vendor portals and paper — using OCR and automated data extraction, with a specialist checking anything unclear.
 Learn more →
 02
 
@@ -163,7 +163,7 @@ We handle the administrative work. You keep 100% of the financial decisions.
 
 - Your rules, enforced You set approval thresholds (e.g. invoices over ₹50,000 need CFO sign-off), payment schedules and vendor terms — we follow them exactly.
 
-- Live dashboard, 24/7 See every invoice's status — pending, approved or scheduled for payment — any time you log in.
+- Status you can check yourself Every invoice’s status sits in your own ERP: pending, approved or scheduled for payment. Weekly and monthly reports back it up.
 
 - Audit trails & fraud prevention Every edit and approval is time-stamped. The person entering an invoice is never the person approving the funds.
 
@@ -222,7 +222,7 @@ The benefits
 
 ### AI speed. Human judgment.
 
-#### 3× higher throughput per FTE
+#### More done by each specialist
 AI handles routine invoices in seconds, so your specialists process more volume without adding headcount.
 
 #### No software licences for you
@@ -422,7 +422,7 @@ Getting started
 
 2 Secure system access Our team connects via VPN/VDI with role-based permissions — never holding your funds.
 
-3 Shadowing & go-live 2–4 weeks of parallel processing to verify accuracy, then we take over daily queues under SLAs.
+3 Shadowing & go-live We run in parallel with your team to verify accuracy, then take over daily queues under SLAs, usually 2 to 4 weeks from the start.
 
 4 Daily processing & reports You get daily throughput logs, ageing summaries and exception trackers.
 
@@ -457,24 +457,24 @@ Scalability 2–3 months to hire and onboard Volume-based Add or flex FTEs in 2�
 Value generation
 
 ### Estimate what you could save
-Move the sliders to match your current AP team and compare it with a dedicated FTE model.
+Move the sliders to match your current AP team and see what a lower cost would be worth in a year.
 
 People in your AP team today 4 Staff who process invoices, match POs and handle vendor queries.
 
 Monthly cost per person ₹35,000 Include salary, benefits, office space and training.
 
-Expected reduction 40% Up to 60% reduction in invoice processing costs. Start lower for a cautious estimate.
+Reduction to test 25% Your own assumption. Your quote will show the real figure.
 
-Estimated yearly saving
-₹6,72,000
+A 25% reduction is worth, per year
+₹4,20,000
 Today
-With us
+After
 
 Current AP cost per month ₹1,40,000
 
-Estimated monthly saving ₹56,000
+Saving per month ₹35,000
 
-An indicative estimate only. Share your invoice volume and we'll build an exact FTE and savings model for you.
+This is arithmetic on your own figures, not a quote. Share your invoice volume and we’ll replace the assumption with our actual rate for your team.
 
 Get my custom savings model
 
@@ -497,7 +497,7 @@ No hidden costs
 
 Zero recruitment & training costs Pre-vetted commerce and accounting graduates, trained on SAP, NetSuite, Dynamics, Tally and QuickBooks.
 
-Built-in continuity & backup Cross-trained shadow resources mean zero disruption during leave or holidays.
+Built-in continuity & backup Cross-trained shadow resources keep work moving during leave and holidays.
 
 Enterprise security Encrypted VPN/VDI connectivity and strict NDAs.
 
@@ -512,7 +512,7 @@ Process area Committed target What it means for you
 
 Invoice processing speed ≤ 24 business hours ≤ 4 hours for urgent bills · receipt to ERP entry and approval routing No processing backlogs or late-payment penalties
 
-Data & coding accuracy ≥ 99.8% Via 2-tier maker-checker audit Clean ledger entries and zero month-end rework
+Data & coding accuracy ≥ 99.8% Via 2-tier maker-checker audit Clean ledger entries and less month-end rework
 
 3-way match verification 100% Of PO-backed invoices, before booking Stops duplicate payouts, overbilling and unapproved spend
 
@@ -524,7 +524,7 @@ Vendor statement reconciliation 100% by business day 5 Top and active supplier l
 
 Statutory & tax compliance 100% pre-audit GST/e-invoice, TDS, MSME 45-day rule, or VAT Protected input tax credits and audit-ready books
 
-Team continuity 100% continuity Via cross-trained shadow FTEs No downtime during holidays, peak seasons or attrition
+Team continuity Backup cover Via cross-trained shadow FTEs Work continues through holidays, peak seasons and attrition
 
 Deployment
 
@@ -543,7 +543,7 @@ Review shortlisted AP profiles, approve your team and walk them through your app
 3
 
 #### Go live under SLAs
-Your pod takes over daily queues within 2–3 weeks, reporting directly to your finance lead.
+Your pod takes over daily queues in 2 to 4 weeks, after a parallel run, reporting directly to your finance lead.
 
 ### Ready to scale your AP team without expanding payroll?
 
@@ -569,28 +569,24 @@ Automotive Banking & Capital Markets Healthcare Travel & Expense Insurance Manuf
 ### Automotive
 High-volume supplier networks, freight-heavy logistics and tight production schedules.
 Discuss automotive AP
-
-- Fraud prevention
-
-- Audit trails
-
-- Touchless processing rate
-
-- Invoice cycle time
-
-- On-time payment
-
-- Vendor master data (VMD)
+What goes wrong Freight bills arrive without a purchase order, so they sit with whoever can explain them.
+What we do Freight and other non-PO invoices are coded, sent to the right approver and chased until they clear.
 
 - Non-PO & freight invoices
 
-- Tech & ERP capability
+- Vendor master data
+
+- Duplicate checks
+
+- On-time payment
 
 02
 
 ### Banking & Capital Markets
 Regulated payables where due diligence and withholding accuracy are non-negotiable.
 Discuss banking AP
+What goes wrong A supplier is paid before its due diligence or tax status is complete.
+What we do No supplier is opened for payment until its documents, tax status and bank details are checked and approved.
 
 - Vendor onboarding & due diligence
 
@@ -605,40 +601,40 @@ Discuss banking AP
 ### Healthcare
 Credentialed suppliers, inventory-sensitive receiving and disputes resolved without disrupting care.
 See healthcare AR services Discuss healthcare AP
+What goes wrong Deliveries are used on the ward before anyone records them, so the invoice has nothing to match.
+What we do We chase the missing receipt, match it to the order and settle differences with the supplier.
 
-- Vendor onboarding & credentialing
-
-- Requisition & PO management
+- Vendor credentialing
 
 - Receiving & inventory matching
 
-- Invoice processing & coding
+- Invoice coding
 
-- Dispute resolution & exception handling
-
-- Payment execution & reconciliation
+- Dispute resolution
 
 04
 
 ### Travel & Expense
 From booking to reimbursement, every claim checked against policy and card data.
 Discuss travel AP
+What goes wrong The same meal shows up on an expense claim and again on the company card.
+What we do Claims are compared with card data and your travel policy before anyone is reimbursed.
 
-- Pre-trip & booking integration
+- Expense capture
 
-- Expense capture & submission
-
-- Policy auditing & compliance
+- Policy checks
 
 - Corporate card reconciliation
 
-- Payment & reimbursement execution
+- Reimbursement
 
 05
 
 ### Insurance
 Claims partners, distribution networks and complex multi-party remittances.
 Discuss insurance AP
+What goes wrong One payment covers several parties, and the split doesn’t agree with the statement.
+What we do Each remittance is broken down by party and reconciled before the next one goes out.
 
 - Claims & policy ecosystem partners
 
@@ -653,38 +649,40 @@ Discuss insurance AP
 ### Manufacturing
 PO-driven spend where three-way matching and on-time payment protect the production line.
 Discuss manufacturing AP
-
-- Vendor onboarding & master data
-
-- Purchase requisition (PR) & purchase order (PO)
-
-- Goods receipt note (GRN)
+What goes wrong A part delivery is billed in full, and the difference is found at month end.
+What we do Quantity and price are matched to the order and goods receipt before the invoice is booked.
 
 - 3-way matching
 
-- Exception handling
+- Goods receipt notes (GRN)
 
-- Cost per invoice & on-time payment (OTP)
+- Purchase order checks
+
+- Exception handling
 
 07
 
 ### Retail
 Thousands of SKUs and shipments, matched quickly so stock keeps moving.
 Discuss retail AP
+What goes wrong Shipping notices, receipts and invoices disagree across hundreds of small lines.
+What we do Differences within your tolerance pass. The rest go back to the supplier with the line and the reason.
 
-- Goods receipt & ASN
+- Shipping notice (ASN) matching
 
-- Advance shipping notice (ASN) matching
+- Goods receipts
 
-- Discrepancy & dispute resolution
+- Tolerance rules
 
-- Tolerance thresholds
+- Supplier disputes
 
 08
 
 ### Telecom
 Network, equipment and service contracts managed from sourcing to settlement.
 Discuss telecom AP
+What goes wrong Monthly charges continue after a circuit or a contract has ended.
+What we do Recurring invoices are checked against the current contract before approval.
 
 - Sourcing & contract management
 
@@ -770,9 +768,9 @@ Work out your number
 ### How many days are you waiting to be paid?
 Days in AR is your open receivables divided by your average daily charges. The lower it is, the sooner your work turns into cash.
 
-Total open AR today All unpaid balances from insurers and patients, less credit balances.
+Total open AR today Please enter an amount, such as 900,000 or 1.2m. All unpaid balances from insurers and patients, less credit balances.
 
-Average monthly charges Gross charges billed in a typical month.
+Average monthly charges Please enter an amount, such as 900,000 or 1.2m. Gross charges billed in a typical month.
 
 Your target 40 days The American Academy of Family Physicians suggests 30 to 40 days, and below 50 at most.
 
@@ -791,31 +789,29 @@ Send this with my audit request
 
 How days in AR is calculated, and how to lower it
 
-How we cut AR days
+Patient data
 
-### Three levers, pulled every day.
-Our AR management team is set up as a complete solution to cash-flow problems and runs as part of your operations team, inside a clear system of internal controls.
+### Our team is in India. Here’s how we handle your data.
 
-01
+-
 
-#### Error-free clean claims
-Claims are checked before they go out, so payers accept them the first time and fewer come back.
+#### Agreement first
+No one sees patient information until a contract is signed, including a business associate agreement where HIPAA applies.
 
-02
+-
 
-#### Proper denial analysis
-Every denied claim is analysed for its root cause, corrected and resubmitted or appealed.
+#### Your systems, limited access
+Specialists sign NDAs and connect to your billing system through VPN or VDI, with access limited to their role.
 
-03
+-
 
-#### Regular follow-up
-Insurance companies and patients are followed up on a fixed rhythm until every claim and due is settled.
-
-The result Faster cash flow + Lower AR days + Funds recovered sooner
+#### Offshore rules checked per payer
+Some Medicare Advantage plans and state Medicaid programs restrict or need notice of offshore work. Tell us who you bill, and we agree which accounts we can work before we start.
 
 How we follow up
 
 ### From open claim to cash.
+Our AR team runs as part of your operations team, inside a clear system of internal controls.
 
 - 01
 
@@ -841,6 +837,8 @@ We get the denial reason, analyse it and track appeals through to a decision.
 
 #### Fix it on the call
 Wherever we can, the claim is reprocessed during the call with the insurance representative.
+
+The result Faster cash flow + Lower AR days + Funds recovered sooner
 
 What we do
 
@@ -911,9 +909,9 @@ Follow-up timelines and service levels are confirmed in each client’s service 
 
 Start with an audit
 
-### Send us your AR ageing report.
+### See where your AR is stuck.
 
-We’ll review it, show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.
+Tell us your claim volume and billing system. We’ll agree a secure way to share an ageing report with patient details removed, then show you where the money is stuck and propose a plan for follow-up, denials and any old AR clean-up.
 
 - For providers and medical billing companies
 
@@ -932,7 +930,7 @@ About ArcturusRidge
 
 ## An accounts payable team built by AP practitioners.
 
-ArcturusRidge Corporate Services is a procure-to-pay and accounts payable partner. Our specialists have run AP operations for global enterprises — vendor masters, invoice processing, payments, accruals and reconciliations — and now bring that same discipline to your finance team.
+ArcturusRidge Corporate Services is a procure-to-pay and accounts payable partner. Our specialists have run AP operations for global enterprises — vendor masters, invoice processing, payments, accruals and reconciliations — and now bring that same discipline to your finance team. We are based in Tirunelveli, India, and work to your hours.
 
 Vision & mission
 
@@ -974,7 +972,9 @@ Still unsure? Book a 15-minute consultation.
 
 No. Every FTE assigned to your team works 100% exclusively on your account. They follow your SOPs, join your daily stand-ups on Slack or Microsoft Teams, and work as a direct extension of your finance team.
 
-Not at all. As a pure managed service, our specialists work directly inside your existing ERP and accounting systems — including SAP S/4HANA, SAP Ariba, SAP Concur, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks, Tally Prime, Coupa and mainframe-based systems — from Day 1.
+Our team is based in Tirunelveli, Tamil Nadu, India. Shifts are aligned to your hours (IST, GMT, EST or PST), and your specialists join your calls on Slack or Microsoft Teams.
+
+Not at all. As a pure managed service, our specialists work directly inside your existing ERP and accounting systems — including SAP S/4HANA, SAP Ariba, SAP Concur, Oracle NetSuite, Microsoft Dynamics, IFS, QuickBooks, Tally Prime, Coupa and mainframe-based systems. There is nothing to migrate.
 
 You keep 100% custody and final authorisation over your funds. We handle invoice capture, GL coding, 3-way matching, tax checks and payment batch preparation; your leadership reviews and releases final payments from your bank portal.
 
@@ -984,7 +984,7 @@ Your operations never pause. Every engagement includes cross-trained shadow reso
 
 Specialists sign binding NDAs, work from secure, monitored workstations, and connect to your ERP only through encrypted VPN or VDI with role-based access.
 
-Most engagements go live in 2 to 3 weeks. We map your SOPs and approval matrix, set up secure ERP access, and run parallel processing with your team to verify 99.8%+ accuracy before full handover.
+Most engagements go live in 2 to 4 weeks. We map your SOPs and approval matrix, set up secure ERP access, and run parallel processing with your team to verify 99.8%+ accuracy before full handover.
 
 Yes. Add FTEs for seasonal spikes, acquisitions or rapid growth with just a few weeks' notice — avoiding the 2-to-3-month delay and cost of in-house hiring.
 
@@ -1086,7 +1086,7 @@ Contact
 
 ## Get your custom FTE quote
 
-Tell us what you need help with and the systems you use. We'll reply within 24 hours with a per-FTE quote and sample specialist profiles.
+Tell us what you need help with and the systems you use. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.
 
 - 1 Send your details Takes under a minute.
 

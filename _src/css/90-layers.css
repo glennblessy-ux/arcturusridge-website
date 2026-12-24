@@ -165,3 +165,37 @@ a.in-card { text-decoration: none; }
 }
 .crow > span:first-child { line-height: 24px; }
 .crow { align-items: baseline; }
+
+/* healthcare: how patient data is handled */
+.hc-data { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 88px); }
+.hc-data .h2 { font-size: clamp(28px, 3vw, 42px); }
+.hc-data ul { list-style: none; margin: 0; padding: 0; }
+.hc-data li { padding: 20px 0; border-top: 1px solid var(--line); }
+.hc-data li:last-child { border-bottom: 1px solid var(--line); }
+.hc-data h3 { font-size: 18px; color: var(--navy); margin: 0 0 6px; }
+.hc-data p { margin: 0; max-width: 62ch; }
+@media (max-width: 860px) { .hc-data { grid-template-columns: 1fr; } }
+.hc-steps + .hc-result { margin-top: 48px; }
+
+/* industries: one real problem each */
+.ind-b { display: grid; gap: 22px; align-content: center; }
+.ind-p { margin: 0; display: grid; gap: 16px; }
+.ind-p dt { font-size: 13.5px; font-weight: 600; color: var(--gold-ink); margin-bottom: 4px; }
+.ind-p dd { margin: 0; font-size: 17px; line-height: 1.5; color: var(--navy); }
+.ind:nth-child(even) .ind-p dt { color: var(--gold); }
+.ind:nth-child(even) .ind-p dd { color: #fff; }
+
+.calc-err { display: block; font-size: 13.5px; font-weight: 600; color: #a3271f; margin-top: 6px; }
+.f[aria-invalid="true"] { border-color: #a3271f; }
+
+/* keep the pause button clear of Arc */
+.hero .hero-vp { right: auto; left: clamp(16px, 3vw, 32px); }
+
+/* consent: a slim bar, so it never hides the first screen */
+.cookie { left: 0; right: 0; bottom: 0; width: auto; border-radius: 0; border-width: 1px 0 0; padding: 14px max(20px, calc((100vw - 1144px) / 2)); display: flex; align-items: center; gap: 12px 32px; box-shadow: 0 -12px 32px -20px rgba(0, 0, 0, 0.35); z-index: 75; }
+.cookie h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.cookie p { margin: 0; flex: 1; font-size: 13.5px; line-height: 1.5; }
+.cookie .row { flex: none; flex-wrap: nowrap; }
+.asking .arc, .asking .totop { visibility: hidden; }
+@media (max-width: 720px) { .cookie { flex-direction: column; align-items: stretch; padding: 12px 16px; } .cookie p { font-size: 12.5px; line-height: 1.45; } }
+@media (max-width: 560px) { .crow-m a { letter-spacing: 0; text-transform: none; font-size: 14.5px; } }

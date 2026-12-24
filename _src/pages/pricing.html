@@ -26,21 +26,21 @@
 
 <section class="sec stone" id="savings">
 <div class="wrap">
-<div class="head rv"><span class="eyebrow">Value generation</span><h2 class="h2">Estimate what you could save</h2><p class="lead">Move the sliders to match your current AP team and compare it with a dedicated FTE model.</p></div>
+<div class="head rv"><span class="eyebrow">Value generation</span><h2 class="h2">Estimate what you could save</h2><p class="lead">Move the sliders to match your current AP team and see what a lower cost would be worth in a year.</p></div>
 <div class="calc rv" id="calc">
 <div class="calc-in">
 <div class="cur" role="group" aria-label="Currency" id="cCur"></div>
 <div class="field"><label for="cStaff">People in your AP team today <output id="oStaff" for="cStaff">4</output></label><input type="range" id="cStaff" min="1" max="40" value="4"><span class="hint">Staff who process invoices, match POs and handle vendor queries.</span></div>
 <div class="field"><label for="cCost">Monthly cost per person <output id="oCost" for="cCost">₹35,000</output></label><input type="range" id="cCost" min="20000" max="300000" step="5000" value="35000"><span class="hint">Include salary, benefits, office space and training.</span></div>
-<div class="field"><label for="cSave">Expected reduction <output id="oSave" for="cSave">40%</output></label><input type="range" id="cSave" min="20" max="60" step="5" value="40"><span class="hint">Up to 60% reduction in invoice processing costs. Start lower for a cautious estimate.</span></div>
+<div class="field"><label for="cSave">Reduction to test <output id="oSave" for="cSave">25%</output></label><input type="range" id="cSave" min="10" max="60" step="5" value="25"><span class="hint">Your own assumption. Your quote will show the real figure.</span></div>
 </div>
 <div class="calc-out">
-<span class="lbl">Estimated yearly saving</span>
-<span class="big" id="rYear" aria-live="polite">₹6,72,000</span>
-<div class="cbar" aria-hidden="true"><div><span>Today</span><i style="width:100%"></i></div><div><span>With us</span><i id="cBar" style="width:60%"></i></div></div>
+<span class="lbl"><span id="rLbl">A 25% reduction is worth, per year</span></span>
+<span class="big" id="rYear" aria-live="polite">₹4,20,000</span>
+<div class="cbar" aria-hidden="true"><div><span>Today</span><i style="width:100%"></i></div><div><span>After</span><i id="cBar" style="width:75%"></i></div></div>
 <div class="row"><span>Current AP cost per month</span><b id="rNow">₹1,40,000</b></div>
-<div class="row"><span>Estimated monthly saving</span><b id="rMonth">₹56,000</b></div>
-<p class="note">An indicative estimate only. Share your invoice volume and we'll build an exact FTE and savings model for you.</p>
+<div class="row"><span>Saving per month</span><b id="rMonth">₹35,000</b></div>
+<p class="note">This is arithmetic on your own figures, not a quote. Share your invoice volume and we’ll replace the assumption with our actual rate for your team.</p>
 <a href="/contact/" class="btn btn-g" id="cSend">Get my custom savings model</a>
 </div>
 </div>
@@ -63,7 +63,7 @@
 <div class="head rv"><span class="eyebrow">No hidden costs</span><h2 class="h2">What's included in every flat monthly FTE fee</h2></div>
 <div class="grid g2">
 <div class="inc rv"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><b>Zero recruitment &amp; training costs</b><p>Pre-vetted commerce and accounting graduates, trained on SAP, NetSuite, Dynamics, Tally and QuickBooks.</p></div></div>
-<div class="inc rv d1"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>Built-in continuity &amp; backup</b><p>Cross-trained shadow resources mean zero disruption during leave or holidays.</p></div></div>
+<div class="inc rv d1"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>Built-in continuity &amp; backup</b><p>Cross-trained shadow resources keep work moving during leave and holidays.</p></div></div>
 <div class="inc rv"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><b>Enterprise security</b><p>Encrypted VPN/VDI connectivity and strict NDAs.</p></div></div>
 <div class="inc rv d1"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Your time zone</b><p>Shifts aligned to your hours (IST, GMT, EST or PST) for real-time Slack or Teams collaboration.</p></div></div>
 </div>
@@ -78,13 +78,13 @@
 <thead><tr><th scope="col">Process area</th><th scope="col">Committed target</th><th scope="col">What it means for you</th></tr></thead>
 <tbody>
 <tr><th scope="row">Invoice processing speed</th><td data-l="Target"><span class="tgt">≤ 24 business hours</span><small>≤ 4 hours for urgent bills · receipt to ERP entry and approval routing</small></td><td data-l="What it means">No processing backlogs or late-payment penalties</td></tr>
-<tr><th scope="row">Data &amp; coding accuracy</th><td data-l="Target"><span class="tgt">≥ 99.8%</span><small>Via 2-tier maker-checker audit</small></td><td data-l="What it means">Clean ledger entries and zero month-end rework</td></tr>
+<tr><th scope="row">Data &amp; coding accuracy</th><td data-l="Target"><span class="tgt">≥ 99.8%</span><small>Via 2-tier maker-checker audit</small></td><td data-l="What it means">Clean ledger entries and less month-end rework</td></tr>
 <tr><th scope="row">3-way match verification</th><td data-l="Target"><span class="tgt">100%</span><small>Of PO-backed invoices, before booking</small></td><td data-l="What it means">Stops duplicate payouts, overbilling and unapproved spend</td></tr>
 <tr><th scope="row">Exception &amp; dispute resolution</th><td data-l="Target"><span class="tgt">≤ 24 business hours</span><small>First response to flag variances</small></td><td data-l="What it means">Bottlenecks cleared without clogging your inbox</td></tr>
 <tr><th scope="row">Vendor helpdesk</th><td data-l="Target"><span class="tgt">≤ 4 business hours</span><small>Within the agreed shift window</small></td><td data-l="What it means">Stronger vendor relationships, no distractions for your staff</td></tr>
 <tr><th scope="row">Vendor statement reconciliation</th><td data-l="Target"><span class="tgt">100% by business day 5</span><small>Top and active supplier ledgers, monthly</small></td><td data-l="What it means">Missing credits and duplicate bills found early</td></tr>
 <tr><th scope="row">Statutory &amp; tax compliance</th><td data-l="Target"><span class="tgt">100% pre-audit</span><small>GST/e-invoice, TDS, MSME 45-day rule, or VAT</small></td><td data-l="What it means">Protected input tax credits and audit-ready books</td></tr>
-<tr><th scope="row">Team continuity</th><td data-l="Target"><span class="tgt">100% continuity</span><small>Via cross-trained shadow FTEs</small></td><td data-l="What it means">No downtime during holidays, peak seasons or attrition</td></tr>
+<tr><th scope="row">Team continuity</th><td data-l="Target"><span class="tgt">Backup cover</span><small>Via cross-trained shadow FTEs</small></td><td data-l="What it means">Work continues through holidays, peak seasons and attrition</td></tr>
 </tbody>
 </table>
 </div>
@@ -97,7 +97,7 @@
 <div class="grid g3">
 <div class="step rv"><span class="k">1</span><h3 class="h3">Volume &amp; scope sizing</h3><p>Share your monthly invoice count, ERP and backlog — we recommend the exact FTE headcount.</p></div>
 <div class="step rv d1"><span class="k">2</span><h3 class="h3">Select your team</h3><p>Review shortlisted AP profiles, approve your team and walk them through your approval matrix.</p></div>
-<div class="step rv d2"><span class="k">3</span><h3 class="h3">Go live under SLAs</h3><p>Your pod takes over daily queues within 2–3 weeks, reporting directly to your finance lead.</p></div>
+<div class="step rv d2"><span class="k">3</span><h3 class="h3">Go live under SLAs</h3><p>Your pod takes over daily queues in 2 to 4 weeks, after a parallel run, reporting directly to your finance lead.</p></div>
 </div>
 </div>
 </section>
