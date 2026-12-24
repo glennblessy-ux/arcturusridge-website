@@ -1164,22 +1164,11 @@ URL: https://arcturusridge.com/contact/
 
 Contact
 
-## Get your custom FTE quote
+## Request a free audit
 
-Tell us what you need help with and the systems you use. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.
+Tell us how your payables run today. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.
 
-- 1 Send your details Takes under a minute.
-
-- 2 We reply within 24 hours A specialist reviews your volumes and systems.
-
-- 3 Get your quote A per-FTE quote and sample specialist profiles.
-
-Email support@arcturusridge.com care@arcturusridge.com
-
-Phone +91 78068 94099
-
-### Request a free audit
-Takes under a minute. Fields marked * are required.
+### Your request
 
 What do you need help with?
 Accounts payable
@@ -1188,10 +1177,14 @@ Both
 
 Sent with your request
 
+#### About you
+
 Full name *
 Work email *
 Company
 Phone
+
+#### About the work
 
 Monthly invoice volume Choose a range Under 1,000 1,000 – 5,000 5,000 – 20,000 Over 20,000
 Your ERP Choose a system SAP S/4HANA / ECC SAP Ariba / Concur Oracle NetSuite Microsoft Dynamics IFS Tally Prime Coupa QuickBooks Other
@@ -1199,11 +1192,22 @@ Your billing system
 Anything else we should know?
 Leave blank
 
-We use these details only to reply to your enquiry and prepare your quote, as explained in our Privacy Policy . Please don’t include patient or health information, bank details or invoices.
+Fields marked * are required. Please leave out patient details, bank details and invoices. We use your details only to reply, as our Privacy Policy explains.
 
-### Thank you.
+### Your request is on its way.
 
-Your request is with our team. We'll be in touch within 24 hours.
+Our team has it and will reply within 24 hours.
+
+### What happens next
+
+- 1 Send your request It takes under a minute.
+
+- 2 We reply within 24 hours A specialist reviews your volumes and systems.
+
+- 3 Get your quote A per-FTE quote and sample specialist profiles.
+
+### Prefer to contact us directly?
+support@arcturusridge.com care@arcturusridge.com +91 78068 94099
 
 ---
 

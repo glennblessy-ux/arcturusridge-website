@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const out = process.argv[2] || '../assets/stage', tidy = process.argv[3] === 'tidy';
 const only = process.argv[4]?.split(',');
-const SIZE = { pile: [1400, 1080], match: [1400, 1160], level: [1400, 1160], claims: [1400, 1160], ridge: [2800, 560], books: [1400, 1160], mail: [1200, 800], file: [1400, 1160] };
+const SIZE = { pile: [1400, 1080], match: [1400, 1160], level: [1400, 1160], claims: [1400, 1160], ridge: [2800, 560], books: [1400, 1160], mail: [1200, 1000], file: [1400, 1160] };
 mkdirSync(out, { recursive: true });
 const b = await chromium.launch(), p = await b.newPage();
 p.on('console', (m) => m.type() === 'error' && console.log(m.text())); p.on('pageerror', (e) => console.log(e.message));

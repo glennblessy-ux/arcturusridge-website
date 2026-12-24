@@ -39,13 +39,21 @@ function mount(el) {
   function goal() {
     if (tidy) return 1;
     if (hero) return clamp((scrollY - innerHeight * 0.06) / (innerHeight * 0.5));
-    // the envelope closes as the form is filled in; everything else settles once, when it is first seen
-    if (form) return form.parentElement.classList.contains('sent') ? 1 : ['fullname', 'email', 'message'].filter((n) => form.elements.namedItem(n).value.trim()).length / 3;
     if (!arrived && el.getBoundingClientRect().top < innerHeight * 0.8) arrived = true;
     return arrived ? 1 : 0;
   }
+  /* Contact: which parts of the form are ready, and whether it has been sent */
+  const done = [0, 0, 0], val = (n) => form.elements.namedItem(n).value.trim();
+  function formStep(dt) {
+    const sent = form.parentElement.classList.contains('sent');
+    const want = [val('fullname'), /^\S+@\S+\.\S+$/.test(val('email')), val('volume') || val('erp') || val('billing') || val('message')].map((v) => (v || sent ? 1 : 0));
+    const g = sent ? 1 : (want[0] + want[1] + want[2]) * 0.2, d = g - order, v = order > 0.6 || g > 0.6 ? 0.3 : 0.5;
+    order += Math.sign(d) * Math.min(Math.abs(d), v * dt); let busy = Math.abs(d);
+    want.forEach((w, i) => { const e = w - done[i]; done[i] = Math.abs(e) < 0.004 ? w : done[i] + e * (1 - Math.exp(-dt * 12)); busy += Math.abs(w - done[i]); });
+    def.pose(order, done); return busy;
+  }
   function step(dt) {
-    let busy = 0; const g = goal();
+    let busy = 0; const g = form ? order : goal(); if (form) busy += formStep(dt);
     order += (g - order) * (1 - Math.exp(-dt * (hero ? 5 : 2.4))); busy += Math.abs(g - order);
     mouse.on += (mouse.want - mouse.on) * (1 - Math.exp(-dt * 6)); mouse.tx += (mouse.x * mouse.want - mouse.tx) * (1 - Math.exp(-dt * 4)); mouse.ty += (mouse.y * mouse.want - mouse.ty) * (1 - Math.exp(-dt * 4));
     busy += Math.abs(mouse.want - mouse.on) + Math.abs(mouse.x * mouse.want - mouse.tx) + Math.abs(mouse.y * mouse.want - mouse.ty);
@@ -99,7 +107,7 @@ function mount(el) {
 /* used by posters.mjs to save the still pictures */
 function still(kind, w, h, tidy) {
   const c = document.createElement('canvas'), b = build(kind, c, false); size(b, w, h, 1); b.cam.zoom = 1; b.cam.updateProjectionMatrix();
-  if (tidy) b.items.forEach((i) => { i.o.position.copy(i.tp); i.o.quaternion.copy(i.tq); });
+  if (b.def.pose) b.def.pose(0, [0, 0, 0]); else if (tidy) b.items.forEach((i) => { i.o.position.copy(i.tp); i.o.quaternion.copy(i.tq); });
   b.r.render(b.scene, b.cam); return c.toDataURL('image/png');
 }
 const ready = document.fonts ? Promise.all([500, 600, 700].map((w) => document.fonts.load(`${w} 40px Montserrat`))) : Promise.resolve();

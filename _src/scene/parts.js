@@ -7,6 +7,8 @@ export const mats = {
   gold: new T.MeshPhysicalMaterial({ color: '#eebb4d', emissive: '#6b4708', emissiveIntensity: 0.45, metalness: 0.92, roughness: 0.24, clearcoat: 0.4, clearcoatRoughness: 0.2 }),
   goldFlat: new T.MeshPhysicalMaterial({ color: '#f4c65c', emissive: '#b07a1c', emissiveIntensity: 0.55, metalness: 0.9, roughness: 0.3, flatShading: true }),
   navy: new T.MeshPhysicalMaterial({ color: '#143059', roughness: 0.34, clearcoat: 1, clearcoatRoughness: 0.18 }),
+  flap: new T.MeshPhysicalMaterial({ color: '#214577', roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.3 }),
+  inside: new T.MeshPhysicalMaterial({ color: '#2a4a7c', roughness: 0.6 }),
   stone: new T.MeshPhysicalMaterial({ color: '#efe9da', roughness: 0.7 }),
 };
 
@@ -83,6 +85,27 @@ export function doc(kind, w = 1.7) {
   const f = new T.Mesh(new T.PlaneGeometry(w - 0.06, h - 0.06), docFace(kind)); f.position.z = 0.0365;
   body.castShadow = body.receiveShadow = f.receiveShadow = true; g.add(body, f);
   return g;
+}
+/* the request letter on the Contact page */
+export function letterCard(w, h) {
+  const g = new T.Group(), body = new T.Mesh(slab(w, h, 0.06, 0.09), mats.paper);
+  const f = new T.Mesh(new T.PlaneGeometry(w - 0.06, h - 0.06), face(1032, 807, (x) => {
+    x.fillStyle = NAVY; x.fillRect(90, 78, 60, 60);
+    x.fillStyle = '#fff'; x.beginPath(); [[120, 87], [126.5, 101.5], [141, 108], [126.5, 114.5], [120, 129], [113.5, 114.5], [99, 108], [113.5, 101.5]].forEach(([a, b], i) => x[i ? 'lineTo' : 'moveTo'](a, b)); x.fill();
+    word(x, 'Audit request', 178, 130, font(700, 62), NAVY);
+    x.fillStyle = '#e3e6ea'; x.fillRect(90, 184, 852, 3);
+    // rows sit where the ticks land: 300 px to one unit
+    ['Name', 'Work email', 'Your work'].forEach((t, i) => {
+      const y = 403.5 - (0.46 - i * 0.35) * 300; x.strokeStyle = '#aab4c2'; x.lineWidth = 5; x.beginPath(); x.arc(207, y, 35, 0, Math.PI * 2); x.stroke();
+      word(x, t, 274, y + 15, font(600, 44), INK); bar(x, 580, y - 8, [310, 362, 260][i], 16, LINE);
+    });
+  }));
+  f.position.z = 0.0315; body.castShadow = body.receiveShadow = f.receiveShadow = true; g.add(body, f); return g;
+}
+export function tick(r) {
+  const g = new T.Group(), c = new T.Mesh(new T.CylinderGeometry(r, r, 0.03, 40), mats.gold), t = new T.Shape(); c.rotation.x = Math.PI / 2;
+  [[-0.5, 0.02], [-0.34, 0.18], [-0.12, -0.04], [0.34, 0.42], [0.5, 0.26], [-0.12, -0.36]].forEach(([x, y], i) => t[i ? 'lineTo' : 'moveTo'](x * r, y * r));
+  const m = new T.Mesh(new T.ShapeGeometry(t), mats.navy); m.position.z = 0.018; g.add(c, m); return g;
 }
 export function label(text, sub, w, h, color) {
   const m = new T.Mesh(new T.PlaneGeometry(w, h), face(Math.round(w * 300), Math.round(h * 300), (x, W, H) => {

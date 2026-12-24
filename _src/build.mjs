@@ -16,7 +16,7 @@ const bundle = (dir, ext) => readdirSync(join(SRC, dir)).filter((f) => f.endsWit
 
 /* ---------- 3D stages ----------
    <!--stage:kind tone|description--> becomes a still picture that scene.js later brings to life */
-const STAGE = { pile: [1400, 1080, 0.98], match: [1400, 1160, 1.2], level: [1400, 1160, 1.2], claims: [1400, 1160, 1.2], ridge: [2800, 560, 1.5], books: [1400, 1160, 1.2], mail: [1200, 800, 1.35], file: [1400, 1160, 1.2] };
+const STAGE = { pile: [1400, 1080, 0.98], match: [1400, 1160, 1.2], level: [1400, 1160, 1.2], claims: [1400, 1160, 1.2], ridge: [2800, 560, 1.5], books: [1400, 1160, 1.2], mail: [1200, 1000, 1], file: [1400, 1160, 1.2] };
 const stage = (kind, tone, alt) => {
   const [w, h, fit] = STAGE[kind], f = (n) => `/assets/stage/${kind}${n}.webp`, order = { hero: 'hero', form: 'form' }[tone], top = tone !== 'form', set = (n) => `${f(n + '-s')} ${w / 2}w, ${f(n)} ${w}w`;
   const sizes = tone === 'land' ? '(max-width: 760px) 300vw, 2100px' : tone === 'form' ? '(max-width: 900px) 100vw, 560px' : '(max-width: 1000px) 120vw, 900px';

@@ -1,6 +1,6 @@
 /* What each stage shows. Every item has a loose place and a tidy place; the engine moves between them.
    [object, loose position, loose rotation, tidy position, tidy rotation] */
-import { T, mats, doc, star, seal, cross, slab, coinGeo, label } from './parts.js';
+import { T, mats, doc, star, seal, cross, slab, coinGeo, label, letterCard, tick } from './parts.js';
 
 const kinds = {
   /* Home: a loose pile of paperwork that settles into one clean stack */
@@ -82,15 +82,25 @@ const kinds = {
     items.push([star(0.72), [2.5, 2.6, 0.9], [0.1, -0.5, 0.05], [1.7, 2.35, 0.9], [0, -0.2, 0]]);
     return { fit: 1.2, scale: 0.88, items, still: true, tilt: 0.2, turn: -0.12, floor: -2.08, light: true };
   },
-  /* Contact: the request slips into its envelope as the form is filled in */
+  /* Contact: a request letter in an open envelope. Each part of the form ticks a line on the letter;
+     sending it drops the letter in, folds the flap down and seals it with the star. */
   mail() {
-    const W = 4.6, H = 2.9, back = new T.Mesh(slab(W, H, 0.08, 0.12), mats.navy), front = new T.Group(), tri = new T.Shape();
-    tri.moveTo(-W / 2 + 0.04, H / 2 - 0.35); tri.lineTo(0, -0.25); tri.lineTo(W / 2 - 0.04, H / 2 - 0.35); tri.lineTo(W / 2 - 0.04, -H / 2 + 0.04); tri.lineTo(-W / 2 + 0.04, -H / 2 + 0.04); tri.closePath();
-    const f = new T.Mesh(new T.ExtrudeGeometry(tri, { depth: 0.05, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 3 }), mats.navy); f.castShadow = f.receiveShadow = back.receiveShadow = back.castShadow = true;
-    front.add(f);
-    // one assembly: the envelope never moves, and the letter only slides up and down between its two layers
-    const flat = [0, 0, 0], y = -0.6;
-    return { fit: 1.35, scale: 0.98, light: true, still: true, wall: -0.16, tilt: -0.07, turn: -0.2, items: [[back, [0, y, 0], flat, [0, y, 0], flat, 2], [doc('inv', 3.1), [0, 1.05, 0.2], flat, [0, 0.25, 0.2], flat], [front, [0, y, 0.38], flat, [0, y, 0.38], flat, 2], [star(0.62), [2.75, 1.5, 0.5], [0, -0.3, 0], [0, y - 0.25, 0.75], flat]] };
+    const W = 4.7, H = 2.95, F = 1.9, put = (m, ...p) => { m.position.set(...p); m.castShadow = m.receiveShadow = true; return m; };
+    const ext = (pts, d) => { const s = new T.Shape(); pts.forEach(([x, y], i) => s[i ? 'lineTo' : 'moveTo'](x, y)); s.closePath(); return new T.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.015, bevelSegments: 3 }); };
+    const e = W / 2 - 0.03, all = new T.Group(), back = put(new T.Mesh(slab(W, H, 0.06, 0.1), mats.inside), 0, 0, 0);
+    const front = put(new T.Mesh(ext([[-e, H / 2 - 0.05], [0, -0.3], [e, H / 2 - 0.05], [e, -H / 2 + 0.03], [-e, -H / 2 + 0.03]], 0.03), mats.navy), 0, 0, 0.3);
+    const flap = new T.Group(); flap.position.y = H / 2 - 0.03; flap.add(put(new T.Mesh(ext([[-e, 0], [e, 0], [0.16, -F + 0.07], [0, -F], [-0.16, -F + 0.07]], 0.02), mats.flap), 0, 0, 0));
+    const letter = letterCard(3.5, 2.75), ticks = [0, 1, 2].map((i) => { const t = tick(0.135); t.position.set(-1.03, 0.46 - i * 0.35, 0.045); letter.add(t); return t; });
+    const s = star(0.66); all.add(back, letter, front, flap, s); 
+    const E = (a, b, t) => { const v = Math.min(1, Math.max(0, (t - a) / (b - a))); return v * v * (3 - 2 * v); };
+    return { fit: 1, scale: 1.14, light: true, still: true, wall: -0.12, tilt: -0.05, turn: -0.16, items: [[all, [0, -0.88, 0], [0, 0, 0], [0, -0.88, 0], [0, 0, 0], 2]],
+      pose(t, done) {
+        const drop = E(0.6, 0.78, t), shut = E(0.76, 0.93, t), land = E(0.9, 1, t);
+        letter.position.set(0, 1.02 - Math.min(1, t / 0.6) * 0.06 - drop * 1, 0.17);
+        flap.rotation.x = -Math.PI * (1 - shut); flap.position.z = 0.09 + shut * 0.29;
+        s.visible = land > 0; s.position.set(0, H / 2 - F + 0.1, 0.5 + (1 - land) * 2.4); s.scale.setScalar(0.4 + land * 0.6); s.rotation.z = (1 - land) * 1.2;
+        ticks.forEach((m, i) => { m.visible = done[i] > 0.02; m.scale.setScalar(Math.max(0.01, done[i])); });
+      } };
   },
 };
 /* Page not found: the same pile, lit for a white page */
