@@ -12,12 +12,12 @@ function build(kind, canvas, small) {
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(FOV, 1, 1, 60), root = new T.Group(); cam.position.z = DIST;
   scene.environment = studio(r, def.light); scene.environmentIntensity = def.light ? 0.85 : def.calm ? 0.45 : 0.85; scene.add(root);
   const sun = new T.DirectionalLight(def.light ? '#ffffff' : '#fffaf0', def.light ? 2.1 : 2.5); sun.position.set(def.sunX || -4, 8, 9); sun.castShadow = true;
-  Object.assign(sun.shadow.camera, def.calm || !def.light ? { left: -9, right: 9, top: 7, bottom: -7 } : { left: -7, right: 7, top: 6, bottom: -6 }, { near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = def.light ? 10 : 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
+  Object.assign(sun.shadow.camera, def.span ? { left: -def.span, right: def.span, top: def.span, bottom: -def.span } : def.calm || !def.light ? { left: -9, right: 9, top: 7, bottom: -7 } : { left: -7, right: 7, top: 6, bottom: -6 }, { near: 1, far: 30 }); sun.shadow.mapSize.setScalar(small ? 1024 : 2048); sun.shadow.radius = def.light ? 10 : 5; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02;
   scene.add(sun);
   root.rotation.set(def.tilt || 0, def.turn || 0, 0); root.position.y = def.up || 0; root.scale.setScalar(def.scale || 1);
   if (def.floor !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: 0.17 })); f.rotation.x = -Math.PI / 2; f.position.y = def.floor; f.receiveShadow = true; root.add(f); }
   // paper lies just above the page, so its shadow falls on the page itself
-  if (def.wall !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: 0.16 })); f.position.z = def.wall; f.receiveShadow = true; root.add(f); }
+  if (def.wall !== undefined) { const f = new T.Mesh(new T.PlaneGeometry(60, 30), new T.ShadowMaterial({ color: '#0b1f3a', opacity: def.shade || 0.16 })); f.position.z = def.wall; f.receiveShadow = true; root.add(f); }
   const E = new T.Euler(), Q = (a) => new T.Quaternion().setFromEuler(E.set(...a));
   const items = def.items.map(([o, lp, lr, tp, tr, mode], i) => {
     root.add(o); o.position.set(...lp); o.quaternion.copy(Q(lr));
@@ -33,7 +33,7 @@ function mount(el) {
   const canvas = document.createElement('canvas'), small = innerWidth < 800; canvas.setAttribute('aria-hidden', 'true');
   let b; try { b = build(el.dataset.stage, canvas, small); } catch (e) { return; }
   const { def, items, root } = b, mode = el.dataset.order, hero = mode === 'hero', form = mode === 'form' && document.getElementById('form'), btn = el.parentElement.querySelector('[data-tidy]'), pause = el.parentElement.querySelector('[data-stage-pause]');
-  let dpr = Math.min(small ? 1.5 : 1.75, devicePixelRatio || 1), seen = false, raf = 0, last = 0, time = 0, order = 0, tidy = false, halted = false, slow = 0, frames = 0, first = true, arrived = false;
+  let dpr = b.def.sharp ? Math.max(1.5, Math.min(2, devicePixelRatio || 1)) : Math.min(small ? 1.5 : 1.75, devicePixelRatio || 1), seen = false, raf = 0, last = 0, time = 0, order = 0, tidy = false, halted = false, slow = 0, frames = 0, first = true, arrived = false;
   const mouse = { x: 0, y: 0, on: 0, want: 0, tx: 0, ty: 0 }, tgt = new T.Vector3(), q = new T.Quaternion(), q2 = new T.Quaternion(), eu = new T.Euler();
   const fit = () => { const w = el.clientWidth, h = el.clientHeight; if (w && h) { size(b, w, h, dpr); wake(); } };
   function goal() {
@@ -43,14 +43,16 @@ function mount(el) {
     return arrived ? 1 : 0;
   }
   /* Contact: which parts of the form are ready, and whether it has been sent */
-  const done = [0, 0, 0], val = (n) => form.elements.namedItem(n).value.trim();
+  const done = [0, 0, 0], on = [0, 0, 0], AT = { fullname: 0, email: 1, volume: 2, erp: 2, billing: 2, message: 2 }, val = (n) => form.elements.namedItem(n).value.trim();
   function formStep(dt) {
     const sent = form.parentElement.classList.contains('sent');
     const want = [val('fullname'), /^\S+@\S+\.\S+$/.test(val('email')), val('volume') || val('erp') || val('billing') || val('message')].map((v) => (v || sent ? 1 : 0));
     const g = sent ? 1 : (want[0] + want[1] + want[2]) * 0.2, d = g - order, v = order > 0.6 || g > 0.6 ? 0.3 : 0.5;
     order += Math.sign(d) * Math.min(Math.abs(d), v * dt); let busy = Math.abs(d);
     want.forEach((w, i) => { const e = w - done[i]; done[i] = Math.abs(e) < 0.004 ? w : done[i] + e * (1 - Math.exp(-dt * 12)); busy += Math.abs(w - done[i]); });
-    def.pose(order, done); return busy;
+    const at = !sent && form.contains(document.activeElement) ? AT[document.activeElement.name] : undefined;
+    on.forEach((v, i) => { const e = (i === at && !want[i] ? 1 : 0) - v; on[i] = Math.abs(e) < 0.004 ? v + e : v + e * (1 - Math.exp(-dt * 11)); busy += Math.abs(e); });
+    def.pose(order, done, on); return busy;
   }
   function step(dt) {
     let busy = 0; const g = form ? order : goal(); if (form) busy += formStep(dt);
@@ -86,7 +88,7 @@ function mount(el) {
     b.r.render(b.scene, b.cam);
     if (first) { first = false; el.classList.add('live'); if (btn) btn.hidden = false; if (pause) pause.hidden = false; }
     // step the detail down on machines that struggle
-    if (gap < 400 && ++frames > 8) { slow += gap > 34 ? 1 : -0.5; if (slow < 0) slow = 0; if (slow > 24) { slow = 0; if (dpr > 1) { dpr = 1; size(b, el.clientWidth, el.clientHeight, dpr); } else if (b.r.shadowMap.autoUpdate) { b.r.shadowMap.autoUpdate = false; } } }
+    if (gap < 400 && ++frames > 8) { slow += gap > 34 ? 1 : -0.5; if (slow < 0) slow = 0; if (slow > 24) { slow = 0; if (dpr > 1) { dpr = 1; size(b, el.clientWidth, el.clientHeight, dpr); } else if (!b.def.pose && b.r.shadowMap.autoUpdate) { b.r.shadowMap.autoUpdate = false; } } }
     if (more) raf = requestAnimationFrame(loop); else last = 0;
   }
   function wake() { if (!raf && seen) raf = requestAnimationFrame(loop); }
@@ -100,7 +102,7 @@ function mount(el) {
   ['pointerleave', 'pointercancel'].forEach((n) => area.addEventListener(n, () => { mouse.want = 0; wake(); }));
   if (btn) btn.addEventListener('click', () => { tidy = !tidy; btn.setAttribute('aria-pressed', String(tidy)); btn.querySelector('span').textContent = tidy ? 'Spread it out' : 'Tidy the pile'; wake(); });
   if (pause) pause.addEventListener('click', () => { halted = pause.getAttribute('aria-pressed') === 'true'; wake(); });
-  if (form) { ['input', 'change'].forEach((n) => form.addEventListener(n, wake)); new MutationObserver(wake).observe(form.parentElement, { attributes: true }); }
+  if (form) { ['input', 'change', 'focusin', 'focusout'].forEach((n) => form.addEventListener(n, wake)); new MutationObserver(wake).observe(form.parentElement, { attributes: true }); }
   fit();
 }
 

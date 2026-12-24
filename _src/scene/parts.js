@@ -7,8 +7,6 @@ export const mats = {
   gold: new T.MeshPhysicalMaterial({ color: '#eebb4d', emissive: '#6b4708', emissiveIntensity: 0.45, metalness: 0.92, roughness: 0.24, clearcoat: 0.4, clearcoatRoughness: 0.2 }),
   goldFlat: new T.MeshPhysicalMaterial({ color: '#f4c65c', emissive: '#b07a1c', emissiveIntensity: 0.55, metalness: 0.9, roughness: 0.3, flatShading: true }),
   navy: new T.MeshPhysicalMaterial({ color: '#143059', roughness: 0.34, clearcoat: 1, clearcoatRoughness: 0.18 }),
-  flap: new T.MeshPhysicalMaterial({ color: '#214577', roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.3 }),
-  inside: new T.MeshPhysicalMaterial({ color: '#2a4a7c', roughness: 0.6 }),
   stone: new T.MeshPhysicalMaterial({ color: '#efe9da', roughness: 0.7 }),
 };
 
@@ -86,21 +84,56 @@ export function doc(kind, w = 1.7) {
   body.castShadow = body.receiveShadow = f.receiveShadow = true; g.add(body, f);
   return g;
 }
+/* ---------- stationery for the Contact page ---------- */
+/* a flat shape with rounded corners: each point is [x, y, radius] */
+export function softShape(pts) {
+  const s = new T.Shape(), n = pts.length;
+  pts.forEach((p, i) => {
+    const a = pts[(i + n - 1) % n], b = pts[(i + 1) % n], r = p[2] || 0.001, to = (q) => { const l = Math.hypot(q[0] - p[0], q[1] - p[1]); return [p[0] + ((q[0] - p[0]) / l) * r, p[1] + ((q[1] - p[1]) / l) * r]; };
+    s[i ? 'lineTo' : 'moveTo'](...to(a)); s.quadraticCurveTo(p[0], p[1], ...to(b));
+  });
+  s.closePath(); return s;
+}
+function plain(w, h, draw, repeat) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new T.CanvasTexture(c); t.anisotropy = 8; if (repeat) { t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(repeat, repeat); } return t;
+}
+/* a wide, soft shadow painted once, so the envelope rests on the page */
+export function softShadow(w, h) {
+  const t = plain(512, 384, (x) => { x.filter = 'blur(34px)'; x.fillStyle = 'rgba(11,31,58,.5)'; x.beginPath(); x.roundRect(92, 84, 328, 216, 20); x.fill(); });
+  const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false })); m.renderOrder = -1; return m;
+}
+export function stationery() {
+  // fine paper grain, and a lining printed with the four-point star
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const grain = plain(256, 256, (x) => { const d = x.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = 118 + rnd() * 40; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); }, 0.9);
+  const print = plain(256, 256, (x) => {
+    x.fillStyle = '#b9954a'; x.fillRect(0, 0, 256, 256); x.fillStyle = '#dcc083';
+    [[64, 64], [192, 192]].forEach(([a, b]) => { x.beginPath(); for (let k = 0; k < 8; k++) { const r = k % 2 ? 8 : k % 4 ? 24 : 38, g = (k * Math.PI) / 4 - Math.PI / 2; x[k ? 'lineTo' : 'moveTo'](a + Math.cos(g) * r, b + Math.sin(g) * r); } x.fill(); });
+    [[192, 64], [64, 192]].forEach(([a, b]) => { x.beginPath(); x.arc(a, b, 5, 0, 7); x.fill(); });
+  }, 2.6); print.colorSpace = T.SRGBColorSpace;
+  const card = (color) => new T.MeshPhysicalMaterial({ color, roughness: 0.78, bumpMap: grain, bumpScale: 0.35, sheen: 0.25, sheenRoughness: 0.6, sheenColor: '#7d9ccb', polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+  const lining = new T.MeshPhysicalMaterial({ map: print, roughness: 0.5, metalness: 0.15 }), lid = lining.clone(); lid.side = T.BackSide;
+  return { navy: card('#10294c'), side: card('#0c213f'), flap: card('#153259'), under: new T.MeshPhysicalMaterial({ color: '#efe8d8', roughness: 0.8, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }), lining, lid, ink: new T.MeshBasicMaterial({ color: NAVY }), ring: new T.MeshPhysicalMaterial({ color: GOLD, metalness: 0.5, roughness: 0.35 }) };
+}
+
 /* the request letter on the Contact page */
 export function letterCard(w, h) {
-  const g = new T.Group(), body = new T.Mesh(slab(w, h, 0.06, 0.09), mats.paper);
+  const g = new T.Group(), body = new T.Mesh(slab(w, h, 0.06, 0.09), mats.paper.clone());
+  // keeps the thin edge of the sheet from showing through the pocket
+  Object.assign(body.material, { polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
   const f = new T.Mesh(new T.PlaneGeometry(w - 0.06, h - 0.06), face(1032, 807, (x) => {
     x.fillStyle = NAVY; x.fillRect(90, 78, 60, 60);
     x.fillStyle = '#fff'; x.beginPath(); [[120, 87], [126.5, 101.5], [141, 108], [126.5, 114.5], [120, 129], [113.5, 114.5], [99, 108], [113.5, 101.5]].forEach(([a, b], i) => x[i ? 'lineTo' : 'moveTo'](a, b)); x.fill();
     word(x, 'Audit request', 178, 130, font(700, 62), NAVY);
-    x.fillStyle = '#e3e6ea'; x.fillRect(90, 184, 852, 3);
+    x.fillStyle = '#e3e6ea'; x.fillRect(90, 184, 852, 3); x.fillStyle = GOLD; x.fillRect(90, 182, 150, 7);
     // rows sit where the ticks land: 300 px to one unit
     ['Name', 'Work email', 'Your work'].forEach((t, i) => {
       const y = 403.5 - (0.46 - i * 0.35) * 300; x.strokeStyle = '#aab4c2'; x.lineWidth = 5; x.beginPath(); x.arc(207, y, 35, 0, Math.PI * 2); x.stroke();
       word(x, t, 274, y + 15, font(600, 44), INK); bar(x, 580, y - 8, [310, 362, 260][i], 16, LINE);
     });
   }));
-  f.position.z = 0.0315; body.castShadow = body.receiveShadow = f.receiveShadow = true; g.add(body, f); return g;
+  f.material.polygonOffset = false; f.position.z = 0.0325; body.castShadow = body.receiveShadow = f.receiveShadow = true; g.add(body, f); return g;
 }
 export function tick(r) {
   const g = new T.Group(), c = new T.Mesh(new T.CylinderGeometry(r, r, 0.03, 40), mats.gold), t = new T.Shape(); c.rotation.x = Math.PI / 2;

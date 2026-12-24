@@ -1,6 +1,6 @@
 /* What each stage shows. Every item has a loose place and a tidy place; the engine moves between them.
    [object, loose position, loose rotation, tidy position, tidy rotation] */
-import { T, mats, doc, star, seal, cross, slab, coinGeo, label, letterCard, tick } from './parts.js';
+import { T, mats, doc, star, seal, cross, slab, coinGeo, label, letterCard, tick, rounded, softShape, softShadow, stationery } from './parts.js';
 
 const kinds = {
   /* Home: a loose pile of paperwork that settles into one clean stack */
@@ -85,21 +85,37 @@ const kinds = {
   /* Contact: a request letter in an open envelope. Each part of the form ticks a line on the letter;
      sending it drops the letter in, folds the flap down and seals it with the star. */
   mail() {
-    const W = 4.7, H = 2.95, F = 1.9, put = (m, ...p) => { m.position.set(...p); m.castShadow = m.receiveShadow = true; return m; };
-    const ext = (pts, d) => { const s = new T.Shape(); pts.forEach(([x, y], i) => s[i ? 'lineTo' : 'moveTo'](x, y)); s.closePath(); return new T.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.015, bevelSegments: 3 }); };
-    const e = W / 2 - 0.03, all = new T.Group(), back = put(new T.Mesh(slab(W, H, 0.06, 0.1), mats.inside), 0, 0, 0);
-    const front = put(new T.Mesh(ext([[-e, H / 2 - 0.05], [0, -0.3], [e, H / 2 - 0.05], [e, -H / 2 + 0.03], [-e, -H / 2 + 0.03]], 0.03), mats.navy), 0, 0, 0.3);
-    const flap = new T.Group(); flap.position.y = H / 2 - 0.03; flap.add(put(new T.Mesh(ext([[-e, 0], [e, 0], [0.16, -F + 0.07], [0, -F], [-0.16, -F + 0.07]], 0.02), mats.flap), 0, 0, 0));
-    const letter = letterCard(3.5, 2.75), ticks = [0, 1, 2].map((i) => { const t = tick(0.135); t.position.set(-1.03, 0.46 - i * 0.35, 0.045); letter.add(t); return t; });
-    const s = star(0.66); all.add(back, letter, front, flap, s); 
+    const W = 4.7, H = 2.95, F = 1.95, e = W / 2, h = H / 2, put = (m, z, ...kids) => { m.position.z = z; m.castShadow = m.receiveShadow = true; if (kids.length) m.add(...kids); return m; };
+    const M = stationery(), sheet = (pts, d, mat, bevel = 0.015) => new T.Mesh(new T.ExtrudeGeometry(softShape(pts), { depth: d, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 4, curveSegments: 14 }), mat);
+    const lining = (pts, z) => { const m = new T.Mesh(new T.ShapeGeometry(softShape(pts), 14), M.lining); m.position.z = z; m.receiveShadow = true; return m; };
+    const all = new T.Group();
+    // back, with the lining showing above the pocket
+    const back = put(sheet([[-e, h, 0.03], [e, h, 0.03], [e, -h, 0.03], [-e, -h, 0.03]], 0.02, M.navy), 0, lining([[-e + 0.09, h - 0.02], [e - 0.09, h - 0.02], [e - 0.09, -0.4], [-e + 0.09, -0.4]], 0.04));
+    // the pocket is folded from two sides and a bottom, like a real envelope
+    const side = (s) => put(sheet([[s * e, h - 0.05, 0.05], [s * -0.12, -0.42, 0.12], [s * e, -h, 0.03]], 0.012, M.side), 0.205);
+    const base = put(sheet([[-e, -h, 0.03], [0, -0.3, 0.2], [e, -h, 0.03]], 0.012, M.navy), 0.24);
+    const flap = new T.Group(); flap.position.y = h - 0.01;
+    const lid = lining([[-e + 0.2, -0.07], [e - 0.2, -0.07], [0, -F + 0.13, 0.2]], -0.022); lid.material = M.lid;
+    flap.add(put(sheet([[-e - 0.05, 0, 0.04], [e + 0.04, 0, 0.04], [0, -F, 0.26]], 0.012, M.flap), 0), lid);
+    // the letter, with a second sheet behind it
+    const letter = letterCard(3.5, 2.75), under = put(new T.Mesh(slab(3.46, 2.7, 0.03, 0.08, 0.01), M.under), -0.06); under.rotation.z = -0.022; under.position.y = 0.03; letter.add(under);
+    const Y = (i) => 0.46 - i * 0.35, ticks = [], lines = [], rings = [];
+    [1.033, 1.2, 0.867].forEach((w, i) => {
+      const t = tick(0.135), l = new T.Mesh(new T.ShapeGeometry(rounded(w, 0.056, 0.027), 8).translate(w / 2, 0, 0), M.ink), r = new T.Mesh(new T.TorusGeometry(0.165, 0.012, 10, 48), M.ring);
+      t.position.set(-1.03, Y(i), 0.045); l.position.set(0.213, Y(i), 0.036); r.position.set(-1.03, Y(i), 0.04); letter.add(t, l, r); ticks.push(t); lines.push(l); rings.push(r);
+    });
+    const glow = softShadow(W * 1.4, H * 1.45); glow.position.set(0.14, -0.24, -0.1);
+    const s = star(0.66); all.add(glow, back, letter, side(-1), side(1), base, flap, s);
     const E = (a, b, t) => { const v = Math.min(1, Math.max(0, (t - a) / (b - a))); return v * v * (3 - 2 * v); };
-    return { fit: 1, scale: 1.14, light: true, still: true, wall: -0.12, tilt: -0.05, turn: -0.16, items: [[all, [0, -0.88, 0], [0, 0, 0], [0, -0.88, 0], [0, 0, 0], 2]],
-      pose(t, done) {
+    return { fit: 1, scale: 1.14, light: true, still: true, span: 4.6, wall: -0.12, shade: 0.065, sharp: true, tilt: -0.05, turn: -0.1, items: [[all, [0, -0.76, 0], [0, 0, 0], [0, -0.76, 0], [0, 0, 0], 2]],
+      pose(t, done, on = [0, 0, 0]) {
         const drop = E(0.6, 0.78, t), shut = E(0.76, 0.93, t), land = E(0.9, 1, t);
-        letter.position.set(0, 1.02 - Math.min(1, t / 0.6) * 0.06 - drop * 1, 0.17);
-        flap.rotation.x = -Math.PI * (1 - shut); flap.position.z = 0.09 + shut * 0.29;
-        s.visible = land > 0; s.position.set(0, H / 2 - F + 0.1, 0.5 + (1 - land) * 2.4); s.scale.setScalar(0.4 + land * 0.6); s.rotation.z = (1 - land) * 1.2;
-        ticks.forEach((m, i) => { m.visible = done[i] > 0.02; m.scale.setScalar(Math.max(0.01, done[i])); });
+        letter.position.set(0, 1.02 - Math.min(1, t / 0.6) * 0.06 - drop * 1, 0.115);
+        flap.rotation.x = -Math.PI * (1 - shut); flap.position.z = 0.07 + shut * 0.23;
+        s.visible = land > 0; s.position.set(0, h - F + 0.2, 0.42 + (1 - land) * 2.4); s.scale.setScalar(0.4 + land * 0.6); s.rotation.z = (1 - land) * 1.2;
+        ticks.forEach((m, i) => { const d = done[i]; m.visible = d > 0.02; m.scale.setScalar(Math.max(0.01, d + Math.sin(d * Math.PI) * 0.18)); lines[i].visible = d > 0.02; lines[i].scale.x = Math.max(0.01, d); });
+        // a gold ring marks the line being filled in
+        rings.forEach((m, i) => { m.visible = on[i] > 0.02; m.scale.setScalar(1.35 - on[i] * 0.35); });
       } };
   },
 };
