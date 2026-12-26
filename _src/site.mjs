@@ -1,5 +1,5 @@
 export const ORIGIN = 'https://arcturusridge.com';
-export const UPDATED = '2026-12-24';
+export const UPDATED = '2026-12-26';
 
 // nav: which top-level menu item is highlighted.
 // onpage: [section id, label] pairs for the sticky "On this page" bar.
@@ -11,6 +11,9 @@ export const PAGES = [
     title: 'How outsourced accounts payable works | ArcturusRidge',
     desc: 'How our AP team processes every invoice: capture, coding, tax checks, 2-way and 3-way matching, vendor master controls, documented SOPs and a 4-step transition.',
     onpage: [['stages', '4 stages'], ['ai-and-specialists', 'AI + specialists'], ['coverage', 'What we cover'], ['vendor-master', 'Vendor master'], ['risk-controls', 'Risk controls'], ['playbook', 'Playbook'], ['transition', 'Transition']] },
+  { slug: 'health-check', name: 'Health check', nav: 'how-it-works',
+    title: 'Free accounts payable & healthcare AR health check | ArcturusRidge',
+    desc: 'Eight questions, two minutes. See which payables or healthcare AR controls are missing in your process, and what to fix first.' },
   { slug: 'pricing', name: 'Pricing', nav: 'how-it-works',
     title: 'Accounts payable outsourcing pricing, per dedicated FTE | ArcturusRidge',
     desc: 'One flat monthly rate per dedicated AP specialist, with no per-invoice surcharges. Compare models, estimate your saving and see our SLA targets.',
@@ -28,11 +31,11 @@ export const PAGES = [
   { slug: 'about', name: 'About us', nav: 'about',
     title: 'About ArcturusRidge: an AP team built by AP practitioners',
     desc: 'Who we are, how we partner with finance teams, where our people have run accounts payable, and answers to the questions clients ask most.',
-    onpage: [['vision', 'Vision & mission'], ['partner', 'How we partner'], ['experience', 'Experience'], ['faq', 'FAQs'], ['talk', 'Contact']] },
+    onpage: [['vision', 'Vision & mission'], ['partner', 'How we partner'], ['experience', 'Experience'], ['faq', 'FAQs']] },
   { slug: 'learning', name: 'Learning', nav: 'about',
     title: 'Procure-to-pay explained step by step | ArcturusRidge',
-    desc: 'The procure-to-pay cycle in four modules: purchasing, vendor master, invoice processing, and payments with month-end close. Plus AP certificate courses.',
-    onpage: [['learn-procurement', 'Procurement'], ['learn-vendor', 'Vendor master'], ['learn-invoice', 'Invoices'], ['learn-payments', 'Payments & close'], ['certifications', 'Certifications']] },
+    desc: 'The procure-to-pay cycle in four modules: purchasing, vendor master, invoice processing, and payments with month-end close. Plus a glossary and AP certificate courses.',
+    onpage: [['learn-procurement', 'Procurement'], ['learn-vendor', 'Vendor master'], ['learn-invoice', 'Invoices'], ['learn-payments', 'Payments & close'], ['glossary', 'Glossary'], ['certifications', 'Certifications']] },
   { slug: 'contact', name: 'Contact', nav: 'about',
     title: 'Request a free AP or AR audit | ArcturusRidge',
     desc: 'Tell us your invoice or claim volume and the systems you use. We reply within 24 hours with a per-FTE quote and sample specialist profiles.' },

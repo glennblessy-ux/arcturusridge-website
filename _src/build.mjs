@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { transformSync, buildSync } from 'esbuild';
 import { ORIGIN, UPDATED, PAGES, ARTICLES } from './site.mjs';
+import { checkHtml } from './health-check.mjs';
+import { cover } from './covers.mjs';
 
 const SRC = dirname(fileURLToPath(import.meta.url));
 const PREVIEW = process.argv.includes('--preview');
@@ -32,6 +34,7 @@ const NEXT = {
   healthcare: ['/about/', 'About us', 'The people who will run your accounts.'],
   about: ['/learning/', 'Learning', 'Procure-to-pay in four modules.'],
   learning: ['/insights/', 'Insights', 'Practical guides for finance and billing teams.'],
+  'health-check': ['/pricing/', 'Pricing', 'One flat monthly rate per dedicated specialist.'],
   insights: ['/contact/', 'Contact', 'Request a free audit of your payables or AR.'],
 };
 const nextUp = (k) => (NEXT[k] ? `\n<a class="nextup" href="${NEXT[k][0]}"><span class="wrap"><span class="nx-l">Next</span><span class="nx-t">${NEXT[k][1]}</span><span class="nx-d">${NEXT[k][2]}</span><span class="nx-a" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>` : '');
@@ -40,7 +43,7 @@ const nextUp = (k) => (NEXT[k] ? `\n<a class="nextup" href="${NEXT[k][0]}"><span
 const onpage = (items) => `<nav class="onpage" aria-label="On this page"><div class="op-in"><span class="op-l">On this page</span><div class="op-s">${items.map(([id, l]) => `<a href="#${id}">${esc(l)}</a>`).join('')}</div></div></nav>`;
 
 function pageBody(p) {
-  let s = stages(read(`pages/${p.slug}.html`).trim());
+  let s = stages(read(`pages/${p.slug}.html`).trim()).replace('<!--health-check-->', checkHtml);
   if (p.onpage) {
     for (const [id] of p.onpage) if (!s.includes(`id="${id}"`)) throw new Error(`${p.slug}: no element with id ${id}`);
     const i = s.indexOf('</section>') + 10;
@@ -50,7 +53,7 @@ function pageBody(p) {
 }
 
 const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-const card = (a) => `<a class="card in-card" href="/insights/${a.slug}/"><span class="in-tag">${esc(a.tag)}</span><h3 class="h3">${esc(a.title)}</h3><p>${esc(a.desc)}</p><span class="in-rd">${a.mins} min read</span></a>`;
+const card = (a) => `<a class="card in-card" href="/insights/${a.slug}/">${cover(a.slug)}<span class="in-tag">${esc(a.tag)}</span><h3 class="h3">${esc(a.title)}</h3><p>${esc(a.desc)}</p><span class="in-rd">${a.mins} min read</span></a>`;
 const idify = (t) => t.replace(/<[^>]+>/g, '').replace(/&\w+;/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
 function articleBody(a, n) {
@@ -86,6 +89,7 @@ const docs = PAGES.map((p) => {
   if (p.slug === 'about') ld.push(FAQ);
   // question and answer details for search engines, read from the page itself
   if (p.faq) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [...read(`pages/${p.slug}.html`).matchAll(/<div class="qa"><button[^>]*>(.*?)<span.*?<p>(.*?)<\/p>/g)].map((m) => ({ '@type': 'Question', name: m[1], acceptedAnswer: { '@type': 'Answer', text: m[2] } })) });
+  if (p.slug === 'learning') ld.push({ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Procure-to-pay glossary', url: ORIGIN + path + '#glossary', hasDefinedTerm: [...read('pages/learning.html').matchAll(/<div><dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => ({ '@type': 'DefinedTerm', name: m[1], description: m[2] })) });
   if (p.service) ld.push({ '@context': 'https://schema.org', '@type': 'Service', name: p.service.name, serviceType: p.service.type, description: p.service.desc, url: ORIGIN + path, provider: orgRef, areaServed: ORG.areaServed });
   return { ...p, path, ld, key: p.slug, body: pageBody(p) };
 });
