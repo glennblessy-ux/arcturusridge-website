@@ -107,7 +107,7 @@
     body[$('#volL').textContent] = v('volume') || '-';
     if (s !== 'Healthcare AR') body.ERP = v('erp') || '-';
     if (s !== 'Accounts payable') body['Billing system'] = v('billing') || '-';
-    var est = AR.store.get('ar-estimate'); if (est) body['Calculator estimate'] = est;
+    var est = AR.store.get('ar-estimate'); if (est) body['From the website tools'] = est;
     body.Message = v('message') || '-';
     fetch('https://formsubmit.co/ajax/support@arcturusridge.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'fail'); }); })
