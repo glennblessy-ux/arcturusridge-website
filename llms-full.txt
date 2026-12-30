@@ -450,7 +450,7 @@ Yes Partly No, or not sure
 Duplicate check Compare supplier, amount, date and order as well as the invoice number before anything is posted.
 See a duplicate get stopped
 
-Is every purchase order invoice matched to the order and the goods receipt before it is booked? Without the receipt, you can pay for goods that never arrived.
+Is every invoice for goods matched to the order and the goods receipt before it is booked? Without the receipt, you can pay for goods that never arrived.
 Yes Partly No, or not sure
 3-way matching Match quantity and price to the order and the receipt, and hold anything outside your tolerance.
 3-way matching explained
@@ -1924,7 +1924,7 @@ Late payments Invoices sent to individuals and not to one shared inbox
 Start with three: cycle time, exception rate and on-time payment rate. They need no special software and will show you where to look next. Add the others once those definitions are settled. For the targets we work to, see our service levels .
 
 ### Want this handled for you?
-You get weekly throughput and ageing reports from a dedicated AP team that works inside their own ERP. Start with a free audit of your current process.
+You get weekly throughput and ageing reports from a dedicated AP team that works inside your own ERP. Start with a free audit of your current process.
 Request a free audit
 
 ### More insights
