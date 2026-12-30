@@ -9,6 +9,10 @@
     set: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} },
     del: function (k) { try { sessionStorage.removeItem(k); } catch (e) {} }
   };
+  /* sample documents show rupees in India and dollars everywhere else */
+  try { AR.inr = /Kolkata|Calcutta/.test(Intl.DateTimeFormat().resolvedOptions().timeZone); } catch (e) {}
+  AR.cash = function (t) { return AR.inr ? t : t.replace(/₹/g, '$'); };
+  if (!AR.inr) $$('[data-usd]').forEach(function (e) { e.textContent = e.dataset.usd; });
   var hasIO = 'IntersectionObserver' in window;
 
   /* reveal on scroll, count-up numbers */

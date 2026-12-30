@@ -6,6 +6,7 @@
   var ss={get:function(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
   /* knowledge: [pattern, answer, link, label] */
   var KB=[
+    [/(health ?check|self.?check|assess|leak|weak spot|where.*start)/,'Take the 2-minute health check. It lists what to fix first in your payables or healthcare AR.','/health-check/','Start the check'],
     [/(where.*(based|located|you|office|team)|location|offshore|india|time ?zone)/,'Our team is based in Tirunelveli, Tamil Nadu, India. Shifts are aligned to your hours: IST, GMT, EST or PST.','/about/','About us'],
     [/(hipaa|\bbaa\b|\bphi\b|patient (data|info))/,'We handle patient information only under a signed agreement, including a business associate agreement where HIPAA applies. We also agree with you which payers allow offshore work.','/healthcare/#hc-data','Patient data'],
     [/(soc ?[12]|iso ?\d|certif.*(security|compan|firm)|are you certified)/,'I can’t confirm certifications here. Please ask our team, and they’ll tell you exactly what is in place.','/contact/','Ask the team'],
@@ -15,7 +16,7 @@
     [/(other client|exclusive|dedicated|share.*(fte|team))/,'No. Every FTE assigned to you works 100% on your account, follows your SOPs and joins your stand-ups on Slack or Teams.','/about/#faq','See all FAQs'],
     [/(control|approv|release|custody|hold.*(fund|money)|bank portal)/,'You keep full control. We prepare, match and validate every payment batch — your leadership releases payments from your own bank portal.','/about/#faq','Read more'],
     [/(secur|safe|privacy|nda|vpn|vdi|data)/,'Specialists sign binding NDAs, work from secure, monitored workstations and connect only through encrypted VPN or VDI with role-based access.','/about/#faq','Security FAQ'],
-    [/(go live|golive|how (long|quick|fast)|onboard time|start|transition)/,'Most engagements go live in 2 to 4 weeks: we map your SOPs, set up secure access and run parallel processing before full handover.','/how-it-works/','See the process'],
+    [/(go live|golive|how (long|quick|fast)|onboard time|start|transition)/,'We plan for 2 to 4 weeks: we map your SOPs, set up secure access and run parallel processing before full handover.','/how-it-works/','See the process'],
     [/(leave|resign|sick|holiday|backup|cover)/,'Your operations never pause — every engagement includes cross-trained shadow resources at no extra cost.','/about/#faq','See all FAQs'],
     [/(scale|grow|seasonal|more people|add fte|ramp)/,'Yes. Add FTEs for seasonal peaks, acquisitions or growth with just a few weeks’ notice.','/pricing/','See pricing'],
     [/(per.?invoice|per.?fte|price|pricing|cost|\bfees?\b|\brates?\b|charge|how much|plan)/,'We charge one flat monthly rate per dedicated FTE — no per-invoice surcharges for exceptions or reconciliations.','/pricing/','View pricing'],

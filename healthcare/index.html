@@ -23,9 +23,9 @@
 <link rel="preload" href="/assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=600d8b0f">
+<link rel="stylesheet" href="/assets/site.css?v=0fb2f0b3">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/assets/app.js?v=46f45449" defer></script>
+<script src="/assets/app.js?v=7ae28365" defer></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arcturusridge.com/"},{"@type":"ListItem","position":2,"name":"Healthcare AR","item":"https://arcturusridge.com/healthcare/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do we have to change our billing system?","acceptedAnswer":{"@type":"Answer","text":"No. We work inside the system you already use, through access that you control and can switch off."}},{"@type":"Question","name":"Do you work with billing companies as well as practices?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work for practices and facilities directly, and as extra follow-up capacity for medical billing companies."}},{"@type":"Question","name":"Which claims do you work first?","acceptedAnswer":{"@type":"Answer","text":"Claims closest to a filing or appeal deadline, then the largest balances. After that we work through each payer’s ageing in order."}},{"@type":"Question","name":"Can you help with AR that is more than 120 days old?","acceptedAnswer":{"@type":"Answer","text":"Yes. We first sort it into claims that can still be filed or appealed, balances that belong to the patient, and amounts that are unlikely to be collected. You decide what is written off."}},{"@type":"Question","name":"How will we know what is happening?","acceptedAnswer":{"@type":"Answer","text":"Each contact with a payer is noted on the account in your system. You also get a weekly and a monthly summary of what was worked, what was paid and why claims were denied."}},{"@type":"Question","name":"Do you do coding, credentialing or prior authorization?","acceptedAnswer":{"@type":"Answer","text":"Our healthcare service is AR follow-up, denials, patient balances and credit balances. If you need one of the others, ask, and we’ll tell you plainly whether we can help."}},{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on your claim volume, payers and the age of the balances. After the free review you get a written proposal with the scope, price and service levels."}}]}</script>
@@ -39,7 +39,7 @@
 <a href="/" class="brand" aria-label="ArcturusRidge home"><img src="/assets/logo-horizontal-navy.svg" width="220" height="56" fetchpriority="high" alt="ArcturusRidge Corporate Services"></a>
 <nav class="nav" aria-label="Main">
 <a href="/" data-nav="home">Home</a>
-<div class="dd"><a href="/how-it-works/" data-nav="how-it-works pricing">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><a href="/how-it-works/">The process</a><a href="/how-it-works/#vendor-master">Vendor master</a><a href="/how-it-works/#playbook">Execution playbook</a><a href="/pricing/">Pricing</a><a href="/insights/">Insights</a></div></div>
+<div class="dd"><a href="/how-it-works/" data-nav="how-it-works pricing">How it works<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><a href="/how-it-works/">The process</a><a href="/how-it-works/#vendor-master">Vendor master</a><a href="/how-it-works/#playbook">Execution playbook</a><a href="/pricing/">Pricing</a><a href="/health-check/">Health check</a><a href="/insights/">Insights</a></div></div>
 <a href="/industries/" data-nav="industries">Industries</a>
 <a href="/healthcare/" data-nav="healthcare" aria-current="page">Healthcare</a>
 <div class="dd"><a href="/about/" data-nav="about contact learning">About<svg width="10" height="7" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd-menu"><a href="/about/">About us</a><a href="/about/#vision">Vision &amp; mission</a><a href="/about/#experience">Our experience</a><a href="/learning/">Learning</a><a href="/about/#faq">FAQs</a><a href="/contact/">Contact</a></div></div>
@@ -53,6 +53,7 @@
 <a href="/how-it-works/">How it works</a>
 <a href="/how-it-works/#vendor-master" class="sub">Vendor master</a>
 <a href="/pricing/" class="sub">Pricing</a>
+<a href="/health-check/" class="sub">Health check</a>
 <a href="/insights/" class="sub">Insights</a>
 <a href="/industries/">Industries</a>
 <a href="/healthcare/">Healthcare</a>
@@ -88,7 +89,7 @@
 <li><b>Protects relationships</b> with patients and payers through steady, courteous follow-up.</li>
 </ul>
 </div>
-<figure class="hc-age rv d2" aria-label="Illustration: open claims move through ageing buckets, and each claim is followed up within 30 to 35 days of entry">
+<figure class="hc-age rv d2" aria-label="Illustration: open claims move through ageing buckets, and each unpaid claim is followed up within 30 to 35 days of entry">
 <div class="hc-age-h"><span>AR ageing</span><b>Followed up within <em>30–35 days</em> of entry</b></div>
 <div class="hc-bars" aria-hidden="true">
 <div class="hc-bar" style="--h:92%"><i></i><span>0–30</span></div>
@@ -195,7 +196,7 @@
 <div class="head rv"><span class="eyebrow">How we follow up</span><h2 class="h2" id="hcProc" style="color:#fff">From open claim to cash<span class="nk-dot">.</span></h2><p class="lead">Our AR team runs as part of your operations team, inside a clear system of internal controls.</p></div>
 <div class="hc-line" aria-hidden="true"><i></i></div>
 <ol class="hc-steps">
-<li class="rv"><b>01</b><h3>Clean claims first</h3><p>Error-free claims go out the first time, so fewer come back.</p></li>
+<li class="rv"><b>01</b><h3>Clean claims first</h3><p>Claims are checked before they go out. Any that are rejected are corrected and sent again, not left for the first follow-up.</p></li>
 <li class="rv d1"><b>02</b><h3>Watch the ageing</h3><p>The team monitors every ageing bucket so nothing slips past the payer’s filing limit.</p></li>
 <li class="rv d2"><b>03</b><h3>Chase every payer</h3><p>Status checks by payer website, IVR and phone, 30 to 35 days from entry.</p></li>
 <li class="rv d3"><b>04</b><h3>Work the denials</h3><p>We get the denial reason, analyse it and track appeals through to a decision.</p></li>
@@ -299,7 +300,7 @@
 </section>
 
 <section class="sec hc-fine-s" aria-label="Notes"><div class="wrap"><p class="hc-fine">Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.</p></div></section>
-<a class="nextup" href="/about/"><span class="wrap"><span class="nx-l">Next</span><span class="nx-t">About us</span><span class="nx-d">The people who will run your accounts.</span><span class="nx-a" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+<a class="nextup" href="/about/"><span class="wrap"><span class="nx-l">Next</span><span class="nx-t">About us</span><span class="nx-d">How we work with you, and how you keep control.</span><span class="nx-a" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
 </div>
 </main>
 <footer class="ft">
@@ -317,7 +318,7 @@
 </ul>
 <a href="/contact/" class="btn btn-g ft2-cta">Request a free audit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
-<nav class="ft2-col" aria-label="Services"><h3>Services</h3><a href="/how-it-works/">How it works</a><a href="/pricing/">Pricing</a><a href="/healthcare/">Healthcare AR</a><a href="/industries/">Industries</a><a href="/pricing/#savings">Value calculator</a></nav>
+<nav class="ft2-col" aria-label="Services"><h3>Services</h3><a href="/how-it-works/">How it works</a><a href="/pricing/">Pricing</a><a href="/healthcare/">Healthcare AR</a><a href="/industries/">Industries</a><a href="/pricing/#savings">Value calculator</a><a href="/health-check/">Health check</a></nav>
 <nav class="ft2-col" aria-label="Company"><h3>Company</h3><a href="/about/">About us</a><a href="/learning/">Learning</a><a href="/insights/">Insights</a><a href="/about/#faq">FAQs</a><a href="/contact/">Contact</a></nav>
 </div>
 <div class="ft2-bot">
