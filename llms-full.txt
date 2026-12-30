@@ -16,9 +16,9 @@ Payables and healthcare receivables, run end to end by a dedicated expert team i
 Request a free audit
 See your value generation
 
-100% Of PO invoices 3-way matched before booking
+100% Of PO invoices matched before booking, 3-way for goods
 
-< 24 hrs From invoice receipt to approval routing
+1 day Business-day target from invoice receipt to approval routing
 
 ≥ 99.8% Target coding accuracy, checked by a second person
 
@@ -236,12 +236,12 @@ What we cover
 ### Every part of your AP operations, end to end
 From the moment an invoice arrives to the month-end close, our specialists handle the full accounts payable workflow inside your ERP.
 
-Invoice processing Invoice approval workflow, GL coding, recurring invoices, credit notes & debit notes, duplicate invoice detection and exception handling.
-Matching & controls Two-way match, three-way match, purchase order (PO) validation, audit trail and vendor master data.
-Payments Payment runs, ACH & EFT, vendor payments, remittance advice and supply chain finance.
-Payment terms Net 15, Net 30, Net 90, payment in advance and DPO.
-Close & reporting Month-end close, accruals, reconciliation, AP aging, expenses & depreciation, revenue, gross & net margin and profit and loss statement.
-Automation & ERP AP automation, touchless invoice processing, e-invoicing, ERP integration and AP workflow design.
+Invoice processing We capture each invoice, code it to the right account, check it for duplicates and route it to your approver. Credit notes and recurring bills go the same way.
+Matching & exceptions We match goods to the order and the receipt, and services to the order. Anything that doesn’t agree is held and chased until it’s settled.
+Vendor master We set up and verify suppliers, confirm bank changes by phone and block vendors nobody uses any more.
+Payments We prepare each payment batch by ACH, EFT, NEFT, RTGS or wire, and send the remittance advice after you release it.
+Month-end close We post AP accruals, reconcile supplier statements and report what is overdue and why.
+Supplier questions We answer suppliers who ask where their payment is, and settle price and quantity disputes with them.
 
 Vendor master
 
@@ -411,7 +411,7 @@ Getting started
 
 2 Secure system access Our team connects via VPN/VDI with role-based permissions — never holding your funds.
 
-3 Shadowing & go-live We run in parallel with your team to verify accuracy, then take over daily queues under SLAs, usually 2 to 4 weeks from the start.
+3 Shadowing & go-live We run in parallel with your team to verify accuracy, then take over daily queues under SLAs, planned for 2 to 4 weeks from the start.
 
 4 Daily processing & reports You get daily throughput logs, ageing summaries and exception trackers.
 
@@ -482,9 +482,9 @@ Yes Partly No, or not sure
 Filing and appeal limits Record the limits for each payer and sort the worklist by days left, not by claim date.
 Medicare’s own limits
 
-Is every unpaid claim checked with the payer within about 35 days of entry? A claim nobody asks about can sit rejected for weeks.
+Do you confirm within days that each claim was accepted, then chase it if it’s still unpaid after 30 to 35 days? A rejected claim never reaches the payer’s queue, so nobody there is working on it.
 Yes Partly No, or not sure
-Follow-up rhythm Set a first check at 30 to 35 days, sooner for payers with short limits, and note the outcome on the claim.
+Follow-up rhythm Read the acceptance reports within a few days of sending. Then check unpaid claims from day 30, sooner for payers with short limits.
 How we follow up
 
 Are denials logged by reason code, so repeat causes get fixed at the source? Fixing one claim gets it paid. Fixing the cause prevents the next ten.
@@ -519,7 +519,7 @@ Credit balance audits
 
 Health check
 
-Next Pricing One flat monthly rate per dedicated specialist.
+Next Insights Practical guides for finance and billing teams.
 
 ---
 
@@ -602,13 +602,13 @@ Every pod works to transparent SLAs, tracked in weekly and monthly MIS dashboard
 
 Process area Committed target What it means for you
 
-Invoice processing speed ≤ 24 business hours ≤ 4 hours for urgent bills · receipt to ERP entry and approval routing No processing backlogs or late-payment penalties
+Invoice processing speed 1 business day ≤ 4 hours for urgent bills · receipt to ERP entry and approval routing No processing backlogs or late-payment penalties
 
 Data & coding accuracy ≥ 99.8% Via 2-tier maker-checker audit Clean ledger entries and less month-end rework
 
-3-way match verification 100% Of PO-backed invoices, before booking Stops duplicate payouts, overbilling and unapproved spend
+PO matching 100% Of PO invoices before booking: 3-way for goods, 2-way for services Stops duplicate payouts, overbilling and unapproved spend
 
-Exception & dispute resolution ≤ 24 business hours First response to flag variances Bottlenecks cleared without clogging your inbox
+Exception & dispute resolution 1 business day First response to flag variances Bottlenecks cleared without clogging your inbox
 
 Vendor helpdesk ≤ 4 business hours Within the agreed shift window Stronger vendor relationships, no distractions for your staff
 
@@ -639,7 +639,7 @@ Your pod takes over daily queues in 2 to 4 weeks, after a parallel run, reportin
 
 ### Ready to scale your AP team without expanding payroll?
 
-Tell us your monthly invoice volume and ERP. We'll share a transparent per-FTE quote and sample specialist profiles within 24 hours.
+Tell us your monthly invoice volume and ERP, and ask for a price in your message. We'll share a transparent per-FTE quote and sample specialist profiles within 24 hours.
 
 Get your custom FTE quote
 
@@ -724,7 +724,7 @@ Statement total ₹72,000
 The ₹2,000 difference is explained before the next remittance goes out.
 
 ### Manufacturing
-PO-driven spend where three-way matching and on-time payment protect the production line.
+PO-driven spend where 3-way matching and on-time payment protect the production line.
 3-way matching, goods receipt notes (GRN), purchase order checks and exception handling.
 What goes wrong A part delivery is billed in full, and the difference is found at month end.
 What we do Quantity and price are matched to the order and goods receipt before the invoice is booked.
@@ -916,7 +916,7 @@ Our AR team runs as part of your operations team, inside a clear system of inter
 - 01
 
 #### Clean claims first
-Error-free claims go out the first time, so fewer come back.
+Claims are checked before they go out. Any that are rejected are corrected and sent again, not left for the first follow-up.
 
 - 02
 
@@ -1076,7 +1076,7 @@ Request a free audit
 
 Follow-up timelines and service levels are confirmed in each client’s service agreement. Patient information is handled only under a signed agreement, including a business associate agreement where HIPAA applies. Diagrams are illustrative.
 
-Next About us The people who will run your accounts.
+Next About us How we work with you, and how you keep control.
 
 ---
 
@@ -1087,7 +1087,7 @@ About ArcturusRidge
 
 ## An accounts payable team built by AP practitioners.
 
-ArcturusRidge Corporate Services is a procure-to-pay and accounts payable partner. Our specialists have run AP operations for global enterprises — vendor masters, invoice processing, payments, accruals and reconciliations — and now bring that same discipline to your finance team. We are based in Tirunelveli, India, and work to your hours.
+ArcturusRidge Corporate Services runs accounts payable for finance teams and accounts receivable follow-up for healthcare providers. Our AP specialists have run AP operations for global enterprises — vendor masters, invoice processing, payments, accruals and reconciliations — and now bring that same discipline to your finance team. We are based in Tirunelveli, India, and work to your hours.
 
 Vision & mission
 
@@ -1109,9 +1109,13 @@ How we partner
 
 ### Measured on your outcomes, not on our tools
 
-Aligning commercial models directly with client success, key performance indicators and measurable business value.
+#### Accounts payable
+Targets for speed, accuracy and matching are agreed in writing. You get an ageing and throughput report every week, and a named lead who answers for it.
+See the targets
 
-Structuring client engagements around tangible performance indicators, cost reduction and business growth — rather than standalone tools.
+#### Healthcare AR
+Every contact with a payer is noted in your own system. You get a weekly and a monthly summary of what was worked, what was paid and why claims were denied.
+How we handle patient data
 
 Our experience
 
@@ -1141,7 +1145,11 @@ Your operations never pause. Every engagement includes cross-trained shadow reso
 
 Specialists sign binding NDAs, work from secure, monitored workstations, and connect to your ERP only through encrypted VPN or VDI with role-based access.
 
-Most engagements go live in 2 to 4 weeks. We map your SOPs and approval matrix, set up secure ERP access, and run parallel processing with your team to verify 99.8%+ accuracy before full handover.
+We plan for 2 to 4 weeks. We map your SOPs and approval matrix, set up secure ERP access, and run parallel processing with your team to verify 99.8%+ accuracy before full handover.
+
+A separate AR team, not your AP specialists. One group follows up with insurers and another calls only patients. They work inside your billing system, with access limited to their role.
+
+Yes, where HIPAA applies. No one on our team sees patient information until a contract is signed, and we first agree which payers allow offshore work.
 
 Yes. Add FTEs for seasonal spikes, acquisitions or rapid growth with just a few weeks' notice — avoiding the 2-to-3-month delay and cost of in-house hiring.
 
@@ -1238,6 +1246,14 @@ Early-payment discount A lower price for paying sooner. “2/10 net 30” means 
 
 EDI Electronic data interchange. Orders and invoices sent directly between two systems.
 
+EFT Electronic funds transfer. Any payment sent bank to bank, including ACH and wire.
+
+EOB Explanation of benefits. The insurer’s statement of what it paid, what it didn’t and what the patient owes.
+
+ERA Electronic remittance advice. The payer’s electronic record of how each claim was paid or adjusted.
+
+ERP Enterprise resource planning. The main business system that holds orders, invoices and accounts, such as SAP or NetSuite.
+
 GL coding Assigning an invoice to the right general ledger account and cost centre.
 
 GRN Goods receipt note. Your record of what arrived, and when.
@@ -1260,6 +1276,10 @@ PO Purchase order. The buyer’s formal order, with quantity and price.
 
 PR Purchase requisition. An internal request to buy something, before the order.
 
+Prior authorization A payer’s approval for a service, requested before the visit.
+
+Remark code A second code on a denial that explains the reason code in more detail.
+
 Remittance advice A note telling the supplier which invoices a payment covers.
 
 TDS Tax deducted at source. In India, the part of a payment the buyer withholds and pays to the government.
@@ -1269,6 +1289,8 @@ Three-way match Comparing the order, the goods receipt and the invoice before pa
 Timely filing limit The payer’s deadline for receiving a claim.
 
 Tolerance The difference you allow between order and invoice before someone must review it.
+
+Two-way match Comparing the order and the invoice. Used for services, where there is no delivery to receive.
 
 Vendor master The file of approved suppliers, with their tax and bank details.
 
@@ -1297,7 +1319,7 @@ Contact
 
 ## Request a free audit
 
-Tell us how your payables run today. We’ll reply within 24 hours with a per-FTE quote and sample specialist profiles.
+See what is overdue, what may have been billed twice and which controls are missing. We’ll reply within 24 hours to agree what to review.
 
 ### Your request
 
@@ -1329,13 +1351,15 @@ Fields marked * are required. Please leave out patient details, bank details and
 
 Our team has it and will reply within 24 hours.
 
-### What happens next
+### How the free audit works
 
-- 1 Send your request It takes under a minute.
+- 1 You send a summary A list of open and recently paid invoices, with bank details removed. We agree a secure way to share it.
 
-- 2 We reply within 24 hours A specialist reviews your volumes and systems.
+- 2 We show you the picture What is overdue and why, which invoices look like duplicates, and which controls are missing.
 
-- 3 Get your quote A per-FTE quote and sample specialist profiles.
+- 3 You get it in writing What to fix first, with a per-FTE quote if you want our help. There is no obligation.
+
+Only need a price? Say so in your message and we’ll send a per-FTE quote and sample specialist profiles within 24 hours.
 
 ### Prefer to contact us directly?
 support@arcturusridge.com care@arcturusridge.com +91 78068 94099
@@ -1421,7 +1445,7 @@ Name Type Purpose Duration
 
 ar-consent Local storage Remembers your cookie choice 12 months
 
-ar-estimate, ar-service, arc-hi, arc-seen Session storage Carry a calculator estimate or service choice to the contact form, and stop the site guide greeting you twice. An estimate is sent to us only if you submit the form with it attached. Until you close the tab
+ar-check, ar-estimate, ar-industry, ar-service, arc-hi, arc-seen Session storage Keep your health check answers if you leave the page and come back, carry an estimate, health check result, industry or service choice to the contact form, and stop the site guide greeting you twice. These are sent to us only if you submit the form with them attached. Until you close the tab
 
 _ga, _ga_* Cookie (Google Analytics) Distinguishes visitors and sessions so we can measure site usage. Set only if you click “Accept all”. Up to 2 years
 
@@ -1620,7 +1644,7 @@ How a fake “we’ve changed our bank” email works, a five-step control that 
 Eight accounts payable metrics with plain formulas, what each one tells you, and how to read them together without rewarding the wrong behaviour.
 6 min read AP controls
 
-#### 3-way matching explained: how it stops duplicate and fraudulent payments
+#### 3-way matching explained: how it stops duplicate payments and overbilling
 What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
 6 min read Tax & compliance
 
@@ -1701,7 +1725,7 @@ Unresolved credit balances AR totals that don’t match reality
 
 - Check claims before they go out. A claim that is accepted the first time is the fastest one to be paid.
 
-- Follow up on a schedule. Our team contacts the payer 30 to 35 days after entry, depending on the payer’s filing limit, rather than waiting for a claim to age.
+- Confirm first, then follow up on a schedule. Check within a few days that the payer accepted the claim, because a rejected one never enters its queue. If it’s accepted but unpaid, our team contacts the payer 30 to 35 days after entry, depending on the filing limit.
 
 - Work denials by cause. Fix the reason, not only the claim. If ten denials share one cause, one change at the front desk may stop the next fifty.
 
@@ -1729,7 +1753,7 @@ How a fake “we’ve changed our bank” email works, a five-step control that 
 Eight accounts payable metrics with plain formulas, what each one tells you, and how to read them together without rewarding the wrong behaviour.
 6 min read AP controls
 
-#### 3-way matching explained: how it stops duplicate and fraudulent payments
+#### 3-way matching explained: how it stops duplicate payments and overbilling
 What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
 6 min read
 
@@ -1812,7 +1836,7 @@ Request a free audit
 
 AP controls
 
-#### 3-way matching explained: how it stops duplicate and fraudulent payments
+#### 3-way matching explained: how it stops duplicate payments and overbilling
 What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
 6 min read Healthcare AR
 
@@ -1900,7 +1924,7 @@ Late payments Invoices sent to individuals and not to one shared inbox
 Start with three: cycle time, exception rate and on-time payment rate. They need no special software and will show you where to look next. Add the others once those definitions are settled. For the targets we work to, see our service levels .
 
 ### Want this handled for you?
-Every client gets weekly throughput and ageing reports from a dedicated AP team that works inside their own ERP. Start with a free audit of your current process.
+You get weekly throughput and ageing reports from a dedicated AP team that works inside their own ERP. Start with a free audit of your current process.
 Request a free audit
 
 ### More insights
@@ -1915,16 +1939,16 @@ The days in AR formula with a worked example, what counts as a healthy number, w
 How a fake “we’ve changed our bank” email works, a five-step control that stops it, and what to do in the first hour if a payment has already gone.
 6 min read AP controls
 
-#### 3-way matching explained: how it stops duplicate and fraudulent payments
+#### 3-way matching explained: how it stops duplicate payments and overbilling
 What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
 6 min read
 
 ---
 
-# 3-way matching explained: how it stops duplicate and fraudulent payments
+# 3-way matching explained: how it stops duplicate payments and overbilling
 URL: https://arcturusridge.com/insights/three-way-matching-explained/
 
-## 3-way matching explained: how it stops duplicate and fraudulent payments
+## 3-way matching explained: how it stops duplicate payments and overbilling
 What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.
 AP controls 23 November 2026 6 min read
 

@@ -17,7 +17,7 @@
       steps: ['Payment stops. The account in your vendor master stays as it is.', 'We call the supplier on a number we verified independently, never the one on the invoice.', 'Any real change needs a second person’s approval before money moves.'], you: 'A confirmed account, or a fraud attempt stopped.' }
   };
   var btns = AR.$$('.desk-pick button', desk), timers = [], st = AR.$('#deskSt'), panel = AR.$('#deskV');
-  function cell(tag, text, cls) { var c = document.createElement(tag); if (cls) c.className = cls; c.textContent = text; return c; }
+  function cell(tag, text, cls) { var c = document.createElement(tag); if (cls) c.className = cls; c.textContent = AR.cash(text); return c; }
   function row(r, erp) {
     var tr = document.createElement('tr'), th = cell('th', r[0]); th.scope = 'row'; tr.appendChild(th);
     if (erp) {
@@ -38,7 +38,7 @@
     function mark(tr) { tr.className = c.bad.indexOf(tr.dataset.l) > -1 ? 'bad' : 'ok'; }
     function verdict() {
       st.textContent = c.bad.length ? 'On hold' : 'Cleared'; st.className = 'desk-st ' + (c.bad.length ? 'hold' : 'clear');
-      AR.$('#deskT').textContent = c.title; AR.$('#deskY').textContent = c.you;
+      AR.$('#deskT').textContent = AR.cash(c.title); AR.$('#deskY').textContent = c.you;
       var ol = AR.$('#deskS'); ol.textContent = ''; c.steps.forEach(function (s) { ol.appendChild(cell('li', s)); });
       panel.classList.remove('wait');
     }

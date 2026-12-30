@@ -1,5 +1,5 @@
 export const ORIGIN = 'https://arcturusridge.com';
-export const UPDATED = '2026-12-26';
+export const UPDATED = '2026-12-30';
 
 // nav: which top-level menu item is highlighted.
 // onpage: [section id, label] pairs for the sticky "On this page" bar.
@@ -31,14 +31,14 @@ export const PAGES = [
   { slug: 'about', name: 'About us', nav: 'about',
     title: 'About ArcturusRidge: an AP team built by AP practitioners',
     desc: 'Who we are, how we partner with finance teams, where our people have run accounts payable, and answers to the questions clients ask most.',
-    onpage: [['vision', 'Vision & mission'], ['partner', 'How we partner'], ['experience', 'Experience'], ['faq', 'FAQs']] },
+    onpage: [['vision', 'Vision & mission'], ['partner', 'How we partner'], ['experience', 'Experience'], ['faq', 'FAQs']], faq: true },
   { slug: 'learning', name: 'Learning', nav: 'about',
     title: 'Procure-to-pay explained step by step | ArcturusRidge',
     desc: 'The procure-to-pay cycle in four modules: purchasing, vendor master, invoice processing, and payments with month-end close. Plus a glossary and AP certificate courses.',
     onpage: [['learn-procurement', 'Procurement'], ['learn-vendor', 'Vendor master'], ['learn-invoice', 'Invoices'], ['learn-payments', 'Payments & close'], ['glossary', 'Glossary'], ['certifications', 'Certifications']] },
   { slug: 'contact', name: 'Contact', nav: 'about',
     title: 'Request a free AP or AR audit | ArcturusRidge',
-    desc: 'Tell us your invoice or claim volume and the systems you use. We reply within 24 hours with a per-FTE quote and sample specialist profiles.' },
+    desc: 'Tell us your invoice or claim volume and the systems you use. We reply within 24 hours and agree what the free audit should review.' },
   { slug: 'privacy', name: 'Privacy Policy', nav: '', title: 'Privacy Policy | ArcturusRidge',
     desc: 'What ArcturusRidge collects through this website, why, who it is shared with, how long it is kept and how to use your rights.' },
   { slug: 'terms', name: 'Terms of Use', nav: '', title: 'Terms of Use | ArcturusRidge',
@@ -58,7 +58,7 @@ export const ARTICLES = [
     title: 'Accounts payable KPIs: eight numbers worth tracking, with formulas',
     desc: 'Eight accounts payable metrics with plain formulas, what each one tells you, and how to read them together without rewarding the wrong behaviour.' },
   { slug: 'three-way-matching-explained', tag: 'AP controls', date: '2026-11-23', mins: 6,
-    title: '3-way matching explained: how it stops duplicate and fraudulent payments',
+    title: '3-way matching explained: how it stops duplicate payments and overbilling',
     desc: 'What 3-way matching is, how it differs from 2-way matching, the exceptions it catches and how to run it without slowing your accounts payable team down.' },
   { slug: 'gst-compliance-for-accounts-payable', tag: 'Tax & compliance', date: '2026-11-23', mins: 7,
     title: 'GST compliance for accounts payable teams: protecting your input tax credit',

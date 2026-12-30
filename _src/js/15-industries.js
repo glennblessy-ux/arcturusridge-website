@@ -11,6 +11,8 @@
   }
   box.classList.add('one'); show(all[0].id);
   links.forEach(function (a) { a.addEventListener('click', function (e) { var id = a.getAttribute('href').split('#')[1]; e.preventDefault(); history.replaceState(null, '', '#' + id); show(id, true); AR.$('h2', document.getElementById(id)).focus({ preventScroll: true }); }); });
+  // the industry travels with the request
+  all.forEach(function (p) { AR.$$('a[href$="contact/"], a[href="#contact"]', p).forEach(function (a) { a.addEventListener('click', function () { AR.store.set('ar-industry', 'Industry: ' + AR.$('h2', p).textContent + '.'); }); }); });
   function hash() { show(location.hash.slice(1), true); }
   addEventListener('hashchange', hash); hash();
 })();

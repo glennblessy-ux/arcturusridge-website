@@ -30,7 +30,9 @@
   }
   function link(txt, cls, href, fn) { var a = el(href ? 'a' : 'button', cls, txt); if (href) a.href = href; else a.type = 'button'; if (fn) a.addEventListener('click', fn); return a; }
   function finish(focus) {
-    var bad = ['no', 'part'].map(function (v) { return qs.filter(function (q) { return val(q) === v; }); }), fix = bad[0].concat(bad[1]), ok = qs.length - fix.length, name = set.dataset.name;
+    function cost(q) { return q.dataset.w * ({ no: 1, part: 0.6 }[val(q)] || 0); }
+    // most costly gap first; equal ones keep the order of the questions
+    var fix = qs.filter(cost).sort(function (a, b) { return cost(b) - cost(a) || qs.indexOf(a) - qs.indexOf(b); }), ok = qs.length - fix.length, name = set.dataset.name;
     res.dataset.on = 1; form.hidden = true; nav.hidden = true; res.hidden = false; hq.classList.add('done'); res.textContent = '';
     var h = el('h2', null, fix.length ? ok + ' of ' + qs.length + ' in place. ' + (fix.length === 1 ? 'Fix this one next.' : 'Start with ' + (fix.length > 3 ? 'these three.' : 'these.')) : 'All eight are in place.'); h.tabIndex = -1; res.appendChild(h);
     if (!fix.length) res.appendChild(el('p', 'hq-lead', 'That is a well-run process. If the work behind it takes more hours than you’d like, that is worth a conversation.'));

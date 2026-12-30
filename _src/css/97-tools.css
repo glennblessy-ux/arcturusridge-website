@@ -194,3 +194,22 @@
 .page .sec.ixsec { padding-bottom: 36px; }
 .page .sec.ind-s { padding-top: clamp(40px, 4.5vw, 64px); }
 @media (prefers-reduced-motion: reduce) { .mq-row .mq-track { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; width: 100%; } .mq-row .lg { width: auto; min-width: 0; } }
+
+/* free audit steps, partner cards, documents on hold */
+.aud2 .next li p { margin: 4px 0 0; font-size: 15.5px; line-height: 1.6; color: var(--body); }
+.aud2 .next strong { display: block; color: var(--navy); font-size: 17px; }
+.aud-q { margin: 24px 0 0; font-size: 15.5px; color: var(--body); }
+.page .pcard { min-height: 0; justify-content: flex-start; gap: 14px; }
+.pcard h3 { font-size: 22px; font-weight: 700; color: #fff; margin: 0; }
+.page .pcard p { font-size: 17px; line-height: 1.6; font-weight: 400; color: var(--od1); }
+.pcard a { margin-top: auto; padding: 10px 0; color: var(--gold); font-weight: 600; text-underline-offset: 4px; }
+.ind-d p.hold::before { background: var(--navy) center / 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M9.6 8.5v7M14.4 8.5v7'/%3E%3C/svg%3E"); }
+/* phones: the sample document comes straight after the heading */
+@media (max-width: 900px) {
+  .page .one .ind:not([hidden]) { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .page .one .ind .ind-h { display: contents; }
+  .page .one .ind .ind-h > p { margin: 10px 0 20px; }
+  .page .one .ind .ind-p, .page .one .ind .ind-l { order: 2; }
+  .page .one .ind .ind-p { margin-top: 28px; }
+  .page .one .ind .ind-h > .ind-c { display: none; }
+}
