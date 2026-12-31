@@ -42,10 +42,10 @@
 <div class="desk-pick" role="group" aria-label="Choose a denial reason">
 <button type="button" data-k="16" aria-pressed="true">Missing information</button>
 <button type="button" data-k="197" aria-pressed="false">No prior authorization</button>
-<button type="button" data-k="22" aria-pressed="false">Another payer first</button>
+<button type="button" data-k="22" aria-pressed="false">COB Validation</button>
 <button type="button" data-k="50" aria-pressed="false">Not medically necessary</button>
 <button type="button" data-k="97" aria-pressed="false">Bundled</button>
-<button type="button" data-k="29" aria-pressed="false">Filed too late</button>
+<button type="button" data-k="29" aria-pressed="false">Timely Filing</button>
 </div>
 <div class="desk-docs dn-c">
 <div class="dn-code"><span>Reason code</span><b id="dnK">16</b></div>
@@ -132,7 +132,7 @@
 <li class="rv d1"><b>02</b><h3>Watch the ageing</h3><p>The team monitors every ageing bucket so nothing slips past the payer’s filing limit.</p></li>
 <li class="rv d2"><b>03</b><h3>Chase every payer</h3><p>Status checks by payer website, IVR and phone, 30 to 35 days from entry.</p></li>
 <li class="rv d3"><b>04</b><h3>Work the denials</h3><p>We get the denial reason, analyse it and track appeals through to a decision.</p></li>
-<li class="rv d4"><b>05</b><h3>Fix it on the call</h3><p>Wherever we can, the claim is reprocessed during the call with the insurance representative.</p></li>
+<li class="rv d4"><b>05</b><h3>Implement Fix</h3><p>Wherever we can, the claim is reprocessed during the call with the insurance representative.</p></li>
 </ol>
 <div class="hc-result rv"><span>The result</span><b>Faster cash flow</b><em aria-hidden="true">+</em><b>Lower AR days</b><em aria-hidden="true">+</em><b>Funds recovered sooner</b></div>
 </div>
@@ -142,7 +142,7 @@
 <div class="wrap">
 <div class="head rv"><span class="eyebrow">Deadlines</span><h2 class="h2" id="ckH">Old AR isn’t only slow. It expires<span class="nk-dot">.</span></h2><p class="lead">These are Medicare’s limits. Commercial payers and Medicaid set their own, often shorter, so we record each payer’s limit and work the claims closest to it first.</p></div>
 <ol class="hc-dl rv">
-<li><b>1 <small>calendar year</small></b><h3>To file the claim</h3><p>Counted from the date of service. After that, Medicare denies it, with few exceptions.</p><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44" target="_blank" rel="noopener">42 CFR 424.44</a></li>
+<li><b>365 <small>days</small></b><h3>To file the claim</h3><p>Counted from the date of service. After that, Medicare denies it, with few exceptions.</p><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44" target="_blank" rel="noopener">42 CFR 424.44</a></li>
 <li><b>120 <small>days</small></b><h3>To ask for a first appeal</h3><p>Counted from the day you receive the decision, which is taken as five days after its date.</p><a href="https://www.cms.gov/medicare/appeals-grievances/fee-for-service/first-level-appeal-redetermination-medicare-contractor" target="_blank" rel="noopener">CMS, first level of appeal</a></li>
 <li><b>60 <small>days</small></b><h3>To return an overpayment</h3><p>Counted from when you identify it. A good-faith investigation can pause the clock for up to 180 days.</p><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-A/part-401/subpart-D/section-401.305" target="_blank" rel="noopener">42 CFR 401.305</a></li>
 </ol>
@@ -184,7 +184,7 @@
 <tr><th scope="row">Registration and coverage</th><td data-l="Your team or biller">Collect patient and insurance details</td><td class="ours" data-l="Our AR team">Tell you which coverage errors keep causing denials</td></tr>
 <tr><th scope="row">Prior authorization</th><td data-l="Your team or biller">Request approval before the visit</td><td class="ours" data-l="Our AR team">Trace approvals that were given but left off the claim</td></tr>
 <tr><th scope="row">Coding and charges</th><td data-l="Your team or biller">Code the visit and own the record</td><td class="ours" data-l="Our AR team">Flag patterns that payers keep rejecting</td></tr>
-<tr><th scope="row">Claims</th><td data-l="Your team or biller">Submit through your billing system</td><td class="ours" data-l="Our AR team">Check claims before they go out, and correct and resubmit those that come back</td></tr>
+<tr><th scope="row">Claims and Submissions</th><td data-l="Your team or biller">Submit through your billing system</td><td class="ours" data-l="Our AR team">Check claims before they go out, and correct and resubmit those that come back</td></tr>
 <tr><th scope="row">Insurance follow-up</th><td data-l="Your team or biller">Answer clinical questions</td><td class="ours" data-l="Our AR team">Check status by payer website, IVR and phone</td></tr>
 <tr><th scope="row">Denials and appeals</th><td data-l="Your team or biller">Approve and sign appeals</td><td class="ours" data-l="Our AR team">Find the cause, prepare the appeal and track the decision</td></tr>
 <tr><th scope="row">Patient balances</th><td data-l="Your team or biller">Set the payment policy</td><td class="ours" data-l="Our AR team">Call patients, complete missing details and follow up</td></tr>

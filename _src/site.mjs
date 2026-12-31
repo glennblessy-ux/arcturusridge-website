@@ -1,5 +1,5 @@
 export const ORIGIN = 'https://arcturusridge.com';
-export const UPDATED = '2026-12-30';
+export const UPDATED = '2026-12-31';
 
 // nav: which top-level menu item is highlighted.
 // onpage: [section id, label] pairs for the sticky "On this page" bar.

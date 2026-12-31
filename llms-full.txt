@@ -935,7 +935,7 @@ We get the denial reason, analyse it and track appeals through to a decision.
 
 - 05
 
-#### Fix it on the call
+#### Implement Fix
 Wherever we can, the claim is reprocessed during the call with the insurance representative.
 
 The result Faster cash flow + Lower AR days + Funds recovered sooner
@@ -945,7 +945,7 @@ Deadlines
 ### Old AR isn’t only slow. It expires.
 These are Medicare’s limits. Commercial payers and Medicaid set their own, often shorter, so we record each payer’s limit and work the claims closest to it first.
 
-- 1 calendar year
+- 365 days
 
 #### To file the claim
 Counted from the date of service. After that, Medicare denies it, with few exceptions.
@@ -1005,7 +1005,7 @@ Prior authorization Request approval before the visit Trace approvals that were 
 
 Coding and charges Code the visit and own the record Flag patterns that payers keep rejecting
 
-Claims Submit through your billing system Check claims before they go out, and correct and resubmit those that come back
+Claims and Submissions Submit through your billing system Check claims before they go out, and correct and resubmit those that come back
 
 Insurance follow-up Answer clinical questions Check status by payer website, IVR and phone
 
