@@ -945,7 +945,7 @@ Deadlines
 ### Old AR isn’t only slow. It expires.
 These are Medicare’s limits. Commercial payers and Medicaid set their own, often shorter, so we record each payer’s limit and work the claims closest to it first.
 
-- 1 calendar year
+- 365 days
 
 #### To file the claim
 Counted from the date of service. After that, Medicare denies it, with few exceptions.
