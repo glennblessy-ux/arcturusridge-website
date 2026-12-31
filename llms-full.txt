@@ -1005,7 +1005,7 @@ Prior authorization Request approval before the visit Trace approvals that were 
 
 Coding and charges Code the visit and own the record Flag patterns that payers keep rejecting
 
-Claims Submit through your billing system Check claims before they go out, and correct and resubmit those that come back
+Claims and Submissions Submit through your billing system Check claims before they go out, and correct and resubmit those that come back
 
 Insurance follow-up Answer clinical questions Check status by payer website, IVR and phone
 
