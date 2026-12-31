@@ -935,7 +935,7 @@ We get the denial reason, analyse it and track appeals through to a decision.
 
 - 05
 
-#### Fix it on the call
+#### Implement Fix
 Wherever we can, the claim is reprocessed during the call with the insurance representative.
 
 The result Faster cash flow + Lower AR days + Funds recovered sooner
